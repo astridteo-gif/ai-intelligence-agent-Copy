@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — November 29, 2026
+AI INTELLIGENCE BRIEF — December 01, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval - Forbes
-https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlI1b1R1bVZIOFBYZzNVZHNhWGQyUG9LcU9kdWhjOHVYMU1MLUhDUE1Pb1hYZFZwdnNUUU1PZ0FtS3o1M0tWZ2tfRjI5V2pkNmwyc3JNaXRLd19wNi0xTVdkel9YYWZmbWFwNmxfWmtDSDlnUlJUMHUtdUlTOXFYV1Z0NGFzRXV1aG9LOW1TV0JMdnBwdmpYd0pndWlfU1RmaXdDLUQtT3VBTU9Bcnl2RW1zQnVPYnhHa3VtVQ?oc=5
+• Amazon takes another shot at productivity software, this time with AI agents - Ars Technica
+https://news.google.com/rss/articles/CBMiywFBVV95cUxOak9GaU1TRWJOcW9PSDJpX21ENm1LZXpPYU1rUnV6NWFUVzlCUm56WUNaT1piNWp4aXJzMS1XS3g0Y3VFSWhVbWJUbG1VV3hhRmF4dnF5RktMZ01hS09XNVRGbllDR3pId0N3NlRuMUZraDh2WW93REVKMkdxUzlXTV8wMnFuOWxScnBLaU04aExJOWFIQ1QyRkY1R0ZRSkZNczBvN2xmYUg4S285TEJPYTJDUElqWktKdERHTFVDR1VZOTZMNzh6RmVZMA?oc=5
 
-• Three AI agents share one IAM role. Which one ran up the bill? - The New Stack
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lSEFhMExGN18wLUVlX20tbHJ3azducDZiWl9zUlNHYlNSMjJrXzdvMmdDc0JxWTZ2OVRTNkJNY3FkamhHSThma0VtV01uMDdqcXRCckdQVHhlQQ?oc=5
+• AI safety group urges lawmakers to press Huang on Nvidia chip diversions - The Hill
+https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVPMVZzUm00c1JfV3M2OFNYOVhCWk1hbFZyQUlIYTRDWEVfQXFNeHY2ODZMWi1laFhYOGVKZENEc0pMdm9RS3g5RXVzOEtkX2hyWU1EbGR4SHRoTWZzbXd2LURYZW1iWmZKeGtjYUEwQktZT3NsQ1g3aEQ1Rk1aMi1DYjZocknSAYwBQVVfeXFMT2xiMnFQMktFQ2c0VG9NRllZUnhCeWlNNkZfQ0hZV1dXX2w1SnYzb1lfZzhlMnp5OHNEdlJrNm5iZGVrdHNnTVdCQnllMlY2WmExV3RpbzU3T2hDZDNHZmc1c2lRNzRfUnd3Qk9Vck95emNjRlZpQmNTOC1IcGtOYmU5VDJuYkVPRlNmR2E?oc=5
 
-• How GitLab Decides When AI Agents Can Act Alone - BankInfoSecurity
-https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXlFVzRvUlU4ZFF6bXFJdXlBRE11ckVEcUVkaUhPWmROWThQMTMtSXdkOElHSk5ISEhXckVrWHhwOXdYdlNuSVBJR0d4VUZReFFoSlFlcnBKQzROVlZydXVCajc5TC0xWm50ZlRPUFlMTkdvckVXNHJzMV85TGhoUXl3U1BmcHFxTWY3UQ?oc=5
+• Govern AI agents for GKE with Agent Gateway - Google Cloud
+https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDBwY3BDNDk5UTZBd0o4QXRIa2FoTXpBb1pjUDlkN09uZ0t4bHdLYkd4WnczV3p3Q0hHcVI3Nkg5TDd1X29EcDRNcFVoQWJnVi16ZWphWUhHcG5hS0l5aUpzRzRHV2tmV29lMDRMWVFwVURtbkY3SmZSQzlRSzNYY2dwLXhvR2h3Tk5OM3NQTEZScXM3MXVjNw?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5
+• How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology - PBS
+https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3dOQkxqQU9iYWNwb2pwY1FBY2ZEVF9kT2lBOXBoejliLU9JWVBFaWxqaExrd2hRTUl0WnktaGROSTQ5Zm92SlNpaEhGMlM1U2tONVU3Z3ViM2NvLTFPbFphZTljM3B5Ni1ta0VCMU5iQ0g3b0hPeUxEY0RKMU82TGxPY3ZfSUJkWjc2SGhmZ2I5VWRwNmsyeW9ScTk0UU9vQjhLU21HUlZMWVB2a05MSFhxZzZNUDZVdE0wSm9HONIBxAFBVV95cUxOM1R4dmhuVkRPdm5ZNk42TWx6aUR6UUdZUllOTG9GYVdseFVja1FoQ2JEWWRMNlFzX1FqWUNjalRJc2tPUGh5WnI3THJjbV9aNlRJQ1NBQnNWeWY3Uk5iUTBnVU0zZmgtSVNYT2lvWDUyelpwTmc1MkJWZ1RZT0hGQ0ozNnlTZmNaVEZPMWlFUHRxa3YyZV95OUZVTVJ1TkpTYVIwb3VQbk1xbW5RbEp1N3Vna0NRWWx1Mm41NFFuaW9SSHVW?oc=5
 
-• Unpacking the Mystery of Getting Chip Allocation From Nvidia - The Information
-https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E?oc=5
+• Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters
+https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5
 
-• Opinion | Nvidia and Failing U.S. Export Controls - WSJ
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXdpX0ZyQWtaQVpUaDUzZ29JRWF6QV9odVlReExLZ1ZjLUw4by1ubnhabmx4c3pOU0J5aC16U3hyRFB4eURpeUgtOVpHWUZZYjNnSjdUcmxVWnlrTWlfaFhoanl2MEUtdUZFdDhpYlBiYkJxTDBGMndxNDdXN2xZWWtmOGthUXhrR20tc0RHZnY3QQ?oc=5
+• Nvidia names new compliance chief role reporting to Jensen Huang - CNBC
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right. - Yahoo Finance
-https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEFqVWdKdlBQclB3OVBVRXh4SUVOSzlWUlozQ0NlRnpzWFM0S25qWUtGcVRsRHZZdFJfTDZoaThTSmxVZ3NGUmNsa1NDbEViMjZqR1J0OHBMemVuME53TWxFWFVhcE9zYjdfQ2p4QWRid1BONkQxLVo2RXUzYTVrLVQ0SU9COWx4ZVdKNHA4dmIwT1JMV2c?oc=5
+• AT&T, AWS Bring On-Demand Private Cloud Connectivity to Support Enterprise AI Workloads - The Fast Mode
+https://news.google.com/rss/articles/CBMi2AFBVV95cUxNck5WSF8zYlJRNDhBSzhHZGlkdm9NOE5iNERUTUxYZk5zbExWdzRNeGR5X240ZFNONFA0UzhwYWZTMkczNEpKMURlN3Bac3VkSTYwd1NHRTRMb2NEODRZVHJSVHZTVS1GdnZLU1pYQTFMXzQwUWFtRVNqQUZDc1Vwd1pOSnF6cGVGb29sMkVyWHlpNC05LWh3VllkenpUSzMxYW9teDE4aVNoOWx2dGxwT2tsa0Nibk9oTlhkVElBN25LSEF6azBldVh6RkdNbmVwRnI5bWF6RW4?oc=5
 
-• Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right. - The Motley Fool
-https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeGxwaVBET3BLT3Btd1RLcWM4eUc4eV9tendlYnpObDc2b0tnZGdxMVFBTXRFTTFDdk1NY0c4QXpHSlJOaUdZWjNJVHFPZE1QQ29mUnROM085RTVhRnMzeVFTdjNHS0JlOFgyZGMxUFRlYmx0LThIOVN1NmVYT3E5OWtzQmJ0OUIxY01tVTZxcEhjcE1MckRuRXl2MTdFOFRYeVhRZWctc2VjbkIyeXZpTFBMeTV5N281T0RPRWVEMmZ0WTRZWTh2bk1MM01nbFBONzhzbm1IbTctZnZQLXY1Q2NFOUNYTmNtaFA3YTB0WWZWQQ?oc=5
+• AWS Gives Connect Customer A Bigger Role In Its Enterprise AI Strategy - Forbes
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUlTX0JnMG1mZFpTaEZqNlF4cjNOU0dVRVJaUHFGX0xFb0pLbm16TzNDOXlMcUUyVGFud0JZMFg1blA2T1Y2X2RJYWJIcFRBaUlXdjhTZTVtWlVUVGhWOV96VXEtaVZfYkExeTgzbkFGSk5rVXRhNzJ5eFlwcXU4aTU2NW9GemhSZndXTzFsdjdyR1lhU3B4N1Y2Rl83cGpvQl9TT0JmQ0d6MWZsRWprSEdVRE9DXzBDU2FtcFZR?oc=5
 
-• Workday Data Cloud Provides The Data, Context, and Governance Needed for Enterprise AI - Workday Blog
-https://news.google.com/rss/articles/CBMidEFVX3lxTE1pZUdNVFhxVUxwVjAtZ3BSWXFicVBHcVpQUklFMDdveFoxSEhVRzE4QUZSeE1mWlpnRF9LUnBwck5vLUktU0hJTkg5ZkNIdHRoVHMxRDRNbzNwdVRfakdSWFNqMnFDR2xaald5M0Ruc3JuYm1E?oc=5
+• Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows - Salesforce
+https://news.google.com/rss/articles/CBMihwFBVV95cUxQODROczdjemtxa2xCUW9mZUVzMVBKYndOdS1YZmVMRXotaFlIRWs4cEwwTFpGd19LUVpXWGJ3WmhUMWpJVHFUMGN0SWRlSmtZamoxMDdTM2FjLUFmREtWM1l4R0FOZlZ5WmZTMjBHcXktYXJ6QXk5SjhBQURkeU4zRVlvN2wxbFE?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• BOOM! Grok Bot is 20% of ALL AI agentic orders for Cyberweek thus far! Beats Chat GPT for the first time! - Grok Bot 20% Averge ticket $281 - ChatGPT 18% Averge ticket $241 (Meta had bogus results because of the intergration into its own shopping system). - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Pa3E4Qnl0WGZ1emo4Um5qTExtUURXWjZOX0xyX0FTUThwTlVXaVhKdU9zQl9lU2pSeTEwd2JKejhEdUM5WGN3VXplMTRkMEpIUDRxdDJscmlob1pianZSSi1ucTM?oc=5
+• AMAZON UNVEILS AI-POWERED WORD PROCESSOR, SPREADSHEET & PRESENTATION APPS $AMZN has unveiled Quick Docs, Quick Sheets and Quick Slides, its own suite of workplace productivity apps designed for humans and AI agents to work tog - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NcWNFYVNULUdObjRGOU92TUljdEphMGJYQnF4b0EzN1JCaThIMXF0ekMwU0RsQkVwS1RJUlV2SWxORmNhUWZCR29lQjFGOExTZzFkVk8zNXhrVHJaZ3Q4NlRfcw?oc=5
 
-• I'm the CTO of a company that builds AI agents to hack apps, and I hacked my school's network at 14. If I were starting in AppSec in 2026, I'd spend my first year on the basics. Coding agents now write most of the code, and someone still has to know when that - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zeVc5dHFRYTNIOXRFTVRaLTlnaWd3RFZNS0drc1dQQmFlLWtSbm5VX3hHQm9kVVpUTnBYaC1BeThPdFVfMndVMTAtNmRrUGJRWVBUbFlhQ25HbVE5bThB?oc=5
+• We're proud to announce Cyclops, our autonomous vulnerability discovery system. For each dollar spent on tokens, Cyclops found nearly seven times as many vulnerabilities as a frontier model's API. Cyclops runs a team of AI agents that attacks a safe copy of - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJY1kwZWF6ZElmSDQ1akNXYXQ2LWtDQVV0ZXNmWjVrUUlHZ3Nla2JIMFY4V0lWRVVnTUdKdThUenFfT21zQU5VQ0l0YWZOdDg1d1lhVUxfR2JVbFRud014LWNpYw?oc=5
 
-• AI agents could help traditional institutions overcome 24/7 #crypto trading challenges: Catherine Chen https://t.co/2fofRbxbxS - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CalVhaTlySGJwWEZHM0I2dlRURkVMY3RmcnpWcFJtSC05WWMyVWZfVVZ6am5HakZWRWN5UXlIcTE5bTVQQ200Y2JJUHZ1a1NWM0lIeW1zODk5Y1RzQVRr?oc=5
+• Japanese IC package substrate maker Ibiden outlined plans to build four new factory buildings in Gifu Prefecture from 2030 onward to meet rising AI chip demand. Construction costs for the four buildings are expected to total roughly ¥2 trillion. The investment t - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pMk5mQWVNc3Foc2RjX0RhYVA0NEh4Y01JOWpjelBhTFVmVTBlNkNqZnpIb1d0cHRObDVhNk1Jb3ItbkRwdlVfN0Y0NFhLdlBfYmxON3I5T2ZQd2xU?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
