@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 01, 2026
+AI INTELLIGENCE BRIEF — December 02, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Amazon takes another shot at productivity software, this time with AI agents - Ars Technica
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOak9GaU1TRWJOcW9PSDJpX21ENm1LZXpPYU1rUnV6NWFUVzlCUm56WUNaT1piNWp4aXJzMS1XS3g0Y3VFSWhVbWJUbG1VV3hhRmF4dnF5RktMZ01hS09XNVRGbllDR3pId0N3NlRuMUZraDh2WW93REVKMkdxUzlXTV8wMnFuOWxScnBLaU04aExJOWFIQ1QyRkY1R0ZRSkZNczBvN2xmYUg4S285TEJPYTJDUElqWktKdERHTFVDR1VZOTZMNzh6RmVZMA?oc=5
+• With Becerra in the wings, Newsom moves to speed up new AI safety rules - CalMatters
+https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm1iSVNhREgza1hNbDVHSnBGUlNBWmJ6SHVaZTZadTlTS3NUOW45OXY5Ylo0cmlnMVZPRDdUN09aY3hGX0hTampQeXBmaXV4RUdZeXBrU29MQWV2N0ZycllEMW1hdDE1RURBLWNkcEV6ckJYV1ViZmFPWVhLX3FnZmNPUXRNNnFqbTRZQ1pfa0NjcDdVak40SjdTeFVFRUFPcTFDLXJRT1Jzd3NKRk1zVkR5bmw1dw?oc=5
 
-• AI safety group urges lawmakers to press Huang on Nvidia chip diversions - The Hill
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVPMVZzUm00c1JfV3M2OFNYOVhCWk1hbFZyQUlIYTRDWEVfQXFNeHY2ODZMWi1laFhYOGVKZENEc0pMdm9RS3g5RXVzOEtkX2hyWU1EbGR4SHRoTWZzbXd2LURYZW1iWmZKeGtjYUEwQktZT3NsQ1g3aEQ1Rk1aMi1DYjZocknSAYwBQVVfeXFMT2xiMnFQMktFQ2c0VG9NRllZUnhCeWlNNkZfQ0hZV1dXX2w1SnYzb1lfZzhlMnp5OHNEdlJrNm5iZGVrdHNnTVdCQnllMlY2WmExV3RpbzU3T2hDZDNHZmc1c2lRNzRfUnd3Qk9Vck95emNjRlZpQmNTOC1IcGtOYmU5VDJuYkVPRlNmR2E?oc=5
+• Cloud Data Strategy, AI Agents and the Modern CFO - WSJ
+https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXlZaTRMeVJhenJPZXM0bEx2dzV2WmNsOHJLVFpPUGFiM1VmbjJhRlE0QVlJUmhleVEwb2RpeGVNMHpHNHk5N0lsQy1mcXUtajhUdHVaMTlQMGdSbWV4VXItbkJINVJOM2RhaUhJRFlWQ3M5UkY4b3NvVW5LSllFN1BQQ0dDOUc1Q2dvcWVKSGFtWEMzdmlnbWpB?oc=5
 
-• Govern AI agents for GKE with Agent Gateway - Google Cloud
-https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDBwY3BDNDk5UTZBd0o4QXRIa2FoTXpBb1pjUDlkN09uZ0t4bHdLYkd4WnczV3p3Q0hHcVI3Nkg5TDd1X29EcDRNcFVoQWJnVi16ZWphWUhHcG5hS0l5aUpzRzRHV2tmV29lMDRMWVFwVURtbkY3SmZSQzlRSzNYY2dwLXhvR2h3Tk5OM3NQTEZScXM3MXVjNw?oc=5
+• Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. - The New York Times
+https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology - PBS
-https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3dOQkxqQU9iYWNwb2pwY1FBY2ZEVF9kT2lBOXBoejliLU9JWVBFaWxqaExrd2hRTUl0WnktaGROSTQ5Zm92SlNpaEhGMlM1U2tONVU3Z3ViM2NvLTFPbFphZTljM3B5Ni1ta0VCMU5iQ0g3b0hPeUxEY0RKMU82TGxPY3ZfSUJkWjc2SGhmZ2I5VWRwNmsyeW9ScTk0UU9vQjhLU21HUlZMWVB2a05MSFhxZzZNUDZVdE0wSm9HONIBxAFBVV95cUxOM1R4dmhuVkRPdm5ZNk42TWx6aUR6UUdZUllOTG9GYVdseFVja1FoQ2JEWWRMNlFzX1FqWUNjalRJc2tPUGh5WnI3THJjbV9aNlRJQ1NBQnNWeWY3Uk5iUTBnVU0zZmgtSVNYT2lvWDUyelpwTmc1MkJWZ1RZT0hGQ0ozNnlTZmNaVEZPMWlFUHRxa3YyZV95OUZVTVJ1TkpTYVIwb3VQbk1xbW5RbEp1N3Vna0NRWWx1Mm41NFFuaW9SSHVW?oc=5
+• Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC
+https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5
 
-• Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters
-https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5
+• Huang Says Nvidia Chips Were Diverted to China, Reversing Denials - Bloomberg.com
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5
 
-• Nvidia names new compliance chief role reporting to Jensen Huang - CNBC
-https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5
+• EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters
+https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5
 
 === TECHNOLOGY INVESTING ===
-• AT&T, AWS Bring On-Demand Private Cloud Connectivity to Support Enterprise AI Workloads - The Fast Mode
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxNck5WSF8zYlJRNDhBSzhHZGlkdm9NOE5iNERUTUxYZk5zbExWdzRNeGR5X240ZFNONFA0UzhwYWZTMkczNEpKMURlN3Bac3VkSTYwd1NHRTRMb2NEODRZVHJSVHZTVS1GdnZLU1pYQTFMXzQwUWFtRVNqQUZDc1Vwd1pOSnF6cGVGb29sMkVyWHlpNC05LWh3VllkenpUSzMxYW9teDE4aVNoOWx2dGxwT2tsa0Nibk9oTlhkVElBN25LSEF6azBldVh6RkdNbmVwRnI5bWF6RW4?oc=5
+• India's Jio to form $480 million enterprise AI venture with Accenture - Reuters
+https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5
 
-• AWS Gives Connect Customer A Bigger Role In Its Enterprise AI Strategy - Forbes
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUlTX0JnMG1mZFpTaEZqNlF4cjNOU0dVRVJaUHFGX0xFb0pLbm16TzNDOXlMcUUyVGFud0JZMFg1blA2T1Y2X2RJYWJIcFRBaUlXdjhTZTVtWlVUVGhWOV96VXEtaVZfYkExeTgzbkFGSk5rVXRhNzJ5eFlwcXU4aTU2NW9GemhSZndXTzFsdjdyR1lhU3B4N1Y2Rl83cGpvQl9TT0JmQ0d6MWZsRWprSEdVRE9DXzBDU2FtcFZR?oc=5
+• Celonis launches Enterprise AI Platform, specialized foundation models, Apollo AI harness - Constellation Research
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTNXeXpka01oYTlMRHdWc1NEenh0ZDBoM3g5YWg0d2lBUTIwX3hxZXEzSFVENWFJbVYwOTJsTTNDVm9EdmdXbFEtNXRySDVFa2lLYXFwOEdiaFJoX3dzUkpybnJxVG9pZkhJbklBdlJlZy1weHhRYTZYRXRoTFRHTkRLYVU4cTRieXZuREh1MWFHemtza3RISVRTSE05Nko2bG1mYTdBY1ltR2VmaTJQbmZQTGRUUXd0cXRtaXlXUTJZQQ?oc=5
 
-• Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows - Salesforce
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQODROczdjemtxa2xCUW9mZUVzMVBKYndOdS1YZmVMRXotaFlIRWs4cEwwTFpGd19LUVpXWGJ3WmhUMWpJVHFUMGN0SWRlSmtZamoxMDdTM2FjLUFmREtWM1l4R0FOZlZ5WmZTMjBHcXktYXJ6QXk5SjhBQURkeU4zRVlvN2wxbFE?oc=5
+• AWS Focuses on Enterprise AI - Futuriom
+https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0NjeUgtZEN1WkFybnhkQWdzLUtlOHF0RVNucVZoU0xfNkxTT3hjZTB1dXZhQk1oYzRFV2dOTm5ORkFCdjI4a3lqUVljTzRHbVFNWGppeWxGZS11clExSTluc0lHQ1FSMHV4NlJUY2dpZ3M3VHdUbWw0QWlBSmRuLQ?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• AMAZON UNVEILS AI-POWERED WORD PROCESSOR, SPREADSHEET & PRESENTATION APPS $AMZN has unveiled Quick Docs, Quick Sheets and Quick Slides, its own suite of workplace productivity apps designed for humans and AI agents to work tog - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NcWNFYVNULUdObjRGOU92TUljdEphMGJYQnF4b0EzN1JCaThIMXF0ekMwU0RsQkVwS1RJUlV2SWxORmNhUWZCR29lQjFGOExTZzFkVk8zNXhrVHJaZ3Q4NlRfcw?oc=5
+• $CRWD & $NVDA PARTNER TO STOP ROGUE AI AGENTS IN REAL TIME Crowdstrike is bringing its Falcon Guardian "AI Kill Switch" to Nvidia's OpenShell, a secure environment for running AI agents. The integration allows security teams to detect malicious - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE10czEyMEh3VzRuUi1Eb0NxUFhlSlJPNkdYckRpWFRSQmNoWFZWYXFwZ1I3dHFOVEVXbzBYeS0xRGRmX2xTRVZISGh2MXZHTFJjN0xxdWkxNTloeXM4RVlrWHRVMA?oc=5
 
-• We're proud to announce Cyclops, our autonomous vulnerability discovery system. For each dollar spent on tokens, Cyclops found nearly seven times as many vulnerabilities as a frontier model's API. Cyclops runs a team of AI agents that attacks a safe copy of - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJY1kwZWF6ZElmSDQ1akNXYXQ2LWtDQVV0ZXNmWjVrUUlHZ3Nla2JIMFY4V0lWRVVnTUdKdThUenFfT21zQU5VQ0l0YWZOdDg1d1lhVUxfR2JVbFRud014LWNpYw?oc=5
+• $NVDA - JENSEN HUANG ACKNOWLEDGES NVIDIA AI CHIPS WERE DIVERTED TO CHINA Nvidia CEO Jensen Huang acknowledged under oath that some of the company’s AI chips had been diverted to China, according to U.S. Representative Gregory M - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UTDBxZmwyUXV6MVpQTjZhSHpwYWtZcVlZTHJKdmdzS2VtWElwd1pZWldGRGptZm1DTEdJQUhEVkJiMFRGOEJpLXNMZ2dmOXYzMk5iUF9FelU2YXhZd2c?oc=5
 
-• Japanese IC package substrate maker Ibiden outlined plans to build four new factory buildings in Gifu Prefecture from 2030 onward to meet rising AI chip demand. Construction costs for the four buildings are expected to total roughly ¥2 trillion. The investment t - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pMk5mQWVNc3Foc2RjX0RhYVA0NEh4Y01JOWpjelBhTFVmVTBlNkNqZnpIb1d0cHRObDVhNk1Jb3ItbkRwdlVfN0Y0NFhLdlBfYmxON3I5T2ZQd2xU?oc=5
+• NVIDIA and @AnthropicAI are helping businesses put AI agents to work while keeping control of their data and access. We’re excited to be doing this work with Anthropic. #NVIDIAGTC - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSlpTREdsZXV5Q3M3RVNRZTJuS05ZRS00Zy1BT0Vaa0pFZk9jam1HYWdpT0p3aHdvRl9ZS1lNM2VlTlQyMTh1OWM2SWlIOEE2eVdmajhaV2Nua3c?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
