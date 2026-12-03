@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 02, 2026
+AI INTELLIGENCE BRIEF — December 03, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• With Becerra in the wings, Newsom moves to speed up new AI safety rules - CalMatters
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm1iSVNhREgza1hNbDVHSnBGUlNBWmJ6SHVaZTZadTlTS3NUOW45OXY5Ylo0cmlnMVZPRDdUN09aY3hGX0hTampQeXBmaXV4RUdZeXBrU29MQWV2N0ZycllEMW1hdDE1RURBLWNkcEV6ckJYV1ViZmFPWVhLX3FnZmNPUXRNNnFqbTRZQ1pfa0NjcDdVak40SjdTeFVFRUFPcTFDLXJRT1Jzd3NKRk1zVkR5bmw1dw?oc=5
+• AI Agents Will Move Healthcare from Scarcity to Abundance - HLTH
+https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUwtN1pOQV9qYXJRanAybVJhSjVuNFIwM3dPVlFTX2xtNEVEYml5YTVNR3FLV0Z0RWtjWU0wbFFfTjY1eE4zQmozN3BlSDZ4MVA3SEl4X2UtVXluUV9ITFRoN1dLb0FzUk5CdU1jc0I4NWQyQWxhb19nZ0lnbUgwZmJzUURMeURPWmp6U3BuTmZ3elRmRVpR?oc=5
 
-• Cloud Data Strategy, AI Agents and the Modern CFO - WSJ
-https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXlZaTRMeVJhenJPZXM0bEx2dzV2WmNsOHJLVFpPUGFiM1VmbjJhRlE0QVlJUmhleVEwb2RpeGVNMHpHNHk5N0lsQy1mcXUtajhUdHVaMTlQMGdSbWV4VXItbkJINVJOM2RhaUhJRFlWQ3M5UkY4b3NvVW5LSllFN1BQQ0dDOUc1Q2dvcWVKSGFtWEMzdmlnbWpB?oc=5
+• Will conversational AI agents be the next evolution of advertising? - www.thecurrent.com
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVGd3AyT0tUd2xzenRGdGlDckdDNWpOaFBuOWJUMTNfYk53YVN2eGhJZ3hyYi0wUkFRQ1JuTFRvb21pby1ZVDdSRDJvM21ydGJ2OUNieHNsb0ZvOWJMWlRLb1JHamZsbE02TDcwY0laWjZ5MHVNbFZQWXB3Zk1wdXZwcFNCN1FoS05Sd0ZWWjRkR3h1VGpBR2FkVTFsdnZBcjFIdFd6MVo3bFpjN1E?oc=5
 
-• Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. - The New York Times
-https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5
+• AI agents learned to talk big in 2026 - IT Brew
+https://news.google.com/rss/articles/CBMid0FVX3lxTFBRanZiSnFXVWd0bzVQQ29DQTQzNkYtdmZVNS1yMi1nb0UyZlptVDVHTlUwdzRyNmxubWpxYkxuZDd4V3kwVmRUNmJueXJpeENWaWtMTXBQWHptR3ZsSDd3dmI4LVZGRVFDYlVIT2FaaXpsNzBaTGRj?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC
-https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5
+• Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal - The Hill
+https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjg2bF9zdDR1cU5TZ2dPTFlVWndocTAteElxdzdGMW55aHNBZEdkODBScTdxT2ozSnNmbkZXeXhqcHZFMy1kNWJ3c1lJYVlmb2NYMml4QUd0OVgwUGxIM25ERHo3NWtkRE1Kb01mdmVkUkMxZ3NwcTZaOXdxcDRVRlEyZ3c2cjg5R0xKVUhtMktDNmF5Nk5HedIBngFBVV95cUxOTk1OMGVZU2ROR1EtVlZ6NG5YWkNGR0lDdHo4b1FtS1RFQ2l4VnV1SmFBcFMtYjZ1U3ltLWwxMDE4QjZOUkVZeDdpc09YN2VMd2VxYnNrc2ZBaWZ4N0NjeEpESEN4cmhkSDd3MDdQczJpSTlsQlZOVTZqOUI0czRTYXJhY2hhSTBiV2w4cE9yVG9tMXYtaE5PQ1ZPNWtwdw?oc=5
 
-• Huang Says Nvidia Chips Were Diverted to China, Reversing Denials - Bloomberg.com
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5
+• Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC
+https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5
 
-• EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5
+• Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails - Reuters
+https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5
 
 === TECHNOLOGY INVESTING ===
-• India's Jio to form $480 million enterprise AI venture with Accenture - Reuters
-https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5
+• How Security Can Say Yes to Enterprise AI at Scale - UC Today
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPaEZ1Mml0UlpZSzJOem05UGVSOEMwTS1TQnFEM2c2T2pWTkRpR1VyeGtyanVqSXU4MUMzM2RQQ2dETEc5WEJsYkU0NXpvV3ZXLUg0aGZIUEI4RkJ2Q2RkWWJjd2RZRFcyY0FoalpaaGM5U2V0Y2NDeTZreG54UnloaUt0MWRBamhGUTVOTlo3ZjdJQQ?oc=5
 
-• Celonis launches Enterprise AI Platform, specialized foundation models, Apollo AI harness - Constellation Research
-https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTNXeXpka01oYTlMRHdWc1NEenh0ZDBoM3g5YWg0d2lBUTIwX3hxZXEzSFVENWFJbVYwOTJsTTNDVm9EdmdXbFEtNXRySDVFa2lLYXFwOEdiaFJoX3dzUkpybnJxVG9pZkhJbklBdlJlZy1weHhRYTZYRXRoTFRHTkRLYVU4cTRieXZuREh1MWFHemtza3RISVRTSE05Nko2bG1mYTdBY1ltR2VmaTJQbmZQTGRUUXd0cXRtaXlXUTJZQQ?oc=5
+• Modus Create Joins Databricks Brickbuilder Partner Network to Move Enterprise AI From Pilot to Production - Yahoo Finance
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXBLa3BJbS03S3dFVGhPX3Atdjlablp5UHBmQVlQdlVQSTloaG5XQUpBbmhDemR4N0h4RGxUOHhIRHU4YjJKNUM4UzI0Y2JfVGlfWU1UZkdtWi0yTnZVWWxlY1NfcUlYMkhCa3VWTGk0X013S3FFN3EzNjJxWWhOdDlyU21EdjFuQkgzRzBzNE1Zd1h5Y0d0Sm5xMDVRdUhJUVo1NE0xcnZZdw?oc=5
 
-• AWS Focuses on Enterprise AI - Futuriom
-https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0NjeUgtZEN1WkFybnhkQWdzLUtlOHF0RVNucVZoU0xfNkxTT3hjZTB1dXZhQk1oYzRFV2dOTm5ORkFCdjI4a3lqUVljTzRHbVFNWGppeWxGZS11clExSTluc0lHQ1FSMHV4NlJUY2dpZ3M3VHdUbWw0QWlBSmRuLQ?oc=5
+• AWS and OpenAI Expand Partnership to Strengthen Enterprise AI Security - TechAfrica News
+https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjNhMXV5enN1VUV4ZmdqRHUwbFJmYWdLbWRteEEteWJxMFBUc25RMTZXa0pmNWtucEI0WjlXV0M0UlZMNGJXZzVlRS1VLWRNenNmQ2FHM0Jqd2tkLXdqUXVVZ0dUMzIzU19CNU5HcUNUNzAxVjJfLWg1XzlfM3pMRGRFOHVVNTNIRHRCMDZhcFhyWWl5VlE?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• $CRWD & $NVDA PARTNER TO STOP ROGUE AI AGENTS IN REAL TIME Crowdstrike is bringing its Falcon Guardian "AI Kill Switch" to Nvidia's OpenShell, a secure environment for running AI agents. The integration allows security teams to detect malicious - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE10czEyMEh3VzRuUi1Eb0NxUFhlSlJPNkdYckRpWFRSQmNoWFZWYXFwZ1I3dHFOVEVXbzBYeS0xRGRmX2xTRVZISGh2MXZHTFJjN0xxdWkxNTloeXM4RVlrWHRVMA?oc=5
+• We're releasing RSI Bench, a community benchmark measuring how well AI agents can advance AI research itself, from running experiments to improving how models are trained. Spoiler: recursive self-improvement isn't here yet. https://t.co/fN8U61pwfA - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVm1hRHRVSnVjLUExTl83SlNLRXFJMS11ZXpCc2s4cDJjYlo3dU84SS1UN1g4Q2FyVjExWjVPOXEzYktiV2VKZDFNWE1hVFRPejBDa0tLQXlIX0k2a3BUUW1n?oc=5
 
-• $NVDA - JENSEN HUANG ACKNOWLEDGES NVIDIA AI CHIPS WERE DIVERTED TO CHINA Nvidia CEO Jensen Huang acknowledged under oath that some of the company’s AI chips had been diverted to China, according to U.S. Representative Gregory M - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UTDBxZmwyUXV6MVpQTjZhSHpwYWtZcVlZTHJKdmdzS2VtWElwd1pZWldGRGptZm1DTEdJQUhEVkJiMFRGOEJpLXNMZ2dmOXYzMk5iUF9FelU2YXhZd2c?oc=5
+• We found that human management science can multiply the performance of AI agents too. Example: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm's solve rate on frontier math problems. 35% → 78%. Introducing Agent - X
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yS2FOYzlobGtDeDhRekk3eDN1TUcwa3BYSmhQY0g5UEV2YVNsY2R1dXN1V2drNUIyQW9OSFFDMHl5WEptVlhpVjNzemtMTzNRTElURU41TVhlaXd1T1lZMw?oc=5
 
-• NVIDIA and @AnthropicAI are helping businesses put AI agents to work while keeping control of their data and access. We’re excited to be doing this work with Anthropic. #NVIDIAGTC - X
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSlpTREdsZXV5Q3M3RVNRZTJuS05ZRS00Zy1BT0Vaa0pFZk9jam1HYWdpT0p3aHdvRl9ZS1lNM2VlTlQyMTh1OWM2SWlIOEE2eVdmajhaV2Nua3c?oc=5
+• BREAKING: The Department of Justice is subpoenaing Nvidia in a potential criminal investigation into the illegal smuggling of advanced American AI chips to China. Fox News has learned the federal subpoenas are tied to Megaspeed, a Singapore-based Nvi - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkc2xzbDNJSGF5U2o1SWN6TmxYU0xvYXRsUER0Y2MwM3ZKaklhWGRyaFR1cGtJTDFyYTZBUE1aWXd5OEtqV2hIcC1ndUxia0xtc1p6ZjF4X3YxR3N4?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
