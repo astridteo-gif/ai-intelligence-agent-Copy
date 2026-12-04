@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 03, 2026
+AI INTELLIGENCE BRIEF — December 04, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• AI Agents Will Move Healthcare from Scarcity to Abundance - HLTH
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUwtN1pOQV9qYXJRanAybVJhSjVuNFIwM3dPVlFTX2xtNEVEYml5YTVNR3FLV0Z0RWtjWU0wbFFfTjY1eE4zQmozN3BlSDZ4MVA3SEl4X2UtVXluUV9ITFRoN1dLb0FzUk5CdU1jc0I4NWQyQWxhb19nZ0lnbUgwZmJzUURMeURPWmp6U3BuTmZ3elRmRVpR?oc=5
+• UK secures latest AI safety pledges from major frontier model developers - IAPP
+https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5
 
-• Will conversational AI agents be the next evolution of advertising? - www.thecurrent.com
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVGd3AyT0tUd2xzenRGdGlDckdDNWpOaFBuOWJUMTNfYk53YVN2eGhJZ3hyYi0wUkFRQ1JuTFRvb21pby1ZVDdSRDJvM21ydGJ2OUNieHNsb0ZvOWJMWlRLb1JHamZsbE02TDcwY0laWjZ5MHVNbFZQWXB3Zk1wdXZwcFNCN1FoS05Sd0ZWWjRkR3h1VGpBR2FkVTFsdnZBcjFIdFd6MVo3bFpjN1E?oc=5
+• AI agents can save you money — but this is what you have to give up - NPR
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEFrVktsT2hRa3JXUHhGajYwbWctUElTbHNjRGVUdnNmLVd2WExodTd4UUo1QzNnMGNob0xxU3V1bzNGMDFBeUtjdFpuUzA4X1NCaWg3NVZ0eldZbHFpYlhLQjRVZllzUTBsVXBaZUx3WjROVWtnd3M5ZHZnUFZCWmFWQQ?oc=5
 
-• AI agents learned to talk big in 2026 - IT Brew
-https://news.google.com/rss/articles/CBMid0FVX3lxTFBRanZiSnFXVWd0bzVQQ29DQTQzNkYtdmZVNS1yMi1nb0UyZlptVDVHTlUwdzRyNmxubWpxYkxuZDd4V3kwVmRUNmJueXJpeENWaWtMTXBQWHptR3ZsSDd3dmI4LVZGRVFDYlVIT2FaaXpsNzBaTGRj?oc=5
+• House to Examine AI Safety as States Move to Regulate Technology - Legis1
+https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Senate GOP tempers boil over Lutnick’s role in Nvidia chips scandal - The Hill
-https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjg2bF9zdDR1cU5TZ2dPTFlVWndocTAteElxdzdGMW55aHNBZEdkODBScTdxT2ozSnNmbkZXeXhqcHZFMy1kNWJ3c1lJYVlmb2NYMml4QUd0OVgwUGxIM25ERHo3NWtkRE1Kb01mdmVkUkMxZ3NwcTZaOXdxcDRVRlEyZ3c2cjg5R0xKVUhtMktDNmF5Nk5HedIBngFBVV95cUxOTk1OMGVZU2ROR1EtVlZ6NG5YWkNGR0lDdHo4b1FtS1RFQ2l4VnV1SmFBcFMtYjZ1U3ltLWwxMDE4QjZOUkVZeDdpc09YN2VMd2VxYnNrc2ZBaWZ4N0NjeEpESEN4cmhkSDd3MDdQczJpSTlsQlZOVTZqOUI0czRTYXJhY2hhSTBiV2w4cE9yVG9tMXYtaE5PQ1ZPNWtwdw?oc=5
+• Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5
 
-• Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC
-https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5
+• TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech - CNBC
+https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5
 
-• Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails - Reuters
-https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5
+• WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS
+https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJaaGIyNVhrSFZydWh6OXZHMGtvWGdjdlZzUjdwZHFmSWVVd09VeGVfVHdFcEo4cDdraDltcXpGVTlldWZVRTUzQi1kTkVRR1FnUVFPc3VxWmhWVFhDWTJQVHBTS3BSbGgyNTVvTEFIczJoS1hzZFBDMlN3NmViWFRVSmRZcUFETVVIMjlteENrZjBxVkcybEhiV3prZmR4dkFYc1dGWlNHaTQ1c1VDQ0JjNldJdDZTYkVlekVwNkNaV1h1MHdZMUN3SVhzLXctM2fSAdcBQVVfeXFMT0JWaEo4VU9XcjdTdXpCenVlRXV3T1FlVmk0ZnE0TUVZLXAtVF9GQmhvR3Q0NENBd2tjT0YwTmM5a2FUdzd5SkYyX2t4aVkxb2RtNzNtcUNoY2pESDlmYkRfbWc1QjZIZGZsc0RiTThraWZaazJyeThpa2hfMGsyTDVzb3hPY2x0SXFqR1hxOC04RmpYNm5LQ2pTTEhPbUlqT0dvenN3eEcxTzhEZHlReHJRU1p0ZjZUYWtqX0dtbEZJaklnUjRETC1iMXExSTRZQ0tSLW14TGM?oc=5
 
 === TECHNOLOGY INVESTING ===
-• How Security Can Say Yes to Enterprise AI at Scale - UC Today
-https://news.google.com/rss/articles/CBMikgFBVV95cUxPaEZ1Mml0UlpZSzJOem05UGVSOEMwTS1TQnFEM2c2T2pWTkRpR1VyeGtyanVqSXU4MUMzM2RQQ2dETEc5WEJsYkU0NXpvV3ZXLUg0aGZIUEI4RkJ2Q2RkWWJjd2RZRFcyY0FoalpaaGM5U2V0Y2NDeTZreG54UnloaUt0MWRBamhGUTVOTlo3ZjdJQQ?oc=5
+• Seeing the future with enterprise AI - MIT News
+https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHNsTXI0LUtSNDNQYTgwZDlDMG1zWVJGdnNkZkd4M01lNWxXLVFmeDc0S3FFRUpUelNPYXNjYUQzY01PMUtnZlh3OW9JRmMzTUhPY21zSU81cG9MUno1eGNMcGtZWDYyd2J0OTlqNVZBeHFzUFZjVUJNMDhLdG95UFFoM2tRS1d4ajBSZkF3?oc=5
 
-• Modus Create Joins Databricks Brickbuilder Partner Network to Move Enterprise AI From Pilot to Production - Yahoo Finance
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXBLa3BJbS03S3dFVGhPX3Atdjlablp5UHBmQVlQdlVQSTloaG5XQUpBbmhDemR4N0h4RGxUOHhIRHU4YjJKNUM4UzI0Y2JfVGlfWU1UZkdtWi0yTnZVWWxlY1NfcUlYMkhCa3VWTGk0X013S3FFN3EzNjJxWWhOdDlyU21EdjFuQkgzRzBzNE1Zd1h5Y0d0Sm5xMDVRdUhJUVo1NE0xcnZZdw?oc=5
+• SAS Accelerates Secure, Simplified Enterprise AI Capabilities with HPE - HPCwire
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHhkYkk4djBxa3ZjUEpuMlZFSzUtMHZvMXJXSEJxT3ZsWThhdHZZWmZPQXh0QUxmZUhSNE1MMzJ4WjBIVFp2Zm00dHJ4Q3VPZTlYWHBGRm1XQ0VNMmNWQ3R1bGJqWlZpNkZ5NHMzZzZQdXBnQmhmQm1EOWEzdlkxOVBxQ0pYR3ZUVW02ZFZvai10Wk5RLUZWODk0anZnRlE0U2dROWZ4LTQ5ZllTRkdrTU15cUJScWtrRWVZ?oc=5
 
-• AWS and OpenAI Expand Partnership to Strengthen Enterprise AI Security - TechAfrica News
-https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjNhMXV5enN1VUV4ZmdqRHUwbFJmYWdLbWRteEEteWJxMFBUc25RMTZXa0pmNWtucEI0WjlXV0M0UlZMNGJXZzVlRS1VLWRNenNmQ2FHM0Jqd2tkLXdqUXVVZ0dUMzIzU19CNU5HcUNUNzAxVjJfLWg1XzlfM3pMRGRFOHVVNTNIRHRCMDZhcFhyWWl5VlE?oc=5
+• 2027: The Year Enterprise AI Faces an Accountability Test - VMblog
+https://news.google.com/rss/articles/CBMijAFBVV95cUxObHdRd2xEUmtPNzMyaGNVZ0pCdDdrQlFXRUJQd05KdWFZaTR6T0ZPeHFZb1NnM3JIY3oxTmd0WWZ2dnd5Ul9rTW94RmNkUFRjaEZFT0U4Tk5lajRsc19BT1VmZzZQOUVUejJjT256OHBwWk51RU1pMzdjSDJWdVdOOWtMekdScG04cXB6cw?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• We're releasing RSI Bench, a community benchmark measuring how well AI agents can advance AI research itself, from running experiments to improving how models are trained. Spoiler: recursive self-improvement isn't here yet. https://t.co/fN8U61pwfA - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WVm1hRHRVSnVjLUExTl83SlNLRXFJMS11ZXpCc2s4cDJjYlo3dU84SS1UN1g4Q2FyVjExWjVPOXEzYktiV2VKZDFNWE1hVFRPejBDa0tLQXlIX0k2a3BUUW1n?oc=5
+• Today, in collaboration with @quadrillionlabs, we are launching QualsBench, the first public benchmark that tests whether AI agents can conduct independent computational research under uncertainty. Independent research, confronting the unknown, explorin - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4TnpXVUlYaDZTVmxVYXgyLWtfVm1GQmlyUGctalZDVTl3UFZzY2RnelFNcDJsNG90cVZYaWo5WW9rWG9xaERkS1FXRHJyLXNkeUxvZ2d1aFVKUGs?oc=5
 
-• We found that human management science can multiply the performance of AI agents too. Example: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm's solve rate on frontier math problems. 35% → 78%. Introducing Agent - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yS2FOYzlobGtDeDhRekk3eDN1TUcwa3BYSmhQY0g5UEV2YVNsY2R1dXN1V2drNUIyQW9OSFFDMHl5WEptVlhpVjNzemtMTzNRTElURU41TVhlaXd1T1lZMw?oc=5
+• China's Alibaba and ByteDance gave feedback to the Trump administration on the conditions that Washington planned to impose on sales of Nvidia AI chips to China, a congressional committee said https://t.co/JHhDiXfCgn - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aOGVoenBTdEkzS3hCcWhsZnBITnVVcDdNOHVzOF9FTTR1YXB3YXIxcTAyNmNXWklkbTJxaktEa05VR1hQd0Q0a0o4Ynl0M29TZjhPdXhOMTBCeWx1?oc=5
 
-• BREAKING: The Department of Justice is subpoenaing Nvidia in a potential criminal investigation into the illegal smuggling of advanced American AI chips to China. Fox News has learned the federal subpoenas are tied to Megaspeed, a Singapore-based Nvi - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkc2xzbDNJSGF5U2o1SWN6TmxYU0xvYXRsUER0Y2MwM3ZKaklhWGRyaFR1cGtJTDFyYTZBUE1aWXd5OEtqV2hIcC1ndUxia0xtc1p6ZjF4X3YxR3N4?oc=5
+• Today we're launching OpenVerify, an open-source community pushing the frontier of verification for AI agents. We provide simple APIs for you to: 1️⃣ Fine-tune an ultra-fast verifier / decision model on your own data 2️⃣ Scale verification compute for the LL - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ta2JiLVBTY0FUS2o3X0FkcGo2Tkw4Y2ExeW1oS2pYcFc2SDlpdEs0dXFhSEtZS3RZUUtRSFJwMWNQSnlhUWNBTjFUVkhKbDhzamhSRjJLVnNuUWJLenc?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
