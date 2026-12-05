@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 04, 2026
+AI INTELLIGENCE BRIEF — December 05, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• UK secures latest AI safety pledges from major frontier model developers - IAPP
-https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5
+• Alignment Healthcare, Inc. (ALHC) Stock Price, News, Quote & History - Yahoo! Finance Canada
+https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoZHpVN0l2VDNsdUdkQVk0M0gwWDAzdGlhVDM2SWdmemhNUXRYNmV2Sm1XTVZHSjZzUDVBOHpzLWpGVG44cjBSVXFud2dOVDVUaVE?oc=5
 
-• AI agents can save you money — but this is what you have to give up - NPR
-https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEFrVktsT2hRa3JXUHhGajYwbWctUElTbHNjRGVUdnNmLVd2WExodTd4UUo1QzNnMGNob0xxU3V1bzNGMDFBeUtjdFpuUzA4X1NCaWg3NVZ0eldZbHFpYlhLQjRVZllzUTBsVXBaZUx3WjROVWtnd3M5ZHZnUFZCWmFWQQ?oc=5
+• Pebble’s $75 ring puts AI agents at your fingertips - TechCrunch
+https://news.google.com/rss/articles/CBMijAFBVV95cUxObkFqWDYxRFFwT0phX1B0X0xvMnY2R1JVQ0hUWGo1TkFkT2V1MEFqV3lJUk9mYk1KbjZxMnlXTWo2Rkt3YWh0ME1HX3NzSnZrMkpPNTQxSFhaT05TazJYaGVBRlJSWlFac3FSVl9XTTMwUF9fd3ZGT0dQdUJobk9kVlVNaFRTZDZZOHl2bQ?oc=5
 
-• House to Examine AI Safety as States Move to Regulate Technology - Legis1
-https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5
+• AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5
+• Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek
+https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5
 
-• TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech - CNBC
-https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5
+• A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5
 
-• WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJaaGIyNVhrSFZydWh6OXZHMGtvWGdjdlZzUjdwZHFmSWVVd09VeGVfVHdFcEo4cDdraDltcXpGVTlldWZVRTUzQi1kTkVRR1FnUVFPc3VxWmhWVFhDWTJQVHBTS3BSbGgyNTVvTEFIczJoS1hzZFBDMlN3NmViWFRVSmRZcUFETVVIMjlteENrZjBxVkcybEhiV3prZmR4dkFYc1dGWlNHaTQ1c1VDQ0JjNldJdDZTYkVlekVwNkNaV1h1MHdZMUN3SVhzLXctM2fSAdcBQVVfeXFMT0JWaEo4VU9XcjdTdXpCenVlRXV3T1FlVmk0ZnE0TUVZLXAtVF9GQmhvR3Q0NENBd2tjT0YwTmM5a2FUdzd5SkYyX2t4aVkxb2RtNzNtcUNoY2pESDlmYkRfbWc1QjZIZGZsc0RiTThraWZaazJyeThpa2hfMGsyTDVzb3hPY2x0SXFqR1hxOC04RmpYNm5LQ2pTTEhPbUlqT0dvenN3eEcxTzhEZHlReHJRU1p0ZjZUYWtqX0dtbEZJaklnUjRETC1iMXExSTRZQ0tSLW14TGM?oc=5
+• Nvidia acknowledges "material weaknesses in its internal control over financial reporting" - Axios
+https://news.google.com/rss/articles/CBMickFVX3lxTE9FVy1HdmtvQmZETTVWemlMLWNoZ3MzRGlSdElLZVVxR3VTOHhXTFNBMmVndzlSYkhLeTFYdnZVWGlnVERrb1RoZFNiT0ttUFpjMVNDd0duWW5TWXdRY0RGVF92dnNpUlFxZDB5MklhdDViUQ?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Seeing the future with enterprise AI - MIT News
-https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHNsTXI0LUtSNDNQYTgwZDlDMG1zWVJGdnNkZkd4M01lNWxXLVFmeDc0S3FFRUpUelNPYXNjYUQzY01PMUtnZlh3OW9JRmMzTUhPY21zSU81cG9MUno1eGNMcGtZWDYyd2J0OTlqNVZBeHFzUFZjVUJNMDhLdG95UFFoM2tRS1d4ajBSZkF3?oc=5
+• Everpure Sees Hyperscaler Revenue Grow as Enterprise Storage Demand Holds Strong - Yahoo Finance
+https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVFrb21NMGR1NlNZNDBVNXZJWHE4YUZMOHVfbzhfaWZpYllLT1dCeG5yeGtINVlGZEM1dkZBbElOeDRpdXNETWhIRFlFZWdIMXBPeXhGRDJNRzdPMzVRM1BaQXQ3S0hzMVBrVFZoUDFWM0xJQS1yOTYxbkZBdVhoWkRaV1dPTWhsUDRQRDlaLU5nQUE4NWlYdWNua1JXeVRH?oc=5
 
-• SAS Accelerates Secure, Simplified Enterprise AI Capabilities with HPE - HPCwire
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcHhkYkk4djBxa3ZjUEpuMlZFSzUtMHZvMXJXSEJxT3ZsWThhdHZZWmZPQXh0QUxmZUhSNE1MMzJ4WjBIVFp2Zm00dHJ4Q3VPZTlYWHBGRm1XQ0VNMmNWQ3R1bGJqWlZpNkZ5NHMzZzZQdXBnQmhmQm1EOWEzdlkxOVBxQ0pYR3ZUVW02ZFZvai10Wk5RLUZWODk0anZnRlE0U2dROWZ4LTQ5ZllTRkdrTU15cUJScWtrRWVZ?oc=5
+• Cegeka and Keyes Build a Sovereign Cloud Hyperscalers Cannot Copy - The Futurum Group
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUcxSHcwRmVWejRhUGUwWXVYSFdKRk1sRVp2WHA2WWhoMlg3eTBNV0lNWVVQajNQOHFCUUlrZjZvRTFPTFphT0p3LTIyUUhQQ2o2OF82eUY2NllDRjZHeFM0MGRaODR5WkozdFBoTVBDSFlwMERuR3VnM202dTJ6b25DeUFXaThyWUo4OG1faXYtRlJFeEVzdXBwTnpaWkJyWEE?oc=5
 
-• 2027: The Year Enterprise AI Faces an Accountability Test - VMblog
-https://news.google.com/rss/articles/CBMijAFBVV95cUxObHdRd2xEUmtPNzMyaGNVZ0pCdDdrQlFXRUJQd05KdWFZaTR6T0ZPeHFZb1NnM3JIY3oxTmd0WWZ2dnd5Ul9rTW94RmNkUFRjaEZFT0U4Tk5lajRsc19BT1VmZzZQOUVUejJjT256OHBwWk51RU1pMzdjSDJWdVdOOWtMekdScG04cXB6cw?oc=5
+• Housing Notes: Your Mortgage Rate Has a Hyperscaler Problem - The Real Deal
+https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW9xYzlUVmwwV2dJQXdNR1ZydWhVSWtwSWFTdEFFeHB0cElod3FMNlBUZVJfQkdRZUltN3E3U0JzYUN1VS1LSkRWMnhFUEVHTGtuWlZZSWxIZWRsVVpGdmJkbmxZVkt4MmF1UkU1ak1GeWxJSlVDcmxKVXZBVVljaEtXeHVwLXc4YnpxVGtXalA2WERlaThaaGhGQ0RNWWNmTDFXZW5n?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Today, in collaboration with @quadrillionlabs, we are launching QualsBench, the first public benchmark that tests whether AI agents can conduct independent computational research under uncertainty. Independent research, confronting the unknown, explorin - X
-https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4TnpXVUlYaDZTVmxVYXgyLWtfVm1GQmlyUGctalZDVTl3UFZzY2RnelFNcDJsNG90cVZYaWo5WW9rWG9xaERkS1FXRHJyLXNkeUxvZ2d1aFVKUGs?oc=5
+• Introducing Make Me a Million-Bench; a benchmark where AIs build companies in the real world. We gave AI agents $15k in real money to come up with a business idea and build it over 3 days. Claude generated the most revenue, but didn't win. What happen - X
+https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVEh3dlJId0ZCTEpDTE1hMVUtcWNXX0ktSEJxdHc1dFYwZzJndUdnRzdWVFRreXU0bVFQM243dWczLUVZcW1NbEZ5UXBUcXozcWhPQmZnX3hab1BaTGZF?oc=5
 
-• China's Alibaba and ByteDance gave feedback to the Trump administration on the conditions that Washington planned to impose on sales of Nvidia AI chips to China, a congressional committee said https://t.co/JHhDiXfCgn - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aOGVoenBTdEkzS3hCcWhsZnBITnVVcDdNOHVzOF9FTTR1YXB3YXIxcTAyNmNXWklkbTJxaktEa05VR1hQd0Q0a0o4Ynl0M29TZjhPdXhOMTBCeWx1?oc=5
+• TSMC is boosting its US investment pledge to $365 billion, President Trump said at a groundbreaking ceremony for a new chipmaking plant in Arizona that would increase the company’s capacity for making AI chips in the US https://t.co/L2AFOGD96l - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SG1OTDVfUW5QN2haVGNvQlZVSDJjZmhxSkdTYy1vcDJRblJLQWE2MWhQTDBMbXZtUzJaRVpwQUhiQlRGLTBzZnlrYXN4clk0SjIzUTdjWTg5QmY5OXc?oc=5
 
-• Today we're launching OpenVerify, an open-source community pushing the frontier of verification for AI agents. We provide simple APIs for you to: 1️⃣ Fine-tune an ultra-fast verifier / decision model on your own data 2️⃣ Scale verification compute for the LL - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ta2JiLVBTY0FUS2o3X0FkcGo2Tkw4Y2ExeW1oS2pYcFc2SDlpdEs0dXFhSEtZS3RZUUtRSFJwMWNQSnlhUWNBTjFUVkhKbDhzamhSRjJLVnNuUWJLenc?oc=5
+• $0 to $80M run rate in 7 months, profitable, with 3 people and a fleet of AI agents My AI entertainment startup launched 7 months ago. We just crossed an $80M run rate and we're profitable. It's been the wildest year of my working life and I haven't really talked - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ydi1zclQ4M0Q3NUZfNDkxbWVfTFI0MmkwRlJhdFpNWmR6SzBldzdySVlLNGdta21yUDZlWWJFZC01SXlpZnp2R2pLSzJOWnJpSUNJVmEzY0x2Rnd2SEE?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
