@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 05, 2026
+AI INTELLIGENCE BRIEF — December 06, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Alignment Healthcare, Inc. (ALHC) Stock Price, News, Quote & History - Yahoo! Finance Canada
-https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoZHpVN0l2VDNsdUdkQVk0M0gwWDAzdGlhVDM2SWdmemhNUXRYNmV2Sm1XTVZHSjZzUDVBOHpzLWpGVG44cjBSVXFud2dOVDVUaVE?oc=5
+• When AI agents rewrite their own workflows, a one-time safety review is no longer enough - VentureBeat
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5
 
-• Pebble’s $75 ring puts AI agents at your fingertips - TechCrunch
-https://news.google.com/rss/articles/CBMijAFBVV95cUxObkFqWDYxRFFwT0phX1B0X0xvMnY2R1JVQ0hUWGo1TkFkT2V1MEFqV3lJUk9mYk1KbjZxMnlXTWo2Rkt3YWh0ME1HX3NzSnZrMkpPNTQxSFhaT05TazJYaGVBRlJSWlFac3FSVl9XTTMwUF9fd3ZGT0dQdUJobk9kVlVNaFRTZDZZOHl2bQ?oc=5
+• Apple could build an App Store for AI agents - The Verge
+https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5
 
-• AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5
+• Apple Weighs App Store for AI Agents to Protect $20B Business - AI Weekly
+https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1Boc1pONVlMTUMtekszSkZuR3l1OFkwRWZnZXVwUzNHaGVndWx4SjZmOFNJSXVDZFBqcXNTZjNXblRKa2xzTXMwWnRyRU9WYzl0YlJaM0J2OFB4VjJlVWtSLVNYYUktNnZubWN4UlJOaFNPaTZnNDh5ajRHVDA5ODZVWkV5YTFMd09peVZjWk8?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek
-https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5
+• Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime - ABC News - Breaking News, Latest News and Videos
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZVYmtlSFlKM216UlJ0XzFJdGpxcEV5VS0yNnNES2NpR0dTZHZMRm1HTWZ0REhiNjNMSERHRHNaZ0g1RlNBdGRRdERJZVFlbUNsSHdOemlzMGNLbDdzcHg2U281eEZlUU1JSkdqSmFXYnhBeXZmVDAzNEdJQzFTaS1rbUdXZnlzVTZ4TFd4dXNBVHQ2ajFyNFFXb2R1N05TYkNhLXc3czgxc2ZLYVdLb3hEUkxBaGR10gG-AUFVX3lxTFB3amJyU1VhTlg4bGhTX1h4SlQ3N2w4WnR6SmU3SWRDTDdYOW40RjhST0FsZ0V6RU95ZV9ISGtHeW1yTFBndm5WZF9UdldkUXZCdDdqUWU2OENBWUd0bGxCQl9xekNDRFk4OTl4NWloNGpHSnV3a3U2UUtiUnF5em1RRzdwaWdBNEI3OVNLX0MwTzRCRTNLWVY5eEIzRFhvZWFvbk1vd25tUlpHcFlodU1aUDh6RkpvNDl0TnlxeFE?oc=5
 
-• A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5
+• Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law - NBC News
+https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5
 
-• Nvidia acknowledges "material weaknesses in its internal control over financial reporting" - Axios
-https://news.google.com/rss/articles/CBMickFVX3lxTE9FVy1HdmtvQmZETTVWemlMLWNoZ3MzRGlSdElLZVVxR3VTOHhXTFNBMmVndzlSYkhLeTFYdnZVWGlnVERrb1RoZFNiT0ttUFpjMVNDd0duWW5TWXdRY0RGVF92dnNpUlFxZDB5MklhdDViUQ?oc=5
+• Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk - The New York Times
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2c1WjRmU01hb21SVnppVkIwY0FrekhEQWF0WmMxLTB5Z0F0X3d6UkhwMTZjb3p5aU50OWwwMURvbGVrbWVULWY4ZjFIWDMwcEt1UVlwQUIxb2NDM1B0OXpmZk5KMzFrcnhuei1aVXdsUGpZV2RaSXNRaVk1TUpyTUt5bnZiUHgt?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Everpure Sees Hyperscaler Revenue Grow as Enterprise Storage Demand Holds Strong - Yahoo Finance
-https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVFrb21NMGR1NlNZNDBVNXZJWHE4YUZMOHVfbzhfaWZpYllLT1dCeG5yeGtINVlGZEM1dkZBbElOeDRpdXNETWhIRFlFZWdIMXBPeXhGRDJNRzdPMzVRM1BaQXQ3S0hzMVBrVFZoUDFWM0xJQS1yOTYxbkZBdVhoWkRaV1dPTWhsUDRQRDlaLU5nQUE4NWlYdWNua1JXeVRH?oc=5
+• Why Everpure Stock Is In Focus As Hyperscaler Revenue Starts Contributing - Simply Wall St
+https://news.google.com/rss/articles/CBMiugFBVV95cUxNbE1KbHBvX2xvbzBTcnhwQkpIMEo0Z2RMRC01X1BhWG9Va21XNjEyR3JwaUVleGRfdkpBUnNIbHVDd2RIY3hHekhPUWZHWXJzYlZvaHl5ck1kYjQ1emM5V2hTQ2lXTTh1cWVOTHVGUFRKanFtakVLLVpPcGFyZXlEVkxSTndtVGVnckVhZDBqc3ZuMVhuSlRSVzktc2Y2VkVzTm9FbExpUGhyV0FmajRJRW5GN1c0b3NCZmfSAb8BQVVfeXFMUGhIbmtHbzl1R1NXOGh4cFRDT0NkRlJwVi1uYVZsZS1MbjBwX1FUeHRqajdJRkJlWjBPY3ozZVh2Zk5FQnhZOUlra01GYVo1bXU0TU1peUhDQ1ktU01EMDNjY3lKc1ZCVUJmQ0NIWUQ0UXpKMWRmTW93bHdkME14N2s0aEFCYmkwak5hdTJOX2NtQ1VHNU1OeDV1STVoOWx5Njd4dVVJYU5DaExpdHQ2QlBYNjFZRWZvb1pFQjJvMTg?oc=5
 
-• Cegeka and Keyes Build a Sovereign Cloud Hyperscalers Cannot Copy - The Futurum Group
-https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUcxSHcwRmVWejRhUGUwWXVYSFdKRk1sRVp2WHA2WWhoMlg3eTBNV0lNWVVQajNQOHFCUUlrZjZvRTFPTFphT0p3LTIyUUhQQ2o2OF82eUY2NllDRjZHeFM0MGRaODR5WkozdFBoTVBDSFlwMERuR3VnM202dTJ6b25DeUFXaThyWUo4OG1faXYtRlJFeEVzdXBwTnpaWkJyWEE?oc=5
+• Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins - Yahoo Finance
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3gyRXlpVzJNakdVMlNQZlZuQUtCejR3MFRUSGlKOVFoT0t5ZVBrVWlPVEJRZFNNMWx4X1R0aWt4Ym5pTE41Q09oUTB6VTg5akhjRmxJcUFVM21MLVpNZ2ZnOGJid2N2T2ZZbDg2TXNfYTdhOTR4SnVpSVRCU3FWbWJfNEVxRS0tVE85QkdxZ2MzN0hERnpnUA?oc=5
 
-• Housing Notes: Your Mortgage Rate Has a Hyperscaler Problem - The Real Deal
-https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW9xYzlUVmwwV2dJQXdNR1ZydWhVSWtwSWFTdEFFeHB0cElod3FMNlBUZVJfQkdRZUltN3E3U0JzYUN1VS1LSkRWMnhFUEVHTGtuWlZZSWxIZWRsVVpGdmJkbmxZVkt4MmF1UkU1ak1GeWxJSlVDcmxKVXZBVVljaEtXeHVwLXc4YnpxVGtXalA2WERlaThaaGhGQ0RNWWNmTDFXZW5n?oc=5
+• South Korea's Naver to Shut Down Enterprise AI 'NCLUE' After Two Years, Refocuses AI on Search and Shopping - BigGo Finance
+https://news.google.com/rss/articles/CBMidkFVX3lxTE5HQmpleV9NYk1xOHVjbmsxdkpDZkNhUXM5dzFaUlVaWGtXcVhuUHY0SmhSTmRaSk5rTWZ3ZGo3SkR6NUtGVTFNMkZpeUtDSWZMcVZDN3FQcW14dHczcXFvLUdBV2RJR3BnQm1uRm4wU3lyWFJaMnc?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Introducing Make Me a Million-Bench; a benchmark where AIs build companies in the real world. We gave AI agents $15k in real money to come up with a business idea and build it over 3 days. Claude generated the most revenue, but didn't win. What happen - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVEh3dlJId0ZCTEpDTE1hMVUtcWNXX0ktSEJxdHc1dFYwZzJndUdnRzdWVFRreXU0bVFQM243dWczLUVZcW1NbEZ5UXBUcXozcWhPQmZnX3hab1BaTGZF?oc=5
+• Meeting the embodied AI agents at CoevCon - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSDB5OWNUTHdUU3ItZTRUU1Z5dzVxc21ocVcyNEU0NFdJNUtzWmVHRmc4c3hQNkktYnFwWTZibGx0anJMZXhPNEtMOFlGQ0dVcUx0bkZ6OFFyVnpib0RwWFVwMA?oc=5
 
-• TSMC is boosting its US investment pledge to $365 billion, President Trump said at a groundbreaking ceremony for a new chipmaking plant in Arizona that would increase the company’s capacity for making AI chips in the US https://t.co/L2AFOGD96l - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SG1OTDVfUW5QN2haVGNvQlZVSDJjZmhxSkdTYy1vcDJRblJLQWE2MWhQTDBMbXZtUzJaRVpwQUhiQlRGLTBzZnlrYXN4clk0SjIzUTdjWTg5QmY5OXc?oc=5
+• Gavin, with respect, it is inaccurate to say the Biden Administration’s policy was to permit the export of previous-generation data center AI chips to China. The Biden administration’s policy for AI chips was to set a line and never move it up. This was explicitly sta - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNU8wb0d4amRidGNnYmd4ZHhMRENXR0k4djA4cW1wdGJtLXJZUGZnWXhtV2JIZU9LdFdRQTdTS3NqSFlXTTRybVVneXdDT2tnSHB4aTF0VV9MWHJqWlZ0cXQ0MDU?oc=5
 
-• $0 to $80M run rate in 7 months, profitable, with 3 people and a fleet of AI agents My AI entertainment startup launched 7 months ago. We just crossed an $80M run rate and we're profitable. It's been the wildest year of my working life and I haven't really talked - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ydi1zclQ4M0Q3NUZfNDkxbWVfTFI0MmkwRlJhdFpNWmR6SzBldzdySVlLNGdta21yUDZlWWJFZC01SXlpZnp2R2pLSzJOWnJpSUNJVmEzY0x2Rnd2SEE?oc=5
+• Apple has financial reasons to be reluctant. Upending apps in favor of AI agents could jeopardize its $20 billion-plus-a-year App Store business, plus the roughly $20 billion a year it makes from its Google search agreement. - X
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbTJfS3ZXbVZSNTVnV2NmT0wwSkt3Q3ZqUUFVMHN5NnV5TGZoNzlUcF9weUtLdExXMVFnc28tVHFlbTJSVW9oNkcwaUpVRVVUU0I3WjZzbmlDNFVScXJqNQ?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
