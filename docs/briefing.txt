@@ -3,43 +3,34 @@ AI INTELLIGENCE BRIEF — December 08, 2026
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Alignment at Machine Speed: Eliminating Human Sample Annotation in Agentic Alignment - Cisco Blogs
-https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkgxRExOazZHa3JKalJqWHM4bXVLeW1ENUIwbS1zQ3JqU1cxS0hiWFA4Nnh5XzRtRlZacUtRTEJEdWxpZFhwbW9JVGFiS3hFOWZNQTRQd2hGVHk5U3BVakRfX0E2QVF1VVQyeXFXUUFUblNxRUNEbmh6YWczb2dCUnB5NWZHbGJnZVFtbTRTb2tvMjRaZ25zSC16bGdPeE8ySW8yY2pKT19zb2hibDNN?oc=5
+• AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog
+https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5
 
-• Flurry of new AI safety legislation put forward by California lawmakers at state level - Los Angeles Times
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5
+• Concept raises $18M to teach AI agents how to be good coworkers - TechCrunch
+https://news.google.com/rss/articles/CBMingFBVV95cUxPbGtCeUloTnptY2ZLT1lKMXQ3Z29PcE8yRE13cTJyMlUzdFlQRjhmaE5vMjFtcHM4dHZ6dUJ6Q1VLUGZaZDNDRWFwYjI3QjBvZDdQNlVyOWtUY3VpdjdCdnVPaU5OLWpRaHhvWkxFbnpuNEZ1ek9kUkdFOVNvRDhfZHJNS041bGtycmVxcnVhanVjNXNRbnJpS3pjX0Jxdw?oc=5
 
-• AI agents for retail customer service: returns and exchanges - Sierra AI Agents
-https://news.google.com/rss/articles/CBMibkFVX3lxTE4yX2ZkSWVaQms2aUhFbGYyY3ljZGJBek5Ya1BzNDhDZTRRLUdKLWN3SHU2SFRmY0VxSG40eDh4cmV5UTVQbjB5Ri01b2VsUWt5QUxkSFJWS3hBVHZHVFJvaU1KdW1RZ1BYNDFVV0FR?oc=5
+• Principles for AI Agents Accessing Customers’ Bank Accounts - Bank Policy Institute
+https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZjVHRoVlVCUW5qWV9zdXc0UHZLVlJ1RjloSndYV09JOUJfOGJ1ME52OUc0c2lSX3hrTkFtd0gxY0FZajlHcllNSW9UZTBCMWxKVFNEbTl0a0IySnIwZ3F0TjJDYXMyMnNwMFFYa1I0b3NITk5RS2ppMFlKZXM5Zw?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money - The New York Times
-https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVBlUmNpSkFXZmd4U1VPTFE4MUZLQlNONlI0eFVJZzBwa2FScTgtVzVGLXNyVGJZWmNMUWEtMU1WeXJucEdZaTQzQThhd1RJMGVuYWpVWlN2NWlWWkJwejVKZFFyMmZXRDE5MmkwTUZFZllwTGZOSXVTemcwUjE0Yk5YY05FaU9pRUF2M3BxaEIyc3ppallWdDBGdFE?oc=5
+• Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5
 
-• Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
-https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5
+• China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5
 
-• Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week - CBS News
-https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5
+• Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5
 
 === TECHNOLOGY INVESTING ===
-• DatologyAI Raises $100 Million to Build Enterprise AI Models - PYMNTS.com
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2FUNHUzdGRCbXhtN0hzZzdLNkQ4dGoyX0JkbldqSmxTazhMWGlvZ18xejNMWDVUWjVMV1Y4eEVHLXJjVWZoUDh3T2xDM0MwbEVaeXpGXzU4ekhqYWZXUmtnSDZJUW5NNFJnbEl4czkyYlBCMmExTWQ1NTlMclAyeXJVZGxFZjdrbnpsTzNYc0tCbFFHd19UUkRRbzhKRTEtNE1pM1FIS25rdjlLT1N6XzdB?oc=5
-
-• 10 explainable AI tools and evaluation checklist for enterprise AI - TechTarget
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1NseEdRSkVNalNralRkSWU5WW1La0c4QUlGRUhWb2VaWmJOSFhvZ041UnoyN0ZabTl1OHRHdEFIbXlrLWgwZ3ExcVVndEtvYnlWWGZFTmtMTWY2blR2V3dCdXRJRWtna0hOMGRlREtOQU90ZTJ4czBLakVpSmJaampVeFk3aWF2T3ZYWDczNG1JOWpDUUdBUXhCT1B1bWg3bmhJMmpoSGhOdw?oc=5
-
-• Kora Security launches with $20 million to deploy enterprise AI agents - SC Media
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0VvTEN0MHR0emJvWjZLZF95cjRJZVdaV1djYzViNXBDdWVELXpDZkR5cl93ellvT3o3bDRJNkNXeWttRDMzbG4zRi0xek5NTThQU012SFRFNGhLcm5fb1pPZ2xqMzRka0h5NGxGaHRZZzdYbERxMUplVjFLWUUteHd6Wnkzc1lneklvaW9fdEtkWGtYYjRkT0ZsVVJNU0FGRU1jcWJIbVdWQnM?oc=5
-
 === PUBLIC X DISCUSSIONS ===
-• Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly - X
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FdU1KQUlFYzl6cGlpdHlDOFlGTGpRcHRKQ1o3TlZaUFJRVUVMcF9VMU8xOFFiYnN1X204S0pCTU1ndTBOTVE1LV9TODgySHRLd2VPTm9FQ2h5UQ?oc=5
+• As AI agents take on infrastructure tasks, governance becomes essential. Explore Gartner® research on managing AI agents in production. Get complimentary access: https://t.co/d64mcHeJYF - X
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oU3poRmNjRFFRaTRJcGsxdmh2Y2JOcmZyYmJla2FpdE44WXNYOGVnRm5YSXZpMVlvamZVZGpSbkNGMHFpdzV4Z0dlUll3Z3dtbEdxcTBSdGM0Y3EyMzZZ?oc=5
 
-• Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable https://t.co/ymAd1HXdFR - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oSzZDbWU3bUtQNDBlNjRyTUswdHpBTjh5ZGZYcUt0eU9fN21HUTlPUExuTjcyWTBGMlEtUWp6QTBHUGNUdkh0MzgwaXNQMWcwc21QVEdabC1sbk5f?oc=5
+• Microsoft President Warns AI Agents Are Using ‘Neuralese’—A Language Humans Can’t Understand https://t.co/4bgIE7TCX8 - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0ZzR5alhwRmw5TFFybGJOZ2l1YUdJTFpRVkhaQWdGT092bGR1SE8zaGlUcnM5bF9jekFhbGlxUWJ4Z1JMVXcwQ2E3bTl1OWtSRno5MDFSUUJOX0k?oc=5
 
-• guys how are we tackling congnative load when managing Ai agents? - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHNnZGS1BDdVFGYjBZMWxEYjJzbUxmNklZVnlJd05GckpadmFkNERoNzBqVnozZ2ktMXB3X0JqSWVFdThNTHRIRkRVTU51N3RDX3h6elhYWFYwMXRKQWlxb29zRW8?oc=5
+• MICROSOFT PREZ: “.. AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese.” 👀 https://t.co/TugBLV - X
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wVTVJMWtvQWZmMkhnalBaTndMUzJ2YU1ZeXhuV1hsd0ZSZURCSGFMN0NjU0dpTFN2TWw0RTZJM25WSkVhOTJBY2NxQnJjczJId0xjVENJenZwVDU1dDZqNjZPMXR2U3c?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
