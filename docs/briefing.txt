@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 06, 2026
+AI INTELLIGENCE BRIEF — December 08, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• When AI agents rewrite their own workflows, a one-time safety review is no longer enough - VentureBeat
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5
+• Alignment at Machine Speed: Eliminating Human Sample Annotation in Agentic Alignment - Cisco Blogs
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkgxRExOazZHa3JKalJqWHM4bXVLeW1ENUIwbS1zQ3JqU1cxS0hiWFA4Nnh5XzRtRlZacUtRTEJEdWxpZFhwbW9JVGFiS3hFOWZNQTRQd2hGVHk5U3BVakRfX0E2QVF1VVQyeXFXUUFUblNxRUNEbmh6YWczb2dCUnB5NWZHbGJnZVFtbTRTb2tvMjRaZ25zSC16bGdPeE8ySW8yY2pKT19zb2hibDNN?oc=5
 
-• Apple could build an App Store for AI agents - The Verge
-https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5
+• Flurry of new AI safety legislation put forward by California lawmakers at state level - Los Angeles Times
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTmo4OHJwWU9udzZwYVJWOG5QWHowMzdIU3pXQWc2SUV4LTdNYmNlX1Nib0VFaWY1U243a2VacDdOZ2pmSzBHRWRGRlIyVXUtV0l1aDJYbVpRY1VhQzVyczBhdi1ITldBbjR4RUE5ZS1VVzI4c09NSGFxYkVaVXo3cVpGeU9zU1V1TGFJdlp5eXFxLWxHdnpfbG8yQUFFcFBVTGVaajEwOTdWTHptY1BDRWIwVmZVbEY5QmZ2ek9sRU5UOUJCZDZrX24xaEFHd1BPZkx1MQ?oc=5
 
-• Apple Weighs App Store for AI Agents to Protect $20B Business - AI Weekly
-https://news.google.com/rss/articles/CBMikAFBVV95cUxQb1Boc1pONVlMTUMtekszSkZuR3l1OFkwRWZnZXVwUzNHaGVndWx4SjZmOFNJSXVDZFBqcXNTZjNXblRKa2xzTXMwWnRyRU9WYzl0YlJaM0J2OFB4VjJlVWtSLVNYYUktNnZubWN4UlJOaFNPaTZnNDh5ajRHVDA5ODZVWkV5YTFMd09peVZjWk8?oc=5
+• AI agents for retail customer service: returns and exchanges - Sierra AI Agents
+https://news.google.com/rss/articles/CBMibkFVX3lxTE4yX2ZkSWVaQms2aUhFbGYyY3ljZGJBek5Ya1BzNDhDZTRRLUdKLWN3SHU2SFRmY0VxSG40eDh4cmV5UTVQbjB5Ri01b2VsUWt5QUxkSFJWS3hBVHZHVFJvaU1KdW1RZ1BYNDFVV0FR?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime - ABC News - Breaking News, Latest News and Videos
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZVYmtlSFlKM216UlJ0XzFJdGpxcEV5VS0yNnNES2NpR0dTZHZMRm1HTWZ0REhiNjNMSERHRHNaZ0g1RlNBdGRRdERJZVFlbUNsSHdOemlzMGNLbDdzcHg2U281eEZlUU1JSkdqSmFXYnhBeXZmVDAzNEdJQzFTaS1rbUdXZnlzVTZ4TFd4dXNBVHQ2ajFyNFFXb2R1N05TYkNhLXc3czgxc2ZLYVdLb3hEUkxBaGR10gG-AUFVX3lxTFB3amJyU1VhTlg4bGhTX1h4SlQ3N2w4WnR6SmU3SWRDTDdYOW40RjhST0FsZ0V6RU95ZV9ISGtHeW1yTFBndm5WZF9UdldkUXZCdDdqUWU2OENBWUd0bGxCQl9xekNDRFk4OTl4NWloNGpHSnV3a3U2UUtiUnF5em1RRzdwaWdBNEI3OVNLX0MwTzRCRTNLWVY5eEIzRFhvZWFvbk1vd25tUlpHcFlodU1aUDh6RkpvNDl0TnlxeFE?oc=5
+• How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money - The New York Times
+https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVBlUmNpSkFXZmd4U1VPTFE4MUZLQlNONlI0eFVJZzBwa2FScTgtVzVGLXNyVGJZWmNMUWEtMU1WeXJucEdZaTQzQThhd1RJMGVuYWpVWlN2NWlWWkJwejVKZFFyMmZXRDE5MmkwTUZFZllwTGZOSXVTemcwUjE0Yk5YY05FaU9pRUF2M3BxaEIyc3ppallWdDBGdFE?oc=5
 
-• Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law - NBC News
-https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5
+• Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5
 
-• Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk - The New York Times
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2c1WjRmU01hb21SVnppVkIwY0FrekhEQWF0WmMxLTB5Z0F0X3d6UkhwMTZjb3p5aU50OWwwMURvbGVrbWVULWY4ZjFIWDMwcEt1UVlwQUIxb2NDM1B0OXpmZk5KMzFrcnhuei1aVXdsUGpZV2RaSXNRaVk1TUpyTUt5bnZiUHgt?oc=5
+• Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week - CBS News
+https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Why Everpure Stock Is In Focus As Hyperscaler Revenue Starts Contributing - Simply Wall St
-https://news.google.com/rss/articles/CBMiugFBVV95cUxNbE1KbHBvX2xvbzBTcnhwQkpIMEo0Z2RMRC01X1BhWG9Va21XNjEyR3JwaUVleGRfdkpBUnNIbHVDd2RIY3hHekhPUWZHWXJzYlZvaHl5ck1kYjQ1emM5V2hTQ2lXTTh1cWVOTHVGUFRKanFtakVLLVpPcGFyZXlEVkxSTndtVGVnckVhZDBqc3ZuMVhuSlRSVzktc2Y2VkVzTm9FbExpUGhyV0FmajRJRW5GN1c0b3NCZmfSAb8BQVVfeXFMUGhIbmtHbzl1R1NXOGh4cFRDT0NkRlJwVi1uYVZsZS1MbjBwX1FUeHRqajdJRkJlWjBPY3ozZVh2Zk5FQnhZOUlra01GYVo1bXU0TU1peUhDQ1ktU01EMDNjY3lKc1ZCVUJmQ0NIWUQ0UXpKMWRmTW93bHdkME14N2s0aEFCYmkwak5hdTJOX2NtQ1VHNU1OeDV1STVoOWx5Njd4dVVJYU5DaExpdHQ2QlBYNjFZRWZvb1pFQjJvMTg?oc=5
+• DatologyAI Raises $100 Million to Build Enterprise AI Models - PYMNTS.com
+https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2FUNHUzdGRCbXhtN0hzZzdLNkQ4dGoyX0JkbldqSmxTazhMWGlvZ18xejNMWDVUWjVMV1Y4eEVHLXJjVWZoUDh3T2xDM0MwbEVaeXpGXzU4ekhqYWZXUmtnSDZJUW5NNFJnbEl4czkyYlBCMmExTWQ1NTlMclAyeXJVZGxFZjdrbnpsTzNYc0tCbFFHd19UUkRRbzhKRTEtNE1pM1FIS25rdjlLT1N6XzdB?oc=5
 
-• Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins - Yahoo Finance
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3gyRXlpVzJNakdVMlNQZlZuQUtCejR3MFRUSGlKOVFoT0t5ZVBrVWlPVEJRZFNNMWx4X1R0aWt4Ym5pTE41Q09oUTB6VTg5akhjRmxJcUFVM21MLVpNZ2ZnOGJid2N2T2ZZbDg2TXNfYTdhOTR4SnVpSVRCU3FWbWJfNEVxRS0tVE85QkdxZ2MzN0hERnpnUA?oc=5
+• 10 explainable AI tools and evaluation checklist for enterprise AI - TechTarget
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1NseEdRSkVNalNralRkSWU5WW1La0c4QUlGRUhWb2VaWmJOSFhvZ041UnoyN0ZabTl1OHRHdEFIbXlrLWgwZ3ExcVVndEtvYnlWWGZFTmtMTWY2blR2V3dCdXRJRWtna0hOMGRlREtOQU90ZTJ4czBLakVpSmJaampVeFk3aWF2T3ZYWDczNG1JOWpDUUdBUXhCT1B1bWg3bmhJMmpoSGhOdw?oc=5
 
-• South Korea's Naver to Shut Down Enterprise AI 'NCLUE' After Two Years, Refocuses AI on Search and Shopping - BigGo Finance
-https://news.google.com/rss/articles/CBMidkFVX3lxTE5HQmpleV9NYk1xOHVjbmsxdkpDZkNhUXM5dzFaUlVaWGtXcVhuUHY0SmhSTmRaSk5rTWZ3ZGo3SkR6NUtGVTFNMkZpeUtDSWZMcVZDN3FQcW14dHczcXFvLUdBV2RJR3BnQm1uRm4wU3lyWFJaMnc?oc=5
+• Kora Security launches with $20 million to deploy enterprise AI agents - SC Media
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0VvTEN0MHR0emJvWjZLZF95cjRJZVdaV1djYzViNXBDdWVELXpDZkR5cl93ellvT3o3bDRJNkNXeWttRDMzbG4zRi0xek5NTThQU012SFRFNGhLcm5fb1pPZ2xqMzRka0h5NGxGaHRZZzdYbERxMUplVjFLWUUteHd6Wnkzc1lneklvaW9fdEtkWGtYYjRkT0ZsVVJNU0FGRU1jcWJIbVdWQnM?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Meeting the embodied AI agents at CoevCon - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VSDB5OWNUTHdUU3ItZTRUU1Z5dzVxc21ocVcyNEU0NFdJNUtzWmVHRmc4c3hQNkktYnFwWTZibGx0anJMZXhPNEtMOFlGQ0dVcUx0bkZ6OFFyVnpib0RwWFVwMA?oc=5
+• Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly - X
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FdU1KQUlFYzl6cGlpdHlDOFlGTGpRcHRKQ1o3TlZaUFJRVUVMcF9VMU8xOFFiYnN1X204S0pCTU1ndTBOTVE1LV9TODgySHRLd2VPTm9FQ2h5UQ?oc=5
 
-• Gavin, with respect, it is inaccurate to say the Biden Administration’s policy was to permit the export of previous-generation data center AI chips to China. The Biden administration’s policy for AI chips was to set a line and never move it up. This was explicitly sta - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUNU8wb0d4amRidGNnYmd4ZHhMRENXR0k4djA4cW1wdGJtLXJZUGZnWXhtV2JIZU9LdFdRQTdTS3NqSFlXTTRybVVneXdDT2tnSHB4aTF0VV9MWHJqWlZ0cXQ0MDU?oc=5
+• Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable https://t.co/ymAd1HXdFR - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oSzZDbWU3bUtQNDBlNjRyTUswdHpBTjh5ZGZYcUt0eU9fN21HUTlPUExuTjcyWTBGMlEtUWp6QTBHUGNUdkh0MzgwaXNQMWcwc21QVEdabC1sbk5f?oc=5
 
-• Apple has financial reasons to be reluctant. Upending apps in favor of AI agents could jeopardize its $20 billion-plus-a-year App Store business, plus the roughly $20 billion a year it makes from its Google search agreement. - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbTJfS3ZXbVZSNTVnV2NmT0wwSkt3Q3ZqUUFVMHN5NnV5TGZoNzlUcF9weUtLdExXMVFnc28tVHFlbTJSVW9oNkcwaUpVRVVUU0I3WjZzbmlDNFVScXJqNQ?oc=5
+• guys how are we tackling congnative load when managing Ai agents? - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHNnZGS1BDdVFGYjBZMWxEYjJzbUxmNklZVnlJd05GckpadmFkNERoNzBqVnozZ2ktMXB3X0JqSWVFdThNTHRIRkRVTU51N3RDX3h6elhYWFYwMXRKQWlxb29zRW8?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
