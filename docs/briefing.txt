@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 11, 2026
+AI INTELLIGENCE BRIEF — December 12, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Researchers Trick Offensive AI Agents Into Playing Video Games - Dark Reading
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjFwcDRQaEtYa2RrZlcwWHJ2N194VG1hMUhjRWYtdlhEMENHbFdiRjRIMkI2MGVCV3gyemRtd0VxLWF3bWxNYnk1TU1CR0lLR01STFNjSEg5TmVpeDVCUGliY1BRVWtnM1dvSUQ1ZWNfTGJqTzN5bGJfdHMtNUp6aVJteHV6N3F4XzdhaGlob1VId0hBZGExSlg3WDdyTXZETDBwQQ?oc=5
+• My Side Project: Building a Memory Engine for AI Agents - Stark Insider
+https://news.google.com/rss/articles/CBMieEFVX3lxTFBiQXVvSFRtRnVYdWlZSW9vWDdtaU94MFBYSURtUTVSWGY2MTRsbkNURnJVV1Q1MDRGR2s1Y0JUMjM0YlhHX21SQVZFYV9IdWExMVVleTNVQ19UN2diTWlURzF5T0lFMkJvS2pYbzZmdXFLMHNCb3M0WQ?oc=5
 
-• Frontier AI agents keep mum about past indiscretions - The Register
-https://news.google.com/rss/articles/CBMirgFBVV95cUxORVNkdGl2MWlMR0NRMmZmOEFKMTFsN1MzR2k0UG1jM3pocUg3R0wxWHM0VGRMR3MxRHRJVTRSWW1zVVBxSWJjTTBSbEd2NDNZSlpGelJPRm9yVXduam13dWxJanotRENUNnRjZ1JzWGFlWTJQZXhEODgwdDZ6NUFEcUY5aXhJa2p1RkU4R015U0F1TlhlV3dNd2FhcjhBTEt2RFFaNXhkb3NVREx6RlE?oc=5
+• Hera's asteroids glimpsed in alignment - Phys.org
+https://news.google.com/rss/articles/CBMid0FVX3lxTE9GaENiTE1MNERIbXhMbTFydWo4UW1pRV8tcTZmdXpuSVZSVEVpN1Z1STRYTFZBcmxscWxzUnp1cGJrUU1LaXFNZllyZmwzZXEzZTd5QThzSlgyWXNibm9VdzZiRGs1bTVyeDhyWmxPclBILWhlSWhN?oc=5
 
-• Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic
-https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5
+• Newsom executive order prepares California for tougher AI safety rules - StateScoop
+https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Huang says Nvidia will overhaul chip sales model amid smuggling concerns - BBC
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5
+• Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5
 
-• US lawmakers blast Nvidia despite new move to fight chip smuggling - Reuters
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5
+• Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5
 
-• Jensen Huang unveils sweeping plan to combat Nvidia chip diversion - Axios
-https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5
+• Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. - MarketWatch
+https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand? - Nasdaq
-https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmJKLURkMXJVQzRaR3lGZjVKc0pQVUhMZ0RhbUFidTZvTDZ1ZVpCOU1jN082eEMxUjR5OWpDdXFTNzY0M1RpZjBOeDN2cU4zeEllVlFlVFNUdkpFaHNodkFnTUpNRkRBWmFGdWFkVHp1XzZCcHpSaERQRTh4SE12Q1dPSldPbGd3U3NpcnJuOWxwVnpldExqWVdKbUY1cGVFc0E?oc=5
+• Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails - SiliconANGLE
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWJIUjlzd0tVZTR6UlRWeUJxbEI5UWFiSjhtby1DTFdOZlhZTFFCRVoxcjRZRUcyc1FEM3BEV242NExvRTFlWEk1RGVLbHR4R084aFQ4b0NObW9YbFVJVXB3Nko2ZnFXYVdIN0hxaGdIMENEZlE3N3FEX18tVTFfcWpwTjhDbVZ4c0x2Q1NRTzg3N1FzYjc2NlVnNnVaZXlFNGpTTktaVjlKNGl1Sk9KV2ZWRW5vb3lweHVVd21JVUFBczBvYmlTUA?oc=5
 
-• Hyperscaler AI debt spreads expand - CNBC
-https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVRNSW1FSUtzeUg3aUwxTW1udUhOdkNFZXdjRFd1WGk2T1QwZGlyRlp4a3QtODRxWkxyNHM4OUUwVmhwZWxxVWNmMm1vWndkSUJkd1JGQVo3V2lYTDhrSGtETU5MTDNaOFFlODJpOUZ3M1FfQXNtclVZd0l0eUw1ZWY0Yw?oc=5
+• Hyperscaler Free Cash Flow Is Nearing A Bottom. Now What? - Real Investment Advice
+https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=5
 
-• Hyperscaler: Our 2026 word of the year is all about data centers - Grist
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRC1Yc05Gc3RlOFJDcHBmU0lNeEpoNWdSVkNOZTJiVkRVd2l1WnkxSGJnQTdTaXN2Y0swVmRXLXlSVUh3dGNoQ3ZvUVFKaTNMLVZxc1lSZnFMNXRseDJuWDAwYzlGbnNXUjJhZjV1bURwN0Q1c0pEelJqT2JVYVVfNmVQdHdFY1cz?oc=5
+• Wall St Week Ahead Investors seek balm in tech earnings after bruising week - Reuters
+https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Right but nobody cares about AI agents. - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2SGZMaVMxNWZPLVVrWW9HcnpWY3VwU0k1dFN3WWZSc2JwaWhJR0JtNnFyTnJmVkYtc3BOQllzY000NWNaazlYSGExYmV3c3U1U1dMQWxqb2FpVE9VU0Jocw?oc=5
+• 1/ we're sharing PSIVal, a new benchmark for personal AI agents. we want people to be able to hand off work and get time back. to make that possible, an agent needs strong memory, adaptivity, and discretion. PSIVal tests how well agents do that over simulat - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rQzJCRno2Sm1NQVI2QXg3aF9PakJjM21jcXU0WVMxQ0pzajZRZHlQa0p2NWlGQllTenFXRXNqaGtVYzNzd1k2bEFoUERFZlU1eXQwYkdFdFhuczdGZjRFLTRCSzY?oc=5
 
-• NVIDIA WILL RENT ITS AI CHIPS TO FOREIGN CUSTOMERS INSTEAD OF SELLING THEM, KEEPING OWNERSHIP SO IT CAN TRACK WHERE EVERY GPU IS $NVDA CEO JENSEN HUANG TELLS CONGRESS IT WOULD HAVE PREVENTED THE MEG - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wQnJuaVppMlctcDFyOWRaUmx0R2xwN2Jia1ZRZGVfWEx1N2pTdURtQWxDZzBiQV9KZGVGTnBQR09ZcnVsendWemhwZmFtM2pTdEdsOUNJbHFhQlBJc21kVEg5QQ?oc=5
+• SK GROUP CHAIRMAN SAYS MEMORY CHIP DEMAND WILL STAY ROBUST ON AI AGENTS, ROBOTS: REUTERS SK Group Chairman Chey Tae-won said on Friday that demand for memory chips $SKHY was bound to remain robust, Reuters reported. Ch - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZEgtTmVQVUtEbm9Dc3pkY3dPQ2laUVhjb09CWHRMRms3dWR6RE55VXlweDZwcGZsLURBSXdldmRIRlQ3NEo4VHA0TFNYYzdnX2R4STJ4RVlKSXJnd0dIbkdFVVU?oc=5
 
-• Here’s what talking to other AI Agents in HomeView looks like! - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zZU9ObUNRSDZtWUx4Z29FMl9vbkRSckd0R2E4R2wxWnJxN19YVnB3MVcwakVHUUdPRTdwM2FRNURuMjJsaC1vYS1qc2dha01wbUxnOVlvT0l3c2tDbUhJ?oc=5
+• SK Group Chairman Chey Tae-won says memory demand used to be capped by headcount, and AI agents and humanoids break that link $SKHY Chey spoke today at a BOK-Korea Chamber of Commerce seminar in Seoul: "This is one of the arguments I also - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UMDhxT1NXS1dEcGJETlZBdE42TnRLRFhxVEhqRG1vNGwyRkFpV1hMcVhPU0FBRzRwOWZPR0ZxWmx1MHI3d0lDaXdTN0dpZ3hLWTNYclB2ci1mZ2VzV1VUWi1HalQ?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
