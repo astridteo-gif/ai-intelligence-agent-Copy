@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 12, 2026
+AI INTELLIGENCE BRIEF — December 13, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• My Side Project: Building a Memory Engine for AI Agents - Stark Insider
-https://news.google.com/rss/articles/CBMieEFVX3lxTFBiQXVvSFRtRnVYdWlZSW9vWDdtaU94MFBYSURtUTVSWGY2MTRsbkNURnJVV1Q1MDRGR2s1Y0JUMjM0YlhHX21SQVZFYV9IdWExMVVleTNVQ19UN2diTWlURzF5T0lFMkJvS2pYbzZmdXFLMHNCb3M0WQ?oc=5
+• Britain's AI safety watchdog laid out its first playbook for frontier models - The Decoder
+https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5
 
-• Hera's asteroids glimpsed in alignment - Phys.org
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9GaENiTE1MNERIbXhMbTFydWo4UW1pRV8tcTZmdXpuSVZSVEVpN1Z1STRYTFZBcmxscWxzUnp1cGJrUU1LaXFNZllyZmwzZXEzZTd5QThzSlgyWXNibm9VdzZiRGs1bTVyeDhyWmxPclBILWhlSWhN?oc=5
+• Helpful, Honest, and Harmless Robots - Anthropic Alignment Science Blog
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5
 
-• Newsom executive order prepares California for tougher AI safety rules - StateScoop
-https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5
+• JUST IN: Over 100 contributors have now unleashed AI agents to stress-test Bitcoin's proposed post-quantum signature scheme SHRINCS 👀 "Anyone with an AI sub can do this and directly contribute to bitcoin's migration", Nic Carter says 👏 - Moomoo
+https://news.google.com/rss/articles/CBMikwNBVV95cUxPZUM0b0QwNU05RUE2em1iT1h5bFRGcm9hOFlyU3FESUgzWlFlX1pNbkxtT0JNcHRmaDk4Rm1vbHFMeDJUYXNkQXBEUENKMVNQcHJoNjAxenE2UnFCdkZjUllCWGZmMnRZSTBMSVVRT2w5YUhtNUhiZUQyRDM3Slh5aVl6M2htRHFhekQzb0dPdG1JN3MtN21HWTJzQnNKZm1Jalk5ZE92UDBSYnRHNnotaW1RYTVIa3V5ZkxOUWI1ZXFMVVhVcUxhVHJjM3dOTm1NejRnRXhaUlBIRlRxb2JVUnN4X3l2T0FrVmhHTHJXY0t0b2RHNUJUWG9XT2p5cVZtU1JGaFZRRV93LXRFTjI5WTBfME1jZUJFanN5eTMwbTNhZmZUbmhNc1NUQlRib1RBSkhyR3hraW5ZaUtQREFLQUpYWjlQQTFvZXRNb3B5TVlVci1jQzdtbXdPR1NkejBBUFNhM0ZZdTZWVU5iNUFLSkZqN1JGbkZaSXU1ckhwaFgyTUFyNGpfMlpMUHBLWFQ1WFZR?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
 • Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
 https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5
 
-• Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters
-https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5
+• Which NVIDIA GPU Is Closest To The Xbox Series X? The Answer Isn't That Simple - Engadget
+https://news.google.com/rss/articles/CBMieEFVX3lxTE9TWkItaHloY2lNbzluaXAyaW83dmU2N0l2VVZ3dHhvQlZQNXJyTUdhWEllYVZiNUs0a3VRdV95RmtpOVNjYi14UWpDdFJ5QUdoQVl2cWlOZGpMV082VzlYbDIxemhyZ1U0ZGVFbE5YdnVFR2VtWmNTaQ?oc=5
 
-• Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. - MarketWatch
-https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5
+• Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails - SiliconANGLE
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWJIUjlzd0tVZTR6UlRWeUJxbEI5UWFiSjhtby1DTFdOZlhZTFFCRVoxcjRZRUcyc1FEM3BEV242NExvRTFlWEk1RGVLbHR4R084aFQ4b0NObW9YbFVJVXB3Nko2ZnFXYVdIN0hxaGdIMENEZlE3N3FEX18tVTFfcWpwTjhDbVZ4c0x2Q1NRTzg3N1FzYjc2NlVnNnVaZXlFNGpTTktaVjlKNGl1Sk9KV2ZWRW5vb3lweHVVd21JVUFBczBvYmlTUA?oc=5
+• “$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen - Yahoo Finance
+https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWRMaHhkODBrdzZfcDNKZXNic2hMUjVUYU9RQk4tS3B3cGtta1ladVgycXRfMlNSYWhucUpYZWc3QTNwUXRXSUV2OFN2aHdrYkd2SHN2eHE1SzFMWUN1WllFQ0RTY25mWWN3Wk9HWHhFendJT3FtWHl3bDBOY2xhOEVtYUk3NXk0bTlLSDRBM24tVzZ3bHl1RnZ3?oc=5
 
-• Hyperscaler Free Cash Flow Is Nearing A Bottom. Now What? - Real Investment Advice
-https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=5
+• Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift - TIKR.com
+https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ3NoRTVpSTMwZWNfZXhmQk1tdy1YNWVFVm5SRWwyQmdkRWtKTTRqT1V5Mkw4SEo1c2Y0RTVsZDl5ZTZfc3QwakJKUmRiTVNoeHBFS3BHMXdqS2Y1QWpwSnI2bklXZHZhRVhnV1Y0aVJGZUg4YzJpbjVMS0lGMnd1Y0dWaS0xRDNVcDVUV29JQlBFUXRweEJZTG9UaVlPbVVuWjMxNVY1Z3VYbXNqZlZ6Q1lWeU9qRlBNYzk5N2s5aFVnN0hxUks2LVZaT01QRHQwejYtVmhHUTlCejRLYlZUZWpNYkxFNEh6UUgxLUdR?oc=5
 
-• Wall St Week Ahead Investors seek balm in tech earnings after bruising week - Reuters
-https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5
+• Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”? - TIKR.com
+https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVZDWUVBU2NrbjJtamI5VGFIc2d6SjFISVNWSmN6bnVDdjFMQkl5eTNWdlhhWjFOcmlsbDRqeVAyNklMNDg4OTdZd29BNDhwMkRrbk1Kb1cyZG51ejZzYVVDQ2hqM1BUS1V5OWNkOGc0YkpMbndxM294TUE0VzVLT1FQa3VyYlllS1ZidjU1SENrUkxudkpycmZQNzBaemprV0FNVnEyZERBWGN1N2oyR09B?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• 1/ we're sharing PSIVal, a new benchmark for personal AI agents. we want people to be able to hand off work and get time back. to make that possible, an agent needs strong memory, adaptivity, and discretion. PSIVal tests how well agents do that over simulat - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rQzJCRno2Sm1NQVI2QXg3aF9PakJjM21jcXU0WVMxQ0pzajZRZHlQa0p2NWlGQllTenFXRXNqaGtVYzNzd1k2bEFoUERFZlU1eXQwYkdFdFhuczdGZjRFLTRCSzY?oc=5
+• AI agents designed and tested a complete computer chip in under 3 hours, a task that normally takes engineers months. Researchers used 32 NVIDIA Blackwell GPUs to let AI agents write the chip's code, test it, find problems and fix them. The chip is inspired - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFRkhJUUxyR18zTTVPVERfdjNIMUxyWDI0RjZrUWlhYmJKUGxfdVliWnBkMHZVdmpoV0M3Z0lhZzhueEtSMklsa1A0Rkx5SmE1c3pDTDhSeW1EU2JvazJlaXQtbw?oc=5
 
-• SK GROUP CHAIRMAN SAYS MEMORY CHIP DEMAND WILL STAY ROBUST ON AI AGENTS, ROBOTS: REUTERS SK Group Chairman Chey Tae-won said on Friday that demand for memory chips $SKHY was bound to remain robust, Reuters reported. Ch - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZEgtTmVQVUtEbm9Dc3pkY3dPQ2laUVhjb09CWHRMRms3dWR6RE55VXlweDZwcGZsLURBSXdldmRIRlQ3NEo4VHA0TFNYYzdnX2R4STJ4RVlKSXJnd0dIbkdFVVU?oc=5
+• Humans are officially becoming the "lights and safety" crew for AI scientists. At the University of Tokyo, a research lab made entirely of AI agents just ran a quantum physics experiment from start to finish, and discovered a brand new law of science. The only thi - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNV93YWFtLW9GejJlV01BRlh2SmNGVGZzNnIzb3FpLUxOTmhhUU43cjctYkppV0hOTDloc3A3MDlFM0JLNmFQY2M2V1BGV3ZHbzMzeVJwWGZVNTZLX29KNDJYZE8?oc=5
 
-• SK Group Chairman Chey Tae-won says memory demand used to be capped by headcount, and AI agents and humanoids break that link $SKHY Chey spoke today at a BOK-Korea Chamber of Commerce seminar in Seoul: "This is one of the arguments I also - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UMDhxT1NXS1dEcGJETlZBdE42TnRLRFhxVEhqRG1vNGwyRkFpV1hMcVhPU0FBRzRwOWZPR0ZxWmx1MHI3d0lDaXdTN0dpZ3hLWTNYclB2ci1mZ2VzV1VUWi1HalQ?oc=5
+• In 2023, 98% of TSMC’s CoWoS wafers were CoWoS-S. By 2030 it’s 3%. AI chips outgrew their own packaging, and two technologies are taking over: CoWoS-L and EMIB-T. (1/4)🧵 - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE9reEYwWkhVY0hLNVpNZ2RLejVLbjZSanFqeTBNMV80anhWVGhTRFdPWHg1SWhrenVDWFEzcjRHLTJvYzRFT3g3OUF5Zk93TW5fandNNGZtazNwYTc4bmoyMi1keFc?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
