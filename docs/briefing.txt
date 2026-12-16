@@ -3,43 +3,43 @@ AI INTELLIGENCE BRIEF — December 16, 2026
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Anthropic's 43,000 AI agents at work: The takeaways - Constellation Research
-https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5
+• WitnessAI launches model to spot when people or AI agents break company policy - SiliconANGLE
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGVTcy1YaWlZbUdJeXJIMXhsOHFreERzTnFXN2ItQUlnNFlGZFFyclAxOU5kUjJoVkt0ZXM1MDBTR2R2dkJ1N2hJNUFCb29VbFlmdDg2My1tLWVIOXVxaWNOa1Z5Y2Z0NFpoREM5UnFYMlNpbjlaQUNzMVY0MXhJX2VBbTZuVWxJM0NGdmpPNFREclBuYTEzV1B1eEpna3NCcU1PTGNTTG9uaEI2WTVFSUMxWlktQQ?oc=5
 
-• AI safety specialist Irregular closes $200M investment - SiliconANGLE
-https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VWclNtREdlN3RmaUdQMVFzNkpaSFgtM3lXRDlDTm1vUGJsSE1CUTlRRG9UbndWWlJmTTZkRmYxN0taQzNJUW5rS1RmWnJjd2E0QU82ZW5TOFFiZC1fLUE5ZGEySWg5bjVxU2VXNkNaS0xYX0pEakdkdzFJZTRrNWRTek1aU0RMWDRibHE3SGtuZUhF?oc=5
+• My AI Agents Are Starting to Anticipate My Needs And I’m Scared - WIRED
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNk51WHZ2LVlwWHV1N2NSMmRuaGM3Umdfc0xFTlM0cXNpZC00Rlo2V3BRcGlxMXJYdWIxcE50LW93YTl1Ull6RUxIRWVuQWhySkdkUU9iak83RGF3VTdXRU1aSS1wUGppblNyb080bzRsWEJ3d2R5c0lPMXE?oc=5
 
-• AI agents are running into a busywork problem - TechCrunch
-https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5
+• OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters
-https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5
+• $200 million worth of Nvidia chips found in stolen tractor-trailers in California - CNBC
+https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUDZDa3BuMmIyQ2Z3UkpTZTVJZGZHenZVNHhaalhTWjh0V0dpam9oMEtWRHZYY2F6XzRlUEJfTE1aTWQzMGZGaVVlNWRIUGo0dVYyQW9ITW5fZFJ4d2dpeWNsOFh4aUZ0UVU3b2tmVnlsOWJRS1otTzhVd0kzZ9IBgwFBVV95cUxObklBV1VRZVhvdEhGc2NFeEYxWnpiODVSUHJjcmVWeXNTRkJIamlqX25hVkhxT3dRYXdrVmVrQjRIQ0Mxb0wzelRtN3E2TzZHWVpUS21Sdkw1RDhnbWVweTRjZjJNUFNRVW02clFQWmNiYTcxck5XaWRsaU13MlhSQ1l2OA?oc=5
 
-• $200 million of Nvidia chips recovered in Southern California cargo theft bust - CBS News
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzI3S3RDZUR4aHJtclp6T0ozWTJhRV9DT29IcHRYbGVpTUxLc19pZ0tvZlFJV1BBT2dsN2VnQlU3TUE1TDVlTUY5SWtnbXNTcTltb0E3ZW4xZFpYdGhNbmVMMVVPVzlTbjRpbUkybnlDUk4tSWkyTktDYmIwbWQ5UzZKTDJ1UUZlV2RYbFJ6SEc5dklSdi1UMkZQVmw?oc=5
+• Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips - PBS
+https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0xKd1JrVHA5ZFVQbFF2WGU0X054eS1MTmtoaUNSd09kTEhBSVFXSi1FazhlcDNpdVBidFpZUDZaQVljUU1qOVZLNkFNTEtoeUxXV2RSajY5bnh1enRXRThqc1A1SkVXUHVlcjZsaEFnRjRndnpWeUk3LVdDOVRmMC1wN0FScU0tb3l1UjZmMkNZbUhpYTlheGkzQzk4VXAtYm5qWnNqX054U2liRlAwWW1FUWNBMV9nZVNYNGpwTGcxbFFRSkw5eGhGZUktVjQ?oc=5
 
-• $200M in Nvidia chips recovered in Southern California cargo theft bust - KTLA
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3RlOUtMNm8xSTJKZXJweFBhWXBtOENiTUkzNXNMR2VZVnJNLVdOUjJKZ3hyQTh2eFVBUHRRTFVPNmJGQ19aU05mRGFETHRpRVZBNTEzcVcyVTgwVW00THFQcFN5RkNDMGJ4dDZkenBYS0hVcmdheDlta0lYVWdlcUtQSEFwRF80OG5z0gGQAUFVX3lxTE9ZN3p4Wmc4OVVBN2tROEhDVUNwalZZeHdWbUlzYThDSHZ0aWNGRnNjcV9qeGktMXpNa1NWT2VXV2kwbVZkZlZtWnBaZjM2WFFvUVhSaElYRlVvVjJzOFdNR2RKVnFVeUVreFBTX1RLc3hxN0Z0clpoNFpMWmE1R3NVb1lmdlY1NzVDVTV2ZHpvLQ?oc=5
+• $200M in stolen Nvidia chips recovered in California, police say - ABC News - Breaking News, Latest News and Videos
+https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0NXZDFyQWtGYW1XNWxHWDdYMGNlMVp2MVpjYjJ2cXhLNG9wMllvVHVhNnZqSGI1YlZIWHlXdXpFbGpYZmpRcGpSN2lyeHBVeHRWenRzdVEyOEVWdkc0c0t3SGRlWU1GcV8tNnFfLUVVYkQxMnNqYWJJM2xiR0FkMjFDMjkzZWxFZkxHdU5fUllET0E4WEc5dVdB0gGfAUFVX3lxTE51dWNhSVZHNi13NmVfNDdmQ2o2UGxDQ1FmSmNSUm00eXFvRFZDdFh4dm1jQnJFd0NhT0NXNHNhU3doM2tnNnRaY2JTejBuVGpxYm1JdXFEZHpaYjFuSGNUaHBiTDNQd3VFeVhidS1LM1NYaEg1S3ItdmtaMUhBZHVIVW10bmhWbXE3R1d6NEg1QU9SM0JkMVQ5YTRXSVlsaw?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Enterprise AI Ambition Is Outpacing Cloud Readiness - Unite.AI
-https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UVhRbnRraWpNLWFsRDhnelc3cHFHYk8yZkx4T3ROMllRbWFzcFlxTWRjNG9wTzV2QnBHbnBKM3czOWRsZDZhWXRhbFY5VkdNSEx0bHpyek9hTWRIMGxSWTZ6MkZnZ2NHYlE0Ug?oc=5
+• The Context Layer for Enterprise AI: Our Investment in Databricks - Summit Partners
+https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFxTXpCOFA4RkNBRDZoVkVUWnNMaVhCdGdUSGNMSm5pS01HaENkRFJHMkRod0kwanVzU0VXejZUTnhvU0ZBU3BMdmRiYkFodU9TRmZWY1h5anlPSkxzdTY1bWN4MTM0dGlZcW15UVFQb3ZTdzRFQ0FneUhzODBVRmJ3?oc=5
 
-• Enterprise Signals - OpenAI
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5
+• Advancing sovereign hyperscaler innovation in Germany - Google Cloud
+https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXhzdDFMdjVzT3RiR3BXRUhsakFYR19rem5yT3ZWbkNEM2JKNzlleFRXT1NSd3dMQ3lEdEtIaXVTYmRWSE5pa0ZneWhCb3JBOVBLU0ZaVDdMRTNDc0FzWVBua3B2VXFVVnJjUmFjeUhsdkdmVWFLWHlkQWJhOUt6NmdKXy1obTZiNGVkaFNhYU9rak9MRTdyMkVtMDhiWjRXNmRoTk9pRGtjTnYtOExz?oc=5
 
-• Aurascape nabs $55M to secure enterprise AI applications - SiliconANGLE
-https://news.google.com/rss/articles/CBMilwFBVV95cUxONUFsSkNnckc2YUh6VVNlTE00WjI2N3pDWnYxZ1FPTlVXNUdYTlZTRFQ5MnZDZXhBV0g2Y0FkTC1PVzVTR1p6c216aTY2VmdnRTFYXzdPRlU2ajQ5WWZjNWcwQ1UyQkhtek10REhoMjNRcWw0T2dHNmdTTzBJcnZYTzV0ek02VWJCRzNkNkZTQjdnZ1ZIeXhn?oc=5
+• Roundup: The race to win enterprise AI model buyers - TechTarget
+https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2dfakZiN0JyUjBUcEVrTHhsMjNOUVN1dEdYNmlBV3VjQThiQ3VZV1Nva0ZzYTRCTEFEdzZWODdMR1h4bUZjMG14Y1k4ZHpfNFRKM3FkNTBRaUJWTVJvTDhrVWFlVEphSFRHVnJLaVZOLVNKTVV2dTAySUhMdGhyaVR5b0Ewdkh4eFJhTlBzX3JsNFdj?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• I built a brain for @Solana. 🧠 System 1 decides in microseconds from the chain. System 2 thinks slow, with @coingecko on-chain data as its memory. AI agents work between, researching with S2 and trading with S1. Built from scratch. Open source. https://t.co/ - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mRXVGd0hDUEJYVVNsUVVNSFQ5YXJ0SHlGODRXV193LWpwV29OLWdhamNwY1dPYXNnd3FCYnVnYmJ2R0V1MVZvWXcwWTQ0czBIMXVMLWpsSnNtWlNK?oc=5
+• 🆕 We’re joining forces with @AnthropicAI to connect AI agents to the physical world. Together, we’ve advanced the Model Hardware Standard (MHS) to help developers securely connect AI agents to physical systems, whether it’s a lab instrument or a robot on - X
+https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FUWFyMDNEWGMydHdPVGlmR1BKMF9XMHM5c29JVDFNcllNRy1QLXFhOTBVQmhpYy15eFNwV2g1SjZ4WE9SQ2p1Z0l5VjBFRU5MTmFoRWdJWQ?oc=5
 
-• New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic. Since late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5NlZDd1BjeGE2d2VvalJHWlR0d3E1MTJQSkdOZVdzdHNGdklGaktTZmVZV2dzU3Y2V2tXRUUxZlBBbFdqQWhpcUdOWGQxWG1yZTg4dDRhWlMxaW5xc0laSUt3?oc=5
+• Coming soon: Seedance 2.6, the most powerful Seedance model yet, launching first on CapCut. Create with CapCut's professional editing tools, creative canvas, and AI agents. What's new with Seedance 2.6: > High-dynamic motion for complex action sequen - X
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRU1hTzdvZ2poNFY5c1hMc0dwWHJ0a1RaeVItdE5XNEZoaXFza05Zdk01eTZxQVpKUmV0ekVIdnlhbTMzUjdUM05CT25EcGM0N2ZBNjBtZTdlYXdWRGg0?oc=5
 
-• JUST IN: Anthropic $ANT says AI agents now "substantially outnumber employees" at the company. "Almost all communication at Anthropic now involves agents." - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TkRrMWgtSFdrYUlNdTE4VFRleXNvVnJaZGNyczJCQTd2U1Y5Y293X1ppNjBTUDVWeHBIUlNUU01mTUlJTjRXSndwT1VBdWdGOHp6c0VjZV8wRC10ZDBIYkV3?oc=5
+• You've heard of vibe coding? Meet vibe hacking. On December 5th, the FBI issued a warning about an AI-powered cyberattack tool called ARTEX. It requires little technical knowledge to operate. You describe a target in plain English and a swarm of AI agents - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aUVPSW9FSkFUTFR0RUhZZGdBT2RYT0t0VFU4NHExaUtUUV83RzlHUGw1UmNScHBwdlVjb0Y3cDNYOU1TdXR3LThvN0pxd3kzNW4zRllWR0NQaENfRnc?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
