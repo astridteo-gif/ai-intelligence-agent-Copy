@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 15, 2026
+AI INTELLIGENCE BRIEF — December 16, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Huskeys Security launches alignment captcha to govern AI agent behavior - SC Media
-https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXZEUWVTdlgwVlZ5YTVqYTNkY2swbF9LQzRvMGlKSDBrYmNzcWwwXzNRb2w3czV1bkcyTWJOS29zNEtKZDVqMG9fLTgxR1J6MURITWhXaU9QZXViZ3JrQ3ZQTHZPWERidG5yYWxta1FDVWNwc0JGdWtiUEJ6N3BVeW0wQW9HVlp5V013MUZxLW9SMjIwUHFMWkhybHVhMkU0cTZV?oc=5
+• Anthropic's 43,000 AI agents at work: The takeaways - Constellation Research
+https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5
 
-• UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters
-https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5
+• AI safety specialist Irregular closes $200M investment - SiliconANGLE
+https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0VWclNtREdlN3RmaUdQMVFzNkpaSFgtM3lXRDlDTm1vUGJsSE1CUTlRRG9UbndWWlJmTTZkRmYxN0taQzNJUW5rS1RmWnJjd2E0QU82ZW5TOFFiZC1fLUE5ZGEySWg5bjVxU2VXNkNaS0xYX0pEakdkdzFJZTRrNWRTek1aU0RMWDRibHE3SGtuZUhF?oc=5
 
-• AI agents in 2027: Major growth, scrutiny, and outages ahead - CIO
-https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFN1ZG8tWnltb2pfaVc1VWdwVXAwNTU0NnhDYmh5YXBGVE56NGJfZTlua2FFUVFrdG1sV001azJRcXRmb0E3VjBtTXdHZjNvY0F2X0E1X0F3RF9LWUlLU2ltTF9NWjR4T01ZTWZmT0phODB3Z29Sa3U4N2pYTDI1Um1jLXRCSDM2YTNQR0lkRmhfMHdmQlo4MVlKLXZnM0k?oc=5
+• AI agents are running into a busywork problem - TechCrunch
+https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRDMmUxUGJON0hWdDl3Q2ptYU9ZNzdqVE53a0JuNHhKTkNxSTIwVG5XSUtmUWZWR1BsUDVic1NUYUJKdk4xZlFjR3ZoZmhRaUlLNTVOSmlNM3pUbTFYOTVOZU5qV2lCSFRVT1pJMVd4RU5GVmZrenAydXQ3R1ZSc1Y3VnQwNmc?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
 • EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters
 https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5
 
-• Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say - CNBC
-https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5
+• $200 million of Nvidia chips recovered in Southern California cargo theft bust - CBS News
+https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzI3S3RDZUR4aHJtclp6T0ozWTJhRV9DT29IcHRYbGVpTUxLc19pZ0tvZlFJV1BBT2dsN2VnQlU3TUE1TDVlTUY5SWtnbXNTcTltb0E3ZW4xZFpYdGhNbmVMMVVPVzlTbjRpbUkybnlDUk4tSWkyTktDYmIwbWQ5UzZKTDJ1UUZlV2RYbFJ6SEc5dklSdi1UMkZQVmw?oc=5
 
-• Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says - Bloomberg.com
-https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5
+• $200M in Nvidia chips recovered in Southern California cargo theft bust - KTLA
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3RlOUtMNm8xSTJKZXJweFBhWXBtOENiTUkzNXNMR2VZVnJNLVdOUjJKZ3hyQTh2eFVBUHRRTFVPNmJGQ19aU05mRGFETHRpRVZBNTEzcVcyVTgwVW00THFQcFN5RkNDMGJ4dDZkenBYS0hVcmdheDlta0lYVWdlcUtQSEFwRF80OG5z0gGQAUFVX3lxTE9ZN3p4Wmc4OVVBN2tROEhDVUNwalZZeHdWbUlzYThDSHZ0aWNGRnNjcV9qeGktMXpNa1NWT2VXV2kwbVZkZlZtWnBaZjM2WFFvUVhSaElYRlVvVjJzOFdNR2RKVnFVeUVreFBTX1RLc3hxN0Z0clpoNFpMWmE1R3NVb1lmdlY1NzVDVTV2ZHpvLQ?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Huawei Cloud takes AgentArts beyond China to ease enterprise AI adoption - KrASIA
-https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEIwNXdnTFc5UzhzSDFCM21KYXZKUzZlcXZaT1pWdkxkemtMOVRhcEY3NEpRai1RRDRMd1lCaGpNV19UMWxlMWhGWlg0d0hUaGV1XzJkWTVzRWZ0aWdWang4VHBsWDBoTWpjRDc5MXRSS0ZyX1c5eTNwVnVDeXVpRjgyQ3Z1TW1PTkc3SjVCVkt2eHpaLTkw?oc=5
+• Enterprise AI Ambition Is Outpacing Cloud Readiness - Unite.AI
+https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UVhRbnRraWpNLWFsRDhnelc3cHFHYk8yZkx4T3ROMllRbWFzcFlxTWRjNG9wTzV2QnBHbnBKM3czOWRsZDZhWXRhbFY5VkdNSEx0bHpyek9hTWRIMGxSWTZ6MkZnZ2NHYlE0Ug?oc=5
 
-• Aurora Mobile’s GPTBots.ai Supports Governed and Secure Enterprise AI Adoption at Nan Yang Textile Group - AiThority
-https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbWlERnZwLUxTbkJ6b1JaeUpXblBpLWFKV2xfa3FzUVhnaVJxNVJVNFBRMkdRVmRvSkF1YVpyNHppVUtCWFN4bEZ4X0pOc3dyWV9tcU9ELXhyd3lvSllaaHJvRVcyLUt6ZFREbjdzU21DTkp3SmdJMnhENUwyZjAxU2Q4cVdkbjZxR2o4NGJmRzhueXpHZmtjeDB2U3cyX1FzUm8xbndEVzdjRkZrbnBab2tKN09HWGtOWmpFTi16cF9OSGVrcEE0cXVZSVhveGcwak91N3ZyLXMyMXhPd0RhNHFQbG8tRllrUWFZ?oc=5
+• Enterprise Signals - OpenAI
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5
 
-• Mentiora raises €12M to build a data layer for enterprise AI - Dealroom
-https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHdBbnNCRlZkNUxCR0VwTWc0dFA3RXIzZ1N4dF9OTXhvZjUza003Z1BKN25aM285RWo4ODFjM094SHF5cWdmWHRnNExOYWtBQXZpUXIzSzFkbExQUW16RDlBQVY4cUlFUTlUSmRPblAzemdFYlRSZUdnejRLNHdvVHIyNnBudUlfWkN3WUNTUG1ZaTRyQWNiaQ?oc=5
+• Aurascape nabs $55M to secure enterprise AI applications - SiliconANGLE
+https://news.google.com/rss/articles/CBMilwFBVV95cUxONUFsSkNnckc2YUh6VVNlTE00WjI2N3pDWnYxZ1FPTlVXNUdYTlZTRFQ5MnZDZXhBV0g2Y0FkTC1PVzVTR1p6c216aTY2VmdnRTFYXzdPRlU2ajQ5WWZjNWcwQ1UyQkhtek10REhoMjNRcWw0T2dHNmdTTzBJcnZYTzV0ek02VWJCRzNkNkZTQjdnZ1ZIeXhn?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• AI CHIP BOOM COULD FACE A MASSIVE DATA CENTER SHORTAGE BY 2030 The next major AI bottleneck may shift from semiconductor supply to data center capacity, according to Deutsche Bank Research, citing BloombergNEF estimates. From 2029, U. - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uaWxhMlZFNV9tcENlTW0zdl8zaktRNzdVVnBoNjFmaVlESWQ0ZDdiamlMVHA5NjNpNS1DSkhQdWFldkhOQmRBaWZiazFmT2RyZHdjQUxJWnZoUGRyU2c?oc=5
+• I built a brain for @Solana. 🧠 System 1 decides in microseconds from the chain. System 2 thinks slow, with @coingecko on-chain data as its memory. AI agents work between, researching with S2 and trading with S1. Built from scratch. Open source. https://t.co/ - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mRXVGd0hDUEJYVVNsUVVNSFQ5YXJ0SHlGODRXV193LWpwV29OLWdhamNwY1dPYXNnd3FCYnVnYmJ2R0V1MVZvWXcwWTQ0czBIMXVMLWpsSnNtWlNK?oc=5
 
-• BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT. In a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips. Both agreements allow Nvidia to recognize r - X
-https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZRlc2em1NcTBmbTdGZEZTZjZaNFlHQ09ObmEtalFhaEl4OWktQm9ZbTBfYzR0SThaSm41MjZSS25Iczk2SG12dzdHelRBbUwtNjhjbENxZUNxakN6RWxNTGZuZjZmdw?oc=5
+• New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic. Since late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5NlZDd1BjeGE2d2VvalJHWlR0d3E1MTJQSkdOZVdzdHNGdklGaktTZmVZV2dzU3Y2V2tXRUUxZlBBbFdqQWhpcUdOWGQxWG1yZTg4dDRhWlMxaW5xc0laSUt3?oc=5
 
-• Exclusive: Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, a major reversal of the US chipmaker's long-held strategy of maximizing sales to China https://t.co/InQuU4Bg0M - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wLUtMZDFEcS1fTkhyclNHeGUycHd4RllVZmdmakhxZ1Z6MlpnQ2RJLTBPbzZ5TjBkWEdacjdnSjV0LU92VlBybUFoVXNrblNwazgxcnlHaUl4U0pB?oc=5
+• JUST IN: Anthropic $ANT says AI agents now "substantially outnumber employees" at the company. "Almost all communication at Anthropic now involves agents." - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TkRrMWgtSFdrYUlNdTE4VFRleXNvVnJaZGNyczJCQTd2U1Y5Y293X1ppNjBTUDVWeHBIUlNUU01mTUlJTjRXSndwT1VBdWdGOHp6c0VjZV8wRC10ZDBIYkV3?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
