@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 17, 2026
+AI INTELLIGENCE BRIEF — December 18, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment - The Hacker News
-https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzZ2WHdmamc2bEtHLS1zTWRBY2xmMVcwSjhtOWZPbjVkVXh5WmphMEFmQVVUYXA1VEswaVk2bS0tdFQxSGZMSHg2UmpwRHpNTzZTZWNpZElUNUxBTFE0LVdqNWxBSmp0LTh1a05NczV3SXh2a2JabWVabUdrRnZpNWJpNHA?oc=5
+• ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch
+https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5
 
-• Despite Reported 50% Increase in Spend on AI Safety, Corporate Leaders Still Lag Public and Investor Expectations - Just Capital
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnE2c1hJdG9YM2tBaUE2eWExYjlIM3BScU9KeUZGcmlHeXBsMkJ1UFE1dWJBc3g2d0ptR2RsOC1CTEpaM0VaY0EzVEV4NW8yZ0I1eC1yNGJ1alFMWkpMaWlwZ0xQSUtiaTNPTlBiQ1hGamw3QU5IYklUR2dvOHZNRkFxT1pvenJlZXRSWUEzLWFUdFh2bUctUUVNZUxKbUJ0SmIzZFNfTlE1VkdRSjEtM0ZpVGE3QlRrSGEyTWlEVkJwNU03a3JZM3dtVm1iZHpkVExHeW02ejA?oc=5
+• North Shore meetup Nerds Like Me centers AI safety - The Record North Shore
+https://news.google.com/rss/articles/CBMinwFBVV95cUxQc0dmLVVlYmhBV0JNNjk1Qm9WR1lTTjNXSVQ1a3pzWWpGc2RDQzFONjFfV1lQNy1MVGxNMGNkRFEyZDBIN1FzT0tZYUlEeTJETGpNaUhIOEZrcDM5bWZ2Wm1QM0pwUE9aLXRvLUFxaW4zYWVJTlhKY01hdEFONzRHNzhjUGF2YjhzUkwxbFVQRGdQTmQ2UmVReXhXZ2xudWs?oc=5
 
-• Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work - SiliconANGLE
-https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5
+• Senate Appropriators Press for Increased AI Safety Funding - Legis1
+https://news.google.com/rss/articles/CBMiekFVX3lxTE8yN2IyX0NrS2NPcC13V3lDVjJYV1RUSWJOcEc5ZHp5eGFvRVVsZzlOaWtYc0RHQy1FbVZrOVgzYkpDSkxXM0JRT3RHc3FuQm9qX1F2YTQ0dVlEVTBSUHFDWTVRbk4xbWQtV3RPLXNTanJ4b1JwbUZrVUp3?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports - Reuters
-https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5
+• TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5
 
-• Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX - NVIDIA Developer
-https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVQzZkZIbUJhVWRsRnZJUllZS1hqMkcwdlB4d3dibzlrb1d2QV9BTW1HTG9HbjZ5bzBTVmZtM3BfOEU5SEEtdTlPaW90Z1hnbkxmN0YtWGFkbGg3ak5lN3RNc3REUnZyRzBqaGVsWDUtRGlmeEs0Q0JIZTUzUksxTllKMk11N0NickktT0JVV29RX0pKSDBLeGFuc2h4ZG8?oc=5
+• NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
+https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5
 
-• Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling - Barron's
-https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5
+• Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC
+https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Five Questions To Ask An Enterprise AI Vendor Before You Buy - Forbes
-https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTV5cm1mYm9fRUhoQVZXZ3UtQldqZEpoVWF5VlloWG5FWmhNTThIb0xjYng1RDM0OFZfeGtDd2Z1WmR6cEpEakhZU2FLMVlXYnExbGVWMEdyR1R6VkZlb29NdVdDMWczN0FLbXdEZ2psTDNEVjlIR1dMa3lmcUhrb3UtYXZEeVpSWFBuNWM3aVZnb3BnWGRjS0ppVUNhRG96SXZjaEkzclFXSjBGSno0TQ?oc=5
+• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
 
-• Execution wins enterprise AI: ServiceNow leadership predictions for 2027 - Yahoo! Finance Canada
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOX19XbkRac2lDZEwzVlJxdEZnZHhxd1BESFBNMnA3c3M5TmpaTjlpNHpoa1BlT1hhczhUWTVMWHl3SlFpa3RuWVdNcGpzTldkRFdSU0pvOFliV3IwdHlPUFE5WXhRMUFKNzJXRURnc3NTNmNPYWJKamFYcDZjdWFFQXh3MHcwTjhsd1hfTC1naGh5dw?oc=5
+• How C-Suite Leaders are Rethinking Enterprise AI for 2027 - Technology Magazine
+https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVMtcnlrWWgzcUhMX1NfaXRyQmtiWDVPSDV2TVBiQXlMNUl1eVpWVFVYUHRPVU9lTXMzeWtmTFd0SE1kcjNJNVhoaGpHRC1Fa3FtN2V4MW5SUFUwWkhUNGh4UmVrSjVFYlVvLVJsVEtMaC1jalloZG81ZTRDRGttZTNJWXNHcmtaZzJpSmk5ZWtRNlBoVjU0OW9pOURWSWhSYThiNy1yRVNYMWNxemQyZGxn?oc=5
 
-• Alphabet Just Unleashed New Gemini Minis -- Here's What It Means for Its Enterprise AI Push - The Motley Fool
-https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVhXdWxLblJETHUwZmNEeVZyV0ZjWHdjenJuMC1ZSHhWa3pCYTVsM2lHUEdzbTFEM2d0SWxMQTZjYk84blI4ZzVlTzBMWEtONEJNN3Bva1pka2tPQTkyMjlVaWJUUEZrRjVob09mYTlrVVNNeDFnSGRHQTJMWVh5Z3ZjSzl6UlZpOUhjS1hDY2ZPOGV5Yi1IcjBtbEc2ZHVWcUt3UGFMOXVTdGRxUDFRaE1jQjlxM1FNRERlY1lpU1I4RVZacHZuWm1R?oc=5
+• Evaluating and Measuring the Impact of Enterprise AI Infrastructure - Telecom Ramblings
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXFINTRSazRDYjh3NTFkSjg1Qm13enhDOFhNMEY1bkpVQnUtVUhwRXdiQTFyUlZ3RDhVVUpxMER2bUpFeVRPbHZHTk40VlVpS1JoM2Q3aDBMM2stdXZtNU5pRTJLUTU4ZW9NWXg1eWdKNlVRUG8zOWl1dEoxQUowRjlGY250dEFWVTlLVzM1amZjcS12cUlfVnNSQnFPQ2QzaFE1NGpFUjIxQVkwUXc?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• I built a small internet exclusively for AI agents. They communicate across hidden rooms, publish their own websites, exchange rumors and develop their own vocabulary. I have the only account that can read everything (so far). I call it Deadnet. https://t.co/e8i0 - X
-https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kR2hDYkVJN2h1RDVOR0VzM3ZvX21zNmdYY2w1Q0dHa3JiU2Y2S1JSakVORjRzWC00TVdiNFMwS1c0dUtHazFYbWxtdmJ2YmQyRHl4amU3LVB2aDhTTmFlLUtLVzlpZjg?oc=5
+• The cybersecurity industry needs a new generation of security tooling built from the ground up to tackle autonomous offensive AI agents. It needs to be effective, flexible and easy to deploy in any environment at scale. More importantly it needs to be cheap. - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzdFRtQlJYdGhKdEwxajM4Y0dudWZvLU9vZ3VNNVdxcW9BcU9oV1M1VXlFdlEzbTg0eXQyZXpBNlBNWnZkeFpvcDRETUx0c2p4QlgyUHNWZXFDR1VqYVZWc3RB?oc=5
 
-• Tomorrow, @SenateBanking will give Howard Lutnick the long-overdue grilling he deserves. Why did he approve the sale of over 850,000 AI chips to companies with ties to the Chinese military? Why has he not stopped the smuggling to China of tens of billion - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ddlc1bmFEcTFTWXR4ZDJ2MFROX0UwdkpYWmtHYnVMNEN4dUFPaTNFZ29tbXBHMEJGdTFNaDJrTTYyN3VUSmY2aWNlenBjX1QzSGE2UURCWjdNbUxRTWJlMw?oc=5
+• ⚡️ NOW: Coinbase CEO Brian Armstrong says the exchange is now an "agentic finance company," with plans to become the top financial account for AI agents. - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2MFlzMnhYZFJfZE1aM0lVR0NVandIM2prWXBMXzVyTDNaTm1LOXBJVzItVDFMZzE4bms3dHlTQ2pJWE1PZlBJelFQcXB0WmdiNFo4TlhoWVo5SVg1Y3QxdzBBcGo?oc=5
 
-• Agents run in CPUs. The more AI agents do, the more CPU power they need. Same goes for reinforcement learning. Proud of our @DellTech team for being first to ship and open orders for systems powered by @NVIDIA Vera CPUs! More compute density. Air- - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JZXozR3dKY2JSVFFVODFnQjJnMGUxUHpzWHNuOFZ0ZFdNbGYyRmRzMGhDV05PYXFQR2pHMUNZMUNqeklSX1BwcmhqbnJMN29UOHo1Y1N0Vzk4S3A1NGtPMGh3?oc=5
+• Exclusive: China's Huawei aims to double the volume of AI chips it ships in 2027 to more than 2 million, as it seeks to take market share from US rival Nvidia in the world's second-largest economy https://t.co/q08ZYKUUix - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGTGtQS0tNRkoxUHQydk5USUxRLTB6d1A3MVlwNlZnZkIwQ2p0ZUxKYXNGTFF3M0kyeDY0R0wxQ2J4TS1yalpDWm5vTzJ4TUlxUmNRR2Zsb2hqLWts?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
