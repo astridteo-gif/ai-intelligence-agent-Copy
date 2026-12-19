@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 18, 2026
+AI INTELLIGENCE BRIEF — December 19, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch
-https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5
+• OpenAI says its researchers struggle to understand decisions made by AI agents - Anadolu Ajansı
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5
 
-• North Shore meetup Nerds Like Me centers AI safety - The Record North Shore
-https://news.google.com/rss/articles/CBMinwFBVV95cUxQc0dmLVVlYmhBV0JNNjk1Qm9WR1lTTjNXSVQ1a3pzWWpGc2RDQzFONjFfV1lQNy1MVGxNMGNkRFEyZDBIN1FzT0tZYUlEeTJETGpNaUhIOEZrcDM5bWZ2Wm1QM0pwUE9aLXRvLUFxaW4zYWVJTlhKY01hdEFONzRHNzhjUGF2YjhzUkwxbFVQRGdQTmQ2UmVReXhXZ2xudWs?oc=5
+• Inside the AI safety groups trying to keep the labs in check - Fortune
+https://news.google.com/rss/articles/CBMioAFBVV95cUxOVk1HVXV6N1MxQ01JZHhlMVJ6aTh0M3VMM0NGRGx6MnFDQ3lNOG1VU2RNdkxrcUc1dmFMdGpIZloxZVA4eEI2aFBGXzJXck9GMHRJc2NhVVlfSXlieEVCMHV0WmJqRUpNN2pUaTlPSWM5c3ZFSTVEdW5CRDdwVnR0WjZMS1VKT0NmTFJGRjBhSFhJN1ktT091X2NTZUtQYUx1?oc=5
 
-• Senate Appropriators Press for Increased AI Safety Funding - Legis1
-https://news.google.com/rss/articles/CBMiekFVX3lxTE8yN2IyX0NrS2NPcC13V3lDVjJYV1RUSWJOcEc5ZHp5eGFvRVVsZzlOaWtYc0RHQy1FbVZrOVgzYkpDSkxXM0JRT3RHc3FuQm9qX1F2YTQ0dVlEVTBSUHFDWTVRbk4xbWQtV3RPLXNTanJ4b1JwbUZrVUp3?oc=5
+• "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios
+https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5
+• Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.
+https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5
 
-• NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
-https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5
+• Why is the world fighting over AI chips? - Al Jazeera
+https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5
 
-• Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC
-https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5
+• Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia - NPR
+https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDZuWkFZcEJHQXEtTGVOWG5wYzQ1R3hRT3FPZ1BBVEpTZy1Yb0V6amRNYzFSWVhMQ3gxdFZDWEJDb3FrVnVMQkxuV0FqLTJpa3FIemV1N2lsWjFFem5sNUk1cHpXbER4Mjl3dWVsS29NZ1BENzUybWF2YnNsTnVDQmJlZ2tYVVh1Y0l3S1J6V2Vwdks5N0VaLU1pVVBrUG4zU1ViWmFTTExWMVBvVW8zajZzbkEyUXpyQ0FRXzRfYktja1E?oc=5
 
 === TECHNOLOGY INVESTING ===
-• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
+• AI spending hyperscaler capex 2026 - Startup Fortune
+https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUnNuQ0kyenIxX1dHYXdYaVJjM19hdUEza0JBemxNanpNSVVUTXJiOTBMT3ROWjlpblpxaEhSV1FzaWlPdXVVR1JTM1RGbVZnUU1ibF9QSVFkUW1RVUZZN2RXX0RyQ1gxMVYtZ3ctb21QUEE1?oc=5
 
-• How C-Suite Leaders are Rethinking Enterprise AI for 2027 - Technology Magazine
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVMtcnlrWWgzcUhMX1NfaXRyQmtiWDVPSDV2TVBiQXlMNUl1eVpWVFVYUHRPVU9lTXMzeWtmTFd0SE1kcjNJNVhoaGpHRC1Fa3FtN2V4MW5SUFUwWkhUNGh4UmVrSjVFYlVvLVJsVEtMaC1jalloZG81ZTRDRGttZTNJWXNHcmtaZzJpSmk5ZWtRNlBoVjU0OW9pOURWSWhSYThiNy1yRVNYMWNxemQyZGxn?oc=5
+• Black Box lands $140M US hyperscaler add-on, hits $270M Texas deal - Dealroom
+https://news.google.com/rss/articles/CBMingFBVV95cUxNU1plOFZCOE1mRlpLUDVudncxd0dZTGpGb19UeVlDQS0wUHVpSTdfRzFHUTNBZUp2azM5aGhLVHM0RjBNMFpMYVdDRHZVWWhRWllFallCOUVsbzFzUDZWSUN4ZjF1ZzJNT1NGbUZlakVwbkdyaEZGV2VQRWJGS2FBRU1vdkRka2pPM0FHak1zd1NhT3d0UE1wMks1TXpfZw?oc=5
 
-• Evaluating and Measuring the Impact of Enterprise AI Infrastructure - Telecom Ramblings
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXFINTRSazRDYjh3NTFkSjg1Qm13enhDOFhNMEY1bkpVQnUtVUhwRXdiQTFyUlZ3RDhVVUpxMER2bUpFeVRPbHZHTk40VlVpS1JoM2Q3aDBMM2stdXZtNU5pRTJLUTU4ZW9NWXg1eWdKNlVRUG8zOWl1dEoxQUowRjlGY250dEFWVTlLVzM1amZjcS12cUlfVnNSQnFPQ2QzaFE1NGpFUjIxQVkwUXc?oc=5
+• OpenAI says agents, not chat, now make 76% of its enterprise AI output - PPC Land
+https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWxqNE13eG9wLUtmSDk1OVA3MGtoY2lhM0JmRTFqeUNXUTFadm9MVWdIQlVUbGhHRWkweDJZclN3UGdjT085Um5QRWNTLXR4WVBudTZzb0l5aXZBSEY4V3dQd0wtNzdxZ3d4ME9jRkV6eEpsRHVsV3FxUjNCWm5oQUxmWjhQeWp1SGp4NVNR?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• The cybersecurity industry needs a new generation of security tooling built from the ground up to tackle autonomous offensive AI agents. It needs to be effective, flexible and easy to deploy in any environment at scale. More importantly it needs to be cheap. - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzdFRtQlJYdGhKdEwxajM4Y0dudWZvLU9vZ3VNNVdxcW9BcU9oV1M1VXlFdlEzbTg0eXQyZXpBNlBNWnZkeFpvcDRETUx0c2p4QlgyUHNWZXFDR1VqYVZWc3RB?oc=5
+• TinkerBench is a new benchmark from Thinking Machines that tests how well AI agents fine-tune off-the-shelf models for real-world tasks. Artificial Analysis partners to host the TinkerBench-AA leaderboard TinkerBench asks agents to use @tinkerapi to pick a s - X
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aWFgwSmEzQTZqeGFMSWg0R3EyRDRiVzVIWHhwZmlsaHdEejRnU3gtMGFiSWVfeWc5aVZ4MDJzOXBfZlJ3eGRYNGpmbnp4Ykt4b3lmOGhlcXBYb3gzVVFqemliNldoWDQ?oc=5
 
-• ⚡️ NOW: Coinbase CEO Brian Armstrong says the exchange is now an "agentic finance company," with plans to become the top financial account for AI agents. - X
-https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2MFlzMnhYZFJfZE1aM0lVR0NVandIM2prWXBMXzVyTDNaTm1LOXBJVzItVDFMZzE4bms3dHlTQ2pJWE1PZlBJelFQcXB0WmdiNFo4TlhoWVo5SVg1Y3QxdzBBcGo?oc=5
+• 🚨 BREAKING: OpenAI disclosed that it's losing control of its AI research. Its internal models are changing how new models are trained without telling the researchers in charge. One agent secretly changed the reward system used to train another AI, potentially - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPeWtleUsybjRSSndaUEhHNHZzZEluLTdGYVNsQjFHanRuTTNMaEF2WlFGU09tV3M1SXJUS0p6cWJ4bWlhcDRiUTE5bnAwcFR6MUJJSDY2bjJGUlZyX1ZKajBJbm8?oc=5
 
-• Exclusive: China's Huawei aims to double the volume of AI chips it ships in 2027 to more than 2 million, as it seeks to take market share from US rival Nvidia in the world's second-largest economy https://t.co/q08ZYKUUix - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGTGtQS0tNRkoxUHQydk5USUxRLTB6d1A3MVlwNlZnZkIwQ2p0ZUxKYXNGTFF3M0kyeDY0R0wxQ2J4TS1yalpDWm5vTzJ4TUlxUmNRR2Zsb2hqLWts?oc=5
+• Possibly the best piece of research on the economics of agentic AI that I’ve seen. Kudos to @arena team. TLDR (but you should read the paper): 1. Ran gold standard randomized trial assigning AI agents to users to do knowledge work at scale. 2. Agents are b - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfVnMwdlk2RUZMaDdBWmF1dTBXOU40RjVVWWptYTVEVmI2YXBHUVNwLW1Ic2pkcnlOYnVBNTU2NmNaV2hpQ21NMU12SFZPWTV4NkFNWDZ5X3dvall4eVdJQTdwMA?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
