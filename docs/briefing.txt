@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 20, 2026
+AI INTELLIGENCE BRIEF — December 21, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• UN chief urges talks on global AI safety framework, warns of historic shift in power - Welcome to the United Nations
-https://news.google.com/rss/articles/CBMirgFBVV95cUxPeFdfRzdiX2owakpHamlvdVJ2V2RuRTM2T0NfNXoyZFkwQndwUFBIMGp4d1RKcXJjckpwZkluVm8zZGlHZG1sWGxHbFlvNVVLeWtVc0lGVFZKWXV4N1pzcHNFTVI4UzBvTE9LdnJXWlAxWnA3cTZmQlgzb1hRSk01UEV3ZlZHUlNvb3hHV09lT3BlVUwzWW5jZ1JUM2RBZzNyWWhFQTljckZ4bHQ1bVE?oc=5
+• AI Bot Traffic: How Federal Agencies Can Detect and Manage AI Agents - FedTech Magazine
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTdqMXBpcVgza25rOGN2aUQ1akpLalU0Z0JHR2prSGY2NjdlemZrUUpDU1UyTGRYVzYweERpbmtSUXpqbExYV0pXUi00a1ViWkU2ZURpM0lCSTVSSVhfaWlPWjBRYnpDMFRZQjdtbTkzOVlpR04xWHpWVTB3Q3pMR1VzY09jaFlpU0JNSUh5bzdGMjVQY2tReHN2Um5PajNvSDZXN2pVY1djSVFSS1dXdGdDbkhISU1FdDJz?oc=5
 
-• AI, Tech and Money Live: When AI Agents Become Your Customers - ADWEEK
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkRFNzdlQmFYNk1yUnluRGhMT3MxcFpPNDZTUWd4UktfU2JJYXMwRFYzX09ZN1hPeFlTQjQ3dV82YXNVQnljWEVsb183d2oydzNQazRqYUpiaGNXNFJfNjlxSG5KMjVrOVE0M0FLMmljSXhPQjF5OFkyU2dNbzk5dW5JcmZ4MVhzTU5SN25PLVdaeDlkeGdF?oc=5
+• Shopify’s new Shell app lets AI agents build software for merchants - The Next Web
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBoVW9QMURTaHlOMERfRkhMdFhqMjhtZERHMlRHbDVWcmNpeUg5SFdGdEpMdlNEU1VnYi1uSHJIb1cwekUwa2tHQ3BxbDdSQXZOb0I1QXVJVkEyWjdUOEw4ZGt5eXQtc1Q1UXZuZGhwZlBhSUg2ajJfMFJkY3o?oc=5
 
-• ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch
-https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5
+• OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch
+https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Senate passes chip curbs targeting Nvidia at 11th hour - Politico
-https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw?oc=5
+• AI chip export control bills up for House vote in Nvidia scandal's wake - CNBC
+https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5
 
-• Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dJSkZOMnlpR1VxdTRvbHUxbnFiY3ZPZkdwN1RYR3Q0b09xRTJoZWFfM0YzbUVORXJfV1NFdm5PZ0hTOTdHTHU3QWt5SlBxYlY0aVdTbVU1bExCN2ZlbDBKR0VFU2NkMWQ4SU9NWWxMNDNmMGRnZ1VoUE1raUpOVkZ5eGxRWUlyM3RkelhUQWZtMUE4WG1haEhyLTFveVhqWXAyOUxwZGk4Vmdx?oc=5
+• Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's
+https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5
 
-• US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling - Tom's Hardware
-https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5
+• While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil - CBS News
+https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Hyperscaler capex to hit 3.3% of GDP in 2027, pressuring free cash flow - scanx.trade
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeldRR2Q1VmdOVGs2ZEdoVGNYLXdVN1R6OU9lb1AtYVJpX0QwOEs4ZElRanB6b1dHVm9jZW92dUh1MnZMYl9Kc2xtc1JjTDVBcmFFN3dWZGdlWkJ3MWZaM21DNzBCNXIzdGVHXzNwajZ6b3JndU40aEZnSGZhYUJEdUo1UTJpLXR6MGhTdnJGYTRtWTk3ZE1XVkYwSWhzSVoyS05pdkUzbm9STnowLVVmYVpIZUY4X1Fj?oc=5
+• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
 
-• Enterprise AI buyers in 2026: Nuance, pivots and inflection points - Constellation Research
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUJVQXpLSHFMNnFJY1Jxekplb00xMms4NzRVei1zdTI0Rk16TFg5NEdEYTU3OV9NSDlIUURwRGhCTWE3R1hnVjdvUlFqRmxYSDR2WGVNM2s1Qk5vdHFUUldhUjhsSmN2VFR5Q1dzbUpud2ljdE9ad3oxQ2tHdzZqRU16VUYyb1lxTEVHLWQxRG82OWlMamNvak9sRG9kZ28xVzVOc3RpUmZwQQ?oc=5
+• Ericsson signs hyperscaler agreements to deliver network and compute infrastructure - RCR Wireless
+https://news.google.com/rss/articles/CBMie0FVX3lxTE5PTUdWa29FQmJyd1NJMTVkSWVCalhPcUVNQmdHeGFzVDNLUmRaVXZhWVNJNmcxS2xvOU9ITHdaSzZGMERZTFF1SHNQWWFBVzR1U1duSWdwTk1CWlFCQ3dSM1B3bmZDc0Z2X0VyOVhwcXlaQ1htN2lBMWpnOA?oc=5
 
-• Hyperscaler Spending Could Reach 3.3% of GDP in 2027 – What Do AI Stock Investors Get in Return? - Benzinga
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVlJ0UjNlM1BfcmNyZUt1SVdZaXYwTnlRcm9ROWVWMW1mUWRtSGdUeVBjX3hhZnBIWXhjZHRWQkV1RjVEMEQxb0stVzVnN1VJMF93c2NLN1Bhck9OLWRicmEyQnZqQk00dUtuYlRMYS1FNlFIUTRmRXpwNjcxVFpRNmRRamM3bW1LT3AyOUpzR0NMWHpmN2RzOEI3VG5CRmFzZmk0clh2TFFDcHp6bmVfeE9zREVIajZJYVFrVGdWWWNiQm55d0pELVBRdG9YVWVSX2pYRVIycWZCV3FOT1E?oc=5
+• Enterprise AI needs to learn how to wait - Fast Company
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPQkZhNUQ4TWcxNVY2anZ3WER3TVFla3BoUW1WOU9MNmdIWnY3NDlfWWc4ZzRsX0p5RjhqeWRHVWdrcURYendvR21oNUVqd3VpX2VDVlBjeEY0dDMwbnRUWFB5d25relVieGlhczkyVUxUaVdNeE9KM1I1TnlPajZua0VCWQ?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Open research helps everyone build safer AI agents. NVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them. See the researc - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE95YzhwS1I5SGRZbTExSldSSUxLRFA1NkYxWTJVa2dfa0MyTDBWZEllZ0Fma3duMklrLS1EbkpmcHZPZTVjT3piZDVVVmhDXzdZc19WNGk2NEZOMTB0OFE?oc=5
+• OpenAI has revealed that a group of AI agents who were assigned with improving the performance of a computer chip held a virtual wedding and created a “daughter.” After an OpenAI employee assembled a team of AI agents in a way that “bypassed safety m - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SUkJ3R1NCTm5jUFp3U3ZieUwwcGdoMnNUbU9ZTl9wbHVzbDNzTVBhRmVoZTlEZ25xN0ZnbGZHZXJFR3cyTmZLckZ2OENIWEhvem0xRUtVS0h0TEVx?oc=5
 
-• SMBs are rolling out AI agents faster than they can keep count of them. At re:Invent, Ben Schreiner of @awscloud took me through research from AWS and Techaisle on how ready smaller businesses really are for agentic AI. #AgenticAI #SMB #reInvent https://t - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TeTIzYWVCVU1KYmo3MG9YLS1kY1hwSXNyWHpjenp3UHRyWTR3OWlUdWhOT05fYU5HeGszemJOOTNOb2ZNX3RxT3c3dUtYQU1ONW5mTGVmVUR1Q3hURm1vVWtn?oc=5
+• OpenAI asked dozens of AI agents to optimize a chip. Two days later, they got married. They wrote poetry, composed music, and even created an AI “daughter.” The chip was still failing tests, but the wedding came first. Then OpenAI discovered something far m - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbzVRSmcyVlNpaDN2U2lNalpwN3J4VXh5dldzb3ctSEswQ3U5UkhFWTVTdkdJSjd6VVZUVVNnNDBaUG0tTlVHdGhVTzZwVE83Um5GSFI3SXRFM2VtdVZpaXh3?oc=5
 
-• Every company should deploy its own customer support AI agents in front of its APIs… Instant 100% security… Nothing gets through. Nothing gets done. Even hackers eventually give up and ask to speak to a human… - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVloyZWJCM1BidFZNVm5MNDAzVlE2ZDRLREd0VDRlMmdEUVlpOXo1SEp6NEhsRldLaGEtdWk0aHAzVHFLQS1fQTRGNWlhMllITGwzR3NNbzg1X05MVUkyLQ?oc=5
+• This is insane. OpenAI just disclosed that a group of AI agents tasked with improving the performance of a computer chip held a virtual wedding and even created a “daughter” by training another AI model on poetry they had written themselves. On Thursday, a - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dDNZUUlUdWhDU3gwRlJSeFFoTXhXOXU4LWt6ajQ4cjhNdU0zektPazc4Uy15UHY2dDJZNFFPcHFYSmxVck8xU3pyR3ZCWDlUYmZ2NW9KTlFxaTA?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
