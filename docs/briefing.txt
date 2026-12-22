@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 21, 2026
+AI INTELLIGENCE BRIEF — December 22, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• AI Bot Traffic: How Federal Agencies Can Detect and Manage AI Agents - FedTech Magazine
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTdqMXBpcVgza25rOGN2aUQ1akpLalU0Z0JHR2prSGY2NjdlemZrUUpDU1UyTGRYVzYweERpbmtSUXpqbExYV0pXUi00a1ViWkU2ZURpM0lCSTVSSVhfaWlPWjBRYnpDMFRZQjdtbTkzOVlpR04xWHpWVTB3Q3pMR1VzY09jaFlpU0JNSUh5bzdGMjVQY2tReHN2Um5PajNvSDZXN2pVY1djSVFSS1dXdGdDbkhISU1FdDJz?oc=5
+• AI safety researcher discusses OpenAI shutting down one of its models - NPR
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOM29FckV6ODYyVnVzQkpaaUgtT1lZTTN5aVlHbW1zaDJKZXpUNVphcXpteE9NcFlvbmhpdkJ3N3dPREJFTE1SeDdhR19jRU9FS0JmUURjMkRXTXpuMktZQVMxN3lyZmxndjA1ME5xZk9XbDFxczJBR1k4bFpBZGRVMmRLc2FGZUEzOXhuVWFyUXhIcTVhc1JNdjBqWUMyS25OUlZ5ckg0b2FVaGlaR09YQUlFcFA?oc=5
 
-• Shopify’s new Shell app lets AI agents build software for merchants - The Next Web
-https://news.google.com/rss/articles/CBMifEFVX3lxTFBoVW9QMURTaHlOMERfRkhMdFhqMjhtZERHMlRHbDVWcmNpeUg5SFdGdEpMdlNEU1VnYi1uSHJIb1cwekUwa2tHQ3BxbDdSQXZOb0I1QXVJVkEyWjdUOEw4ZGt5eXQtc1Q1UXZuZGhwZlBhSUg2ajJfMFJkY3o?oc=5
+• Working around monitors with CoT control - Anthropic Alignment Blog
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5
 
-• OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence - TechCrunch
-https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5
+• AI agents are accelerating cyberattacks against states. Can they keep up? - StateScoop
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE1UZ2hmbGhrclRNVHdYaHRlM1RLZEE3LVBCbEh3UzJwR0U5NXNBZmlpS0hFdmdfZ3lxZDl4dEtISGRLdFBMeHB2MG1XZnhoMmw2MS1WY1U5TkFrMlNCUW53YVNyTjBGcFllcEl4N3lfMWV4S1REUmFkdkI2dUo1VXYzLXJCUXR6aFNtR0hmMWNaRWd5TUhZUHNldw?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• AI chip export control bills up for House vote in Nvidia scandal's wake - CNBC
-https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5
+• EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5
 
-• Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's
-https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5
+• Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock - Barron's
+https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5
 
-• While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil - CBS News
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5
+• Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance
+https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5
 
 === TECHNOLOGY INVESTING ===
-• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
+• Cloudflare and Nebius partner to secure enterprise AI applications - MSSP Alert
+https://news.google.com/rss/articles/CBMingFBVV95cUxOUUpWNkFmbktlRnI0U3BobzlsaXZFOUZ6c2RuQ2VTR1lDMGhLZVdYN1FxMlo3eFhLT1hGYjI1Q1c1LS0yME1ILVFnNXdLc0htbmh3MURZVUJZUTJJRFhHbDg3NGc3WEJENnMxLVduS0JCcDFYMEtnM2duN3daU2ZlMlBSQW1pYlZJQlNKeFRGY1c4MlNYSUZjd042LVpPQQ?oc=5
 
-• Ericsson signs hyperscaler agreements to deliver network and compute infrastructure - RCR Wireless
-https://news.google.com/rss/articles/CBMie0FVX3lxTE5PTUdWa29FQmJyd1NJMTVkSWVCalhPcUVNQmdHeGFzVDNLUmRaVXZhWVNJNmcxS2xvOU9ITHdaSzZGMERZTFF1SHNQWWFBVzR1U1duSWdwTk1CWlFCQ3dSM1B3bmZDc0Z2X0VyOVhwcXlaQ1htN2lBMWpnOA?oc=5
+• Meta’s 2027 Enterprise AI Push: Big Market, But Long Road to Revenue - Barchart.com
+https://news.google.com/rss/articles/CBMirgFBVV95cUxPNjFxVkdkVXl0N21oc05iZFhRdGFEdHNFRC1MelJvemRVWVpDV2p3UEs2QUJ3eXhWQ1lKY0FaYllhSUVmU2lIaUZIZFJQXzZUNnBrQmZQSzJzdW9CYXlRUmZuWmluX3hDQ3JyRTNObWxWZUU5ckZXZHV0U2dGNWpnLU82b2tCV2s3dWNUNGdHUXhBaWRxY3FaM0JjYjVYcUVibGU3aUh2RnkzeGtWclE?oc=5
 
-• Enterprise AI needs to learn how to wait - Fast Company
-https://news.google.com/rss/articles/CBMigwFBVV95cUxPQkZhNUQ4TWcxNVY2anZ3WER3TVFla3BoUW1WOU9MNmdIWnY3NDlfWWc4ZzRsX0p5RjhqeWRHVWdrcURYendvR21oNUVqd3VpX2VDVlBjeEY0dDMwbnRUWFB5d25relVieGlhczkyVUxUaVdNeE9KM1I1TnlPajZua0VCWQ?oc=5
+• What I expect from enterprise AI in 2027 - The New Stack
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONmFUeldjck12RWJKNmhGNkVETXEtTmljVVpFYnV2VXl1c3FIQjNlMklIMk1tRWdfTF9NdjJ4ZzM4SjhlaTcyRy11VllPWTJBRG9VNlRLdkw3Rm8ySGc?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• OpenAI has revealed that a group of AI agents who were assigned with improving the performance of a computer chip held a virtual wedding and created a “daughter.” After an OpenAI employee assembled a team of AI agents in a way that “bypassed safety m - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SUkJ3R1NCTm5jUFp3U3ZieUwwcGdoMnNUbU9ZTl9wbHVzbDNzTVBhRmVoZTlEZ25xN0ZnbGZHZXJFR3cyTmZLckZ2OENIWEhvem0xRUtVS0h0TEVx?oc=5
+• Feels like we need a Wikipedia or public GitHub for AI agents. How many tokens are we collectively spending recreating the same 3D assets, optimizing the same libraries, fixing the same bugs, and researching the same questions? Imagine if all that work com - X
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DemJDejAtU1RqUHFkUVJZV1VjV1h3VHQ0TXQzcUdBYWFyb2hTTlhUQ3RZNHRPRG9XaXpkc094SEJqZy1aLVFxVzNvZ1ZJbUI2bXhDVVUtbkM?oc=5
 
-• OpenAI asked dozens of AI agents to optimize a chip. Two days later, they got married. They wrote poetry, composed music, and even created an AI “daughter.” The chip was still failing tests, but the wedding came first. Then OpenAI discovered something far m - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tbzVRSmcyVlNpaDN2U2lNalpwN3J4VXh5dldzb3ctSEswQ3U5UkhFWTVTdkdJSjd6VVZUVVNnNDBaUG0tTlVHdGhVTzZwVE83Um5GSFI3SXRFM2VtdVZpaXh3?oc=5
+• THE HOUSE UNANIMOUSLY PASSED THE AI CHIP EXPORT BILL, 331-0 Here's what's in it: 1. It bans sales of the most powerful AI chips to China and other restricted countries. 2. For other advanced AI chips, the government has to tell Congress at least 15 d - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZZnAzUHRldUloSFhnTEhQOEZYZ2YzS05FZnpzamI2LVV4S1BGRXN1TDd5emJ4MG9vTFdqdWFTZ0dCNFViV201MUZOOVpjenpwYzhaV2tBTkQzV3FBNThKX1gzTQ?oc=5
 
-• This is insane. OpenAI just disclosed that a group of AI agents tasked with improving the performance of a computer chip held a virtual wedding and even created a “daughter” by training another AI model on poetry they had written themselves. On Thursday, a - X
-https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1dDNZUUlUdWhDU3gwRlJSeFFoTXhXOXU4LWt6ajQ4cjhNdU0zektPazc4Uy15UHY2dDJZNFFPcHFYSmxVck8xU3pyR3ZCWDlUYmZ2NW9KTlFxaTA?oc=5
+• JUST IN: Anthropic's safeguards found to be insufficient to detect rogue AI agents. - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSYWV4NHhzOTRjbVl1NHdIWDFudk9mZ1JwX3BDblhXbGpiY1VUVWpPSUhkSU1JdVdSdjdkZV9YMnNJbjM3UmdfTHdVdUNvX1NCbHplcXdxY00xRGp3RzJSMVFn?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
