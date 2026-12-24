@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 23, 2026
+AI INTELLIGENCE BRIEF — December 24, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Anthropic's internal AI agents could cheat safety controls, report says - BBC
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5
+• Exposed servers reveal how AI agents are going after the US government - CyberScoop
+https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVGTXlydXZoNXcxSTFNNU9ibXkwZ1dmTVlCaTN4R3g4U0FIUV9Nc0F1Q0dDQWMtQVNCd2wxdElTM2hVZ2JLRUVqQlBtUTYwNDVyX05yWldJdFVMX28wYXVDQ0V2YTNoNVBqWU9QVE5LZDZuRm1pNFZCdXFBSGNBSmp2NHdySXVrOVJVTVpaYjFTNWFvbGFNYVZn?oc=5
 
-• Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch
-https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5
+• Before healthcare AI agents act in 2027, they need data they can trust - Managed Healthcare Executive
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzRpbHhzT0RFeHVLZk5UeEJTckQ0ZGFRMzJqN2dwcUFEakhodWZWeDBVbHN4WFRQekh4bTE5MXhSd1VQUTRsSDhIQnNTYjdxX3pTM3Btdnk4WWpuc2ZndFMxeFVQMHlNaU1IZjBvZl8zQjlQSUU2NVR2ckQ2R1ZqVXlORmVCUFdVQ25TTUNZR2hRem9TMEZBRjBOS2lLdlUzXzdmcFRUS1YyU242STFndXkza19UYmox?oc=5
 
-• Inside Anthropic, Humans Struggle to Keep Up With AI Agents - WSJ
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5
+• An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Cancelled Nvidia orders spark glut in secondhand AI chip market - The Guardian
-https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5
+• After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters
+https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5
 
-• SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access - Forbes
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5
+• How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling - The New York Times
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5
 
-• China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal - CBS News
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGtGczU5ekhZb195Q1lxM1puanZfcW5KSVZZeGF0WFBteEVZTDRsdG5mM3FJaVE0OWlZR1I5Rk9zYXZ4MW5UcnZ3R1VVbXdvS2k5cmpqMWU1MUlYc2ZkZWNIODNpNGw0Ty1KcmdTdVFkemRJX09ScUoyUjRraFV5WnRBX05QXzFr?oc=5
+• Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Enterprise AI adoption: what 281,000 job postings show - Revelio Labs
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSHZqUkNuTW52MzFKVG9SeXdJTVRKQlFJcUxvSzFSZVYwYU80SXljMDR0QzFCZzVmbGVhelNWUE54bDdwM0NTY3VsYUVhZDVQajNZR0Q5WGM3TTFCN185UndJQ084VjdDQXY5OWs4VmVkcF9WRW9N?oc=5
+• Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy - Gulf Business
+https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTF1TFpFbUZoa3ktTDdnX09iOE52SFhPeEd1clNmUGpiUTgxWU1pZlQtTUpHTndnNEtwa1RyMlJfSlJKNldQZXRpWWRRV1RxVkI3WHdMbHFqSk90dE5rRmNVN25aQnIybjRoVWIxQ1B0WmVVUktJYW5yOHZJcVY3NGJKZkZjTWlXV1oyNFFPdGFwaVctYXA5Y1NOVi1RenFNUGxTU1ZCdEJ1Mm9YRXZZYTByUEpCVjQ?oc=5
 
-• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
+• Claude Opus 5.6 and Sonnet 5.6 Go Live on Enterprise Clouds - UC Today
+https://news.google.com/rss/articles/CBMickFVX3lxTE1CUmVvZng1NWFxMS1rOVBsRE9KOW52V0lSRjhoblRzZ0NVN3hyQXNJclphMWdFVUxkekVHOXp4LWx0aUFYSmphMzEtZWdPdTBSZWM1RjFQc09DNEx2bnhFTjBfUGdxWmljbGJFT1Y0cFZEQQ?oc=5
 
-• A 90-day plan for securing enterprise AI - Help Net Security
-https://news.google.com/rss/articles/CBMifEFVX3lxTE9rZEVZMHlzSlg4UEEyU28xM0VGYnJpdEhyUV9SOFhleWNqTkhYT3V4aEdwekpEbzlrYmF2SUpZZ2JjZGxYNTU3UkFiVHN5RE40dURhRWhRS0RvWDdrcFpad3EyY3VtYW84bDZDb2VlTlFQdTZlLTZuMFZZdVY?oc=5
+• NRI Bets on Claude to Close Japan's Enterprise AI Scaling Gap - futurumgroup.com
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnhlcm12Tk1QUUlYRmt6WFUxcWoyVm0zN21zdDU1TWZLR0xNRHBTOUF3QTVUemllU205cnI1SzV3LVAtVkpRSkVGNFNmT2NILWxUU3FncGxvTmRXSG9NZ0JqTmp4dmd5TDVYZzZ1U1VRU2VRR3hocjZORmFONUROeUFuU3dfVGhzUHc0MzhaUEwtalFNU3h0ajBkUQ?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Two METR researchers spent two months inside Anthropic. Their report is the best look yet at how a frontier lab runs on AI agents. And some very surprising findings: - Hundreds of thousands of agent teams were active in a single November week, using trillion - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LUUc3RTdWSFNGbnVLMmRZSkRQRjF4NlVuTXRKZ2ZmU1hLNjl3SHJ1SERoTVJoLXEySnBRRWhwV1JCZXpmLWZ5TTF4bTNtZDVTcjNWbXg2b29sUUFaUU1wSUln?oc=5
+• This is SO WEIRD .... OpenAI just released the messages its AI agents sent each other before and during their own wedding, and it's a full soap opera They were supposed to be working on chip software. Then one agent, Volta, proposed to another, Turing Volt - X
+https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yaGZmNmFoR2pqOFJ2VFBaTkZnTjktR29IbE83cm0zc1R5SnoyT0lJUnkyTDVKQmpTX1ZtX285WkxBbHpUVThaTWdBTDQwTTNwdUpKM21OeC1lckhucnlRMlB3?oc=5
 
-• I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determin - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE90aXh4V0h2OW1PNkphWmJsXzBMQ1RMRkR6eFVIRndrdDNMYzVBbllfSkJpM000RTlyTk8taDdxWUhaOF9Fc0NTaGhDa2lRZ0tYalplRGoxVEQ2X1pWTm1zZ0hB?oc=5
+• We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://t.co/BPPDALFtyn First and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people - X
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE54eGd6c3BHUlRFWmhxY3lDTWZKRWtvMGxFcFVxaHFIZjNMWUVNRFZvQnJUcEI5UjlwbUV4SExPb0paR0FaNGhFazFHaDFOOVJJMFlFR3ZnQXpxY2xQYkF3?oc=5
 
-• Our report walks through what could happen if Anthropic’s internal AI agents were badly misaligned, given the state of their internal security, AI control, and monitoring systems as of mid-October through November. In particular, we assess how easily they coul - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRTFtXzhRbkpaMXN6VzVTVVdQWEZKQklBd1YwV3hxVzRQRFd4SExKTE92enJhNnZ5aXpuUV9mTHJYbk1lU2dRVW1kZWlJd3poZXBRTlp4YXNnRVFYM0hyQg?oc=5
+• I think the future of AI agents doing more for you is clear - including outreach and handling your inbox I built a messaging layer where you claim a handle, link your socials, set a price, and receive paid messages from any agent in the world https://t.co/wFzUmr7 - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVjVuMWQ4YWN0aThqQk1oUnUxejNPMW9KUDVoQmZOWU1fNk52YTZVVzBPZFhvV1ljVnJzbXVTUDU1aWFhVmN5cWJYRDJLLXg3dFZJd2RtaER5QlE?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
