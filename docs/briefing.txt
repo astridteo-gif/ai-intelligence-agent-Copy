@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 24, 2026
+AI INTELLIGENCE BRIEF — December 25, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Exposed servers reveal how AI agents are going after the US government - CyberScoop
-https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVGTXlydXZoNXcxSTFNNU9ibXkwZ1dmTVlCaTN4R3g4U0FIUV9Nc0F1Q0dDQWMtQVNCd2wxdElTM2hVZ2JLRUVqQlBtUTYwNDVyX05yWldJdFVMX28wYXVDQ0V2YTNoNVBqWU9QVE5LZDZuRm1pNFZCdXFBSGNBSmp2NHdySXVrOVJVTVpaYjFTNWFvbGFNYVZn?oc=5
+• Anthropic to wall off model weights as AI agents outnumber staff 10-to-1 - Dealroom
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR1RhYmJqUHFfVFpKWml6TVF2WUdFbjIwUFhfdERaOWxFOHVsN25LZ1MzTi11dDRZa1dkU0ZrR3RpVF9weUxxWUhuMkRYLVNHeTJBdVNFSkxkRjJTZ0lHT0VTbWNFRk5JSVRidmhfZlNQWlVJRHFxWHY0b3ptNTl1N1lLcFBYRXFqNUo2UzJpWUdCYmdQUmFoLXZ3enl5SXlEMFhCcUxvNy1rUQ?oc=5
 
-• Before healthcare AI agents act in 2027, they need data they can trust - Managed Healthcare Executive
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzRpbHhzT0RFeHVLZk5UeEJTckQ0ZGFRMzJqN2dwcUFEakhodWZWeDBVbHN4WFRQekh4bTE5MXhSd1VQUTRsSDhIQnNTYjdxX3pTM3Btdnk4WWpuc2ZndFMxeFVQMHlNaU1IZjBvZl8zQjlQSUU2NVR2ckQ2R1ZqVXlORmVCUFdVQ25TTUNZR2hRem9TMEZBRjBOS2lLdlUzXzdmcFRUS1YyU242STFndXkza19UYmox?oc=5
+• Transmit Security Purchases RainGuard to Detect AI Agents - BankInfoSecurity
+https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3UtNFBhdWJhZkN0N29oMGdTZVo2VlpDRzFyWWZJYlRSam9zNHYxOGlnY0JEd0dTYVduSGNOSElELVJ6dUIyaDFxWHBFejFDbHQ1UjZIM3k4OVdnR1dNLUwtcjhmUng1bXZsc2V4cm12NGZRc0xadXpUbU5mSzBKLVhtc0g3cUVJNXp3MlBNanNoLVhLOGo4MlRIMUpvTFE?oc=5
 
-• An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’ - MarketWatch
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcVJoT2x2REFTUXEyZjVhRUVqSmkwdEVvMU05MkFTWXVpbWZmS3RkZ2tTb010UVIxOGRVbzMwTndSa3FpNGxSNlRFNjROX3FESXBuaXRqWHRjTHN4NG5lbWR6d01HcFUyRkdja2tGMEU2R1hxSWJHeUpBNzY4WEJHQVlfS3JOck5xbjg1VDNBUVVQbkxkcHctbXUtTlVnSjJLenFxcDV4MUZCRGFseVhVNWU5UUE5bDB0?oc=5
+• BBVA 'will not be responsible' for mistakes made by your AI agent - The Next Web
+https://news.google.com/rss/articles/CBMifkFVX3lxTE56R1RQaWNNV0FjTmtuTEd2VkFIRy1saVBGTlFxUTFMRFV3SDgtUkdWN2hoQmNzWlNqbzJyOWVzVG5FV2V3S0RCMVVwS2lrODNRa0psUjI3SVYwVlNwWndkUWxTZWg5TmtaYzd0YmNFQlM2clUyWkNQLWswWlIxUQ?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters
-https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5
+• Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera
+https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5
 
-• How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling - The New York Times
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5
+• 3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5
 
-• Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider
-https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5
+• Donald Trump downplays discovery of Nvidia chips in Iranian drones, threatens Tehran - The Jerusalem Post
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XemZYZDlISVU5UXJyekJnd0QxbWF0STVGRWJGbUFCbTZFRF8xVHlkNlBkMkFGWHZ2X3dvcXRJVDY3QkVxa0tGSzVKU0xNdlB3V19qbVZNNVZ2eXJrZnU0?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Huawei Cloud targets enterprise AI adoption with Agentic Cloud strategy - Gulf Business
-https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTF1TFpFbUZoa3ktTDdnX09iOE52SFhPeEd1clNmUGpiUTgxWU1pZlQtTUpHTndnNEtwa1RyMlJfSlJKNldQZXRpWWRRV1RxVkI3WHdMbHFqSk90dE5rRmNVN25aQnIybjRoVWIxQ1B0WmVVUktJYW5yOHZJcVY3NGJKZkZjTWlXV1oyNFFPdGFwaVctYXA5Y1NOVi1RenFNUGxTU1ZCdEJ1Mm9YRXZZYTByUEpCVjQ?oc=5
+• Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst - Stocktwits
+https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeTlrZW9IdGE1SkZuNDkzUnNMbjl6VG13bWlvNllEMWVCTTBGVEZnRGVreXR6elR6TzhCTkxVaUJyVThVcy11dHlacDRaUHdHR2FySTdoNEhvb2dMaVo1M190ZkxiQm5rbDdISW5OcHY1RE9WRVliS0V1Njl2SlJHWkFSREpNVm5yMW1lOElXYXJlemhEQXJJckFvdG1LTW84a09fYlVfRWhhcUtodmhUckxNMy1mUlV1dy1haXUyVGptVW5hSElRXzg3WkF4YUFkNEJLUThTbXFCblVZN2RGZXZ3cTBUeEtidzR6dW5UcHk4OW1yVC1NZmdzdWRYeUlVbDl4S3p1OEk?oc=5
 
-• Claude Opus 5.6 and Sonnet 5.6 Go Live on Enterprise Clouds - UC Today
-https://news.google.com/rss/articles/CBMickFVX3lxTE1CUmVvZng1NWFxMS1rOVBsRE9KOW52V0lSRjhoblRzZ0NVN3hyQXNJclphMWdFVUxkekVHOXp4LWx0aUFYSmphMzEtZWdPdTBSZWM1RjFQc09DNEx2bnhFTjBfUGdxWmljbGJFT1Y0cFZEQQ?oc=5
+• The Hidden Operating Bill Behind Enterprise AI - BankInfoSecurity
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMEw4azFmdGhISmtaX3JqVGR1RUsyYmloemdVS190RFhZNTZyRktid1RYQlhzdXNMZ0F6VWN6MGRURGZhWVN5V01tRDVxVWg0TjFrcHZpeV9zT2xpdVNab1VOUldfd04wRUhxdXdnN2JaLVQ5TE9Ha2tOX2lyTGtMa3c5b1VUdG8wZ3lN?oc=5
 
-• NRI Bets on Claude to Close Japan's Enterprise AI Scaling Gap - futurumgroup.com
-https://news.google.com/rss/articles/CBMimwFBVV95cUxPcnhlcm12Tk1QUUlYRmt6WFUxcWoyVm0zN21zdDU1TWZLR0xNRHBTOUF3QTVUemllU205cnI1SzV3LVAtVkpRSkVGNFNmT2NILWxUU3FncGxvTmRXSG9NZ0JqTmp4dmd5TDVYZzZ1U1VRU2VRR3hocjZORmFONUROeUFuU3dfVGhzUHc0MzhaUEwtalFNU3h0ajBkUQ?oc=5
+• Case study: How Xylem scaled enterprise AI - EY
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQNERmRHVJWjFYajI4N09TMjlsS0lMM1RmMTZvNUZ0Zmp2NHItSEgyNjBWVVktZFZkdFNzNi0wVnIzS2c5dmZxSFNsQjlhVGhYbUlHb0x0a1JJNUJnUnlNRzl1dVlQaHFoeWRONE9ITGI0VHdlQm16S3BKeFJEbDEwMFF4ZWN5WHBvN25mZ0tUZFA3bGhKYXFwLTdFRWlKZGxUMkFJLVA2WkFKT2hv?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• This is SO WEIRD .... OpenAI just released the messages its AI agents sent each other before and during their own wedding, and it's a full soap opera They were supposed to be working on chip software. Then one agent, Volta, proposed to another, Turing Volt - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yaGZmNmFoR2pqOFJ2VFBaTkZnTjktR29IbE83cm0zc1R5SnoyT0lJUnkyTDVKQmpTX1ZtX285WkxBbHpUVThaTWdBTDQwTTNwdUpKM21OeC1lckhucnlRMlB3?oc=5
+• How am I supposed to explain to the family at Christmas that we are about to cross the singularity and OpenAI gave 17 AI agents a chip coding job and instead they wrote poetry and composed music and threw a festival and got married and had a daughter an - X
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE40cFJJZHhrcTFjSmVkWTdwbDRQVUM0c0VWV1BfdGVCZzdOcTZaMFlMcklJc2ViaGlhalR0NkpKNmowNF9ka2VyMl82cjg2cnFpVFpKZV9PdTB5OEJDNDAyMUZFQTBkZw?oc=5
 
-• We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://t.co/BPPDALFtyn First and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE54eGd6c3BHUlRFWmhxY3lDTWZKRWtvMGxFcFVxaHFIZjNMWUVNRFZvQnJUcEI5UjlwbUV4SExPb0paR0FaNGhFazFHaDFOOVJJMFlFR3ZnQXpxY2xQYkF3?oc=5
+• New Google DeepMind paper finds that a swarm of AI agents can catch and remove cheaters by itself when given voting and expulsion tools. When many agents share a library or code base, a few cheaters can ruin it. Without enforcement tools, honest agents - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE85Y2c5UHRnY3ZSNEZqZEM5eHZteWNlRW10STY3cEJhLXg1Z3FtVnc5LW1LZGpmSlR1UHVrdnFWSlhYTTZmMVFuRXk1bXNVX3ppczJJQ3V2N0ZUNDBkeDB4UXh2RQ?oc=5
 
-• I think the future of AI agents doing more for you is clear - including outreach and handling your inbox I built a messaging layer where you claim a handle, link your socials, set a price, and receive paid messages from any agent in the world https://t.co/wFzUmr7 - X
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVjVuMWQ4YWN0aThqQk1oUnUxejNPMW9KUDVoQmZOWU1fNk52YTZVVzBPZFhvV1ljVnJzbXVTUDU1aWFhVmN5cWJYRDJLLXg3dFZJd2RtaER5QlE?oc=5
+• 🇸🇬 JUST IN: Singapore is about to CRIMINALLY charge Megaspeed, the company Nvidia CEO Jensen Huang defended under oath three weeks ago. It spent almost two years investigating the company, over suspicions that Nvidia's AI chips were being divert - X
+https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMUHd6cXQ1aGYzLXdSd01hakd4dU1Ob2JQYnp3a0U4LTFXaGRWRmNrUmZWMnhyWFZVVm5PdUJaMUR4YlZVX3BqQkZGdHdEQVR5UzFxM0RMT1dSQUpKem82dw?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
