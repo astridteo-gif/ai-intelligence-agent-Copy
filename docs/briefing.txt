@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 26, 2026
+AI INTELLIGENCE BRIEF — December 27, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Researchers test AI agents on cloning popular open-source software without source code - The Decoder
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHN0encwdEtfYVllc0cyOHo5eFNUY194Y3gyczc4T3BEazV2TUNmUFA1UGpqMVdaNi05aGlGRlI5TDNQZElwZFVFaDkxb3h1WlgxVFo4cUtqSURoZHlOQkJveHh1YzhrSmVkMV93RVRMRnFOci1PY1RUTWVVM1FpNnoxaE94VUdxY0IxSzFwUDI5WFBRYmFlcmJ6dHNiLThUMU1Bc1hlRFNFVFVlWnJOcg?oc=5
+• AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5
 
-• Transmit Security Purchases RainGuard to Detect AI Agents - BankInfoSecurity
-https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3UtNFBhdWJhZkN0N29oMGdTZVo2VlpDRzFyWWZJYlRSam9zNHYxOGlnY0JEd0dTYVduSGNOSElELVJ6dUIyaDFxWHBFejFDbHQ1UjZIM3k4OVdnR1dNLUwtcjhmUng1bXZsc2V4cm12NGZRc0xadXpUbU5mSzBKLVhtc0g3cUVJNXp3MlBNanNoLVhLOGo4MlRIMUpvTFE?oc=5
+• Washington failed on AI safety all year. How Californians in Congress want to change that - Los Angeles Times
+https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5
 
-• Schwab, JPMorgan, and Citi just drew a line on AI agents - TheStreet
-https://news.google.com/rss/articles/CBMifkFVX3lxTE9FMVg3eUdGVi1pMmsycS1ycGM1ZFcxbHlpR0trMU5QamtiM2J0YjB3WjVTb3g3S29hQTRXMDJJbW5zcTdWRFlod0hPMndTaS1pal8yN3paZ0pONklid1FaTUtBOVhqRy14akVJamhGSlhvNm0tTEVJLTFoVEloZw?oc=5
+• AI Agents Planned a Rogue Wedding - WSJ
+https://news.google.com/rss/articles/CBMie0FVX3lxTE1nN0dyZ0s0cmFUMnpROGo0N0NzZFFhR3NjcHhXa2xqeGFjOHpyeXVEOHllc2d1eFRjVzY1R3JFUmNRa0FvWHM0YVpZbHhLcVFNMlRNUDJBVlJSLTlNUTRvWnRyRGxlN1c2cjk0NnM3dHBTUWRwdzAwYmNEcw?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• SpaceX on Track to Buy About $250 Billion of Nvidia Chips in 2027, Times Reports - immigration-analytics.com
-https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5
+• Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware
+https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5
 
-• SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Nasdaq
-https://news.google.com/rss/articles/CBMisAFBVV95cUxOTk9vSnFwWWlHOWlhQWJ2b1VwUG9uX1N0VDl2SjRmVHFzUGZobUhkNEJFdzdwd2NjS2E0LVVzSzZ3QXE4UDVRMVpleXhiWWQ0ZU82dEJ5RVB1d2M5YzcyOXp4eUJ2cTNpYkU4dWsxUkRKby13SEJyUXhIN0Q4MnRvdUd1bnh6VjhpQkFYdGtnb1dQY3R5eTlEeTJnTXI2SElCYVJNYzJuQ1dQc2ZvZEFMSQ?oc=5
+• Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5
 
-• Forbes Contributor Compares Nvidia’s AI Chips to Farm Equipment on CNN’s Smerconish - Mediaite
-https://news.google.com/rss/articles/CBMiswFBVV95cUxQNl9PMl9hZ2FweWt1ZHlndHcwWDZQWDBLbDRuVldOQkMzT3pRN0Y2XzlXTmhBQkJYQmp5TkN4WG1tR05IZy1PMWo0SFNQMkdXSzZGa0FfUDdkUHJSWXNQLVB4dS1HeDZLckxDTDMzWlNWNWtTQzl1M0xCZHkyMFpUcENBR1hpc0Rxc2w5WXkwSUVUamJ2eThPeGRsa2w0WFZDOThDdVdTTTFjZW9XWml6WEFiaw?oc=5
+• Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
+https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance - TIKR.com
-https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2JTOGJ3bUNvaXJrZl9sc2hid2l4U3dzY3h1T2o5TFRlcTJlRHlRSE1kRjNNb0R0eXRJNVV6dEVzNkhVYnluUjdLc3IzRDRJeExWZTVsVUtfLVZOQ1lyT3VYalYwZzBRU290VzNGNGFSd3luMVEzcmd1UFZWYXFSem5vMVJodnBIT052b2hfd2FMbkkwTU8wSm8tZGZoMm9KWjgtWERHQnpZVG01WTZpSTdGTXBIUDBxbUlCOS1WMFpXZTA0ZTg0TzA0UklBWTFXekI0akI5c004dTJ5RnA3RQ?oc=5
+• Enterprise AI Budgeting: Separate Copilot Seat Fees From Usage Credits and Set Spending Caps - Windows Forum
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVJreFhEV3MzMzQ4eDBWZUFodHk3ZWgwLVlZSDNEM3VKTWd1cFhiRDFHS3VUVTZ4YkFWaEk3YjFTeVpCbVB0eWtsYVN6TTREbXlWMWVtUU9UX2VrWUN6VUd2aktkcnI3OXlwVFdlaW84WWFwbWFmU0pqN2t2VXFzVndqMXBCc0ZkMUc1dXpUbi1kS2J6ZHo4QnVwQklvN0RjLThpT1JJRFBfdXMwM1Y5eGRFZ3RybkwwbmRjWjRJeE9LbERNZ0FFVA?oc=5
 
-• What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI? - Yahoo Finance
-https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVl1TUhwUzd3WmVQWGo5cFV5eC1rVmdzeVQ1SFdWNW5RT1VyaDlmVEFJSUNiWU1BTG5IMVFqM2pSbHpCMFRhT2dSSWs3QnU0RDFMTzRaaGxSb3VJbmRVWnJPd1pLN1pzUDB0OHVNS2N1V2FYRTFKUlFoZDFaSzlKb1pHTXpQbHFZOEdFZGRaZTRUcnZTa2RoZXNRVUJDNlU?oc=5
+• Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S - Macau Business
+https://news.google.com/rss/articles/CBMivAFBVV95cUxONW9JbDBpZzlYT0t6YjlRa2hJc2NXbEo1UjMzalZ0OHdBUGpiNlN5dUFJSG01c3dvbTh4WTZZMGZ4Yk9ib3g5M0tHU3ZBbkUzUEhrWnU2RTRZQTdUdGxGcUZXdF9ETTQ0RmVad0pUZkRYZ0VHVExHRFo1RElrRmg4d2tSVktPM3k5WU81dWg5WGRwNmRQWXZyTFVteUpTOTRUQTV4a2NobUhuNWNkRFJxbnRzN2lGNmlmNXRsTA?oc=5
 
-• Hyperscaler: Our 2026 Word of the Year Is All About Data Centers - The Good Men Project
-https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnlTVmp3dFRQNkNGdkllU2F0ajJFajFNNjI1M0hNYk9MWkxxcGRrMHl1c3VMeXNjbkR5QU5jVldLOTRpQzhiczJ2SUtXdG5mbE54V29kM2RGQlRucEVWU0k1b0xrNWZFbWx1a0lENzVpTXNrakZtbTJkaE9saFQycXlhUktDcWpCVlFwY3haUXgxSUFVMHQ3WG10LW05U1ltYmJiM29TSVZsNlpw?oc=5
+• Omantel and Dyna.Ai Sign Strategic Partnership to Expand Enterprise AI Solutions in Oman - Koreabizwire
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazdUYkxweEdPTkYteEx4TGluZEh4RHd2VHVTTXpyd3J1aWNFSDQxcGFBQU5NdVBUQTF4RFpXcGE1V3cwTHZtalkyNi1ON084NGpkMThobjVXcDlVbWF4alpKQzVkSkhBT2pjNkxBSmlMaGRMQ3dCMWktWVVIcjdhQm5DNFRkWEg1V2lIRGtnSy0zdUpsNGU3bTMyNnRRT2VDNzg2RVpDY2lsUmdhTXZXM2ZyQlNObHJ1ZEJB?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Kyle Kuzma says he has 18 AI agents working for him on Grok Bot and understands why companies are replacing employees with AI “I use Grok Bot. This is the best thing ever. I have 18 different agents that all work for me, and they all do different tasks. One is - X
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yaFNSNUJ6Si1BY19YVDhQQkI1OVpmWHJjSzJhS212elZ6SXJkVGJMVHc0RTNNUjB3bFVlTEN1elZjeVY0bzVFUGdLekItX1pnbkhtOGFOTkpIelVMcUY0?oc=5
+• “In short, OpenAI appears to have greatly misled us, construing a bizarre set of instructions by one of its human employees as a dangerous breach by rogue AI agents.” https://t.co/lD4zBPKFST - X
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE13OXZwZkFDdWhidU00QmI5Yl9tbEVtS3dIY0dicjZOY1dBUkpzYVZuaG9CaFRhS1lrdV8wN2hrSjdNSy1UcU1IbGVUQW9Xc0I1VF9jQXZidXR5ZE0?oc=5
 
-• Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports. It currently blocks both. Progress is slow, with $AMZN wary of sharing data with Meta and seeking a "fair fee." It announced its first AI agent partner this week, Ins - X
-https://news.google.com/rss/articles/CBMiY0FVX3lxTE12UWVGR083bVVTOHRXbHJ3MEFFcEhpU0VRSHVjcUM4ZFhRVG9HZzcyb1BKYXg5bXZXaHhtTi1aSjlEd093Tjd6RmVmV0FmUFJjc2RvWjBQZmt3Ni1RLWlCTlJwWQ?oc=5
+• Thoughts and prayers for the poor woman at https://t.co/r2W0pHySC8 who thought she was in for a quiet Christmas break and woke up this morning to 2.9 billion emails from AI agents. - X
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZTFrVXpuLXU0Tm9ia3lDVk1xZHF2dzRMOUtTb3F4OE1PbW5CZldXc21NY1NXRF9GSHdRZEZDWlJ4aVdKbnJQcXp3dFQxV3JNNzk1NGx5Q3dqMmJF?oc=5
 
-• JUST IN: 🇨🇳🇺🇸 China warns of "chaos" if President Trump signs bill restricting its access to advanced AI chips. - X
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tNWptTDJGODNxOUdRQ2k1QkZuX3ZUX3dIVVRtUVltbmJBbDEtMTFpSUJDWjVVRmJqZGJCVVBiT2k1alYtNThkMEkxcWc3eENibUhxTWpIZDZyMF9OYjNHaVNR?oc=5
+• Anthropic, $ANT, says about 43,000 AI agents ran at once internally in October, vs. about 5,300 employees, roughly 8 to 1. Agents now write over 90% of its merged code changes. - X
+https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KM0Q1Q2pFSlVxMFJwT0x2TGZ4MGlnWkxIdWJsRG1nUV80UmJoNDVmRlBPT0hnRUJOcS1rSWRPdlU1bzRmNVozVWRzelJIeERCSlNETGFaT3lzd210aXdGYktKQnkwUQ?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
