@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 28, 2026
+AI INTELLIGENCE BRIEF — December 29, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Researchers unlock more efficient LLM alignment using sentence-level reward models - EurekAlert!
-https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzWUxyY0dWWW9IWjAxWWJUUVBrYmo2cmlMSGZGczhXbjRRM0Z1ODJEdEJRN2ZicXNXQTVlZ1BMbHlsRjNnanU2RkpERVpQOGhZOXlmX09LMzBhMlE3?oc=5
+• The invisible workforce: Where federal agencies should put AI agents to work - FedScoop
+https://news.google.com/rss/articles/CBMid0FVX3lxTFBXVmNGTU92NWQwQi0yLVBaMGQtVGRZUzZESUF3c0I5TkJlYWlXN2hZeS0tT04zaXJtZ0gyU0tFdzhsQkg0Z2kxb25sQlREVndhRl9DdGNnc01mY29zWG51eXZBZm9pX3BJTmJCS2U1ZnJ3bFBSRnhZ?oc=5
 
-• AI agents helped researchers beat human competitors in top cosmology contest - Space
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ19hQ05na2cxbDc2OENHM0VST1dpRVUtM3B6bVZ4cElhOUY3WWFnWHU2ZGktTVJvWDc3b0puaG1yUkxIR25EUTh5ME92SF9ZMUUyOEcwUlRVNHZ5V0RqRFJka2k2RFRCUkdhWkJLV083di16NXFOalVZb0lLR3R0X0hhWTEyLXk2RWFxZFljZmVrSC1aT0Z1TlB6V29DV1FkajZ4eTNNTnNhVVVpRXc?oc=5
+• A pulse of light reverses electron spin alignment without relying on a magnetic field - Phys.org
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUhpcmZ5SGR1SDlpd0U4ZkpwWWJMX0FxWHYtV0hSVEg3OUI2ZUxWS3hNaGc1aGwtNTdhdnl4QUVvYWstYl9zcE9wWjJIdDJpaXEtTU5tbGJzQjY2c2FEMzNtWFdWSnRaWlB4SnY5SnVxQ0lPTFRTZmFmUS15RG9wM3Bjaw?oc=5
 
-• In 2026, AI agents got better at doing tasks. What comes next? - Science News
-https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ?oc=5
+• Why Governing AI Agents in Silos Fails at Machine Speed - SECURITY.COM
+https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnEzRFB4UUFJaEhMdUtudmJRSWpJRmxOUHFZLW9VUDYxdHRFSkdjSGo1UGZlMS01NVE4ckY1cXloSHJrUElxWkNUVFcwalI4MGNnZGQyZmlKOWV2YU11dl96RGhiWDViRmgtU0REZ0VUQ1dZX2NpZUJzLU9mZzNtWEt3dG5wYzduMHNFRQ?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• The Real Story Behind the Nvidia Chip Scandal - Washington Monthly
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlNVaS1PTEp3djdPa1lna3VkS19iR0RQMElWb21WTDZldEtmQ2NlQ3N6eDlXbkRGN2FXQUNZVm8ycGZ0SW5mTmUzZzFWMkFPNERvcW1OUC0yUVZ6XzdxbmNLckRvbFFtdTBsSTVWQmJTRmVCTmp4cG9vRl95T3dtSHduSHJsTFV3eWlj?oc=5
+• Nvidia chip customers reportedly increasingly willing to discuss alternatives - CNBC
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVg3Q0tRYkJNdG8tLU1TVy1OdlozZHpUNlpMSS1zTTBXTTJBdG1TSFVZVkpoeXlBS2JSSURDMUFuODloR0hWNnFXMWM1cDI2d0V6U3dOVTlsaUp6MzJkQURpenc4MEp6S29DYWlPY2NSLVUwXzlja2NJWU53QU1acUVqZVVIU0IyVkw4RUREc1hQZ2cwbUlYNjZ4ZHJCcDBxS21ZRkpsdlZCMUE?oc=5
 
-• Singapore charges Megaspeed for alleged transfers of Nvidia AI chips - NPR
-https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1BTZUNwdWZhNFA4OVgyQmpKVFEycHZ0Zkx4cXlkUllYOW5iQVpZSk5YcUNFV2V6UnpHVDAyTTJ1SlFjWXlpb3JOUGRMeTBnd0pvazNDaGdfeFcyT0lmSjNPMUxlS0hveWxoUEJfdndEalpBVGJHTUZYSUg3Qk9uUmtqQ3g1WVZ3bndjb0lyZUVBQUdhYm1CODdMV21oQUJWVjY5R3pHX05PRU15Ujktd2E2NA?oc=5
+• Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - 6abc Philadelphia
+https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXF0Wlp3SVd4WWE0Q01UQnhHcktXbHRDY3hkYUVZZUpDTXJWOW9qX3V5RmtQOEcyYkg3VF9rVUFEX0NoQ3l1blRnTExmTzFEZTJ6aEdvOElod0k5TkE5aUVqbHdjZkxtbHFObGdfUTdtTzM0WDQ4aGdWMXhiT1BMYU53Q0ZKNEN3bUZqbnVjenRsNUxDNS05cHE0SXdfQ1lLUVhuc2N6QQ?oc=5
 
-• Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.
-https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5
+• Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters
+https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5
 
 === TECHNOLOGY INVESTING ===
-• Budget Season Looms As Enterprise AI Adoption Gaps Threaten Microsoft's (NASDAQ: MSFT) Copilot Revenue Model - www.foreignpolicyjournal.com
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxOd0NRb2JiSV8yWHUxam9HUFBpWlUtdy1iMnRtMEpqLVpvSFpleDJKbkZYdWZ5ZVZ4ekhPLUdmVEc4QmRuZ0YtQWR0RGhPNnJXQXZTRnFyZ2VRZHBZMUdJbG0ydnhfWDAzc1dmdzNsX3Y5QUdWMkhROXh2OE1TeEdaenZBTmlTd3VsX1o1U1l6TklQTVc2UjBFV0ZlUjhUN1RNQTVhajlodFc5ZWNqWk1ubHB5SWVmMHY0RTVhUjF4ak1mSHZSMkM5YmpwckNsMDFzSUNNRV94UDBxT2pPcmkwbWE4X3lJMGxz?oc=5
+• Raymond James CIO: Tech earnings in 2027 should remain strong - CNBC
+https://news.google.com/rss/articles/CBMipgFBVV95cUxOaERBbTFXRWg5ZlFldTQ4RjlEX1FnbUM5Q1UtZ3dkYUVnU1hsVl8xRWg3aFpZRlowWmRjY1NJQXNlc1FkOHUwSGN0ck1YY1Ezd19XSnhiQWljMTNVVmt5dFBEVFZHYUdPeU1tRng5eDNNVnFpellPSWFXVFlHNEFocHRSRy16akZubTFESG92aTFtME15X3Y5ZjdpUTZueFNWeEx5ZzNB?oc=5
 
-• Arctic Wolf Plans Rad Purchase to Control Enterprise AI Use - BankInfoSecurity
-https://news.google.com/rss/articles/CBMiogFBVV95cUxPb3E0RDhxRXRmU01wWjlwS2hzbTVKVTF6U1FWY3k2c1hVR1pUTVVKamFZUk9UalRjaFhUcURzRjdYS3Vkc05XVnpaUFNrTlltVlBGZlkwZmRHZ1BCclR4YnF4Nlp4VDRiZXpuRkExbWluTzV5cThzYlNudDNjTDNOS2JfOVRqSnR0cHlMTmpqY0g1NUpUb01GdzdmcjFLVWt3c2c?oc=5
+• 15 Enterprise AI Companies in Paris to Know - Built In
+https://news.google.com/rss/articles/CBMieEFVX3lxTE50S2FEVHpPVGJTQ2hnUW9RODVFUnFEOEJmcU9jTE1EaGZBN0ZvUF9YdXZJeHVkN0tsS2xBWkJCejJEQlpnMmhObjIzdFp0X2NiZzNwRmw1aDdPUEY1Q3ZPb2JjWFNWNjlpckVtTklQWWZVQjI0ZW5UYw?oc=5
 
-• Alphabet: My Top AI Hyperscaler Bet For 2027 (NASDAQ:GOOG) - Seeking Alpha
-https://news.google.com/rss/articles/CBMijAFBVV95cUxNQktlVmdRWmRhSUo5TVFDeWRMTGp4a2w4QmRGM0RvQzFSWEhzeEVuTm1UTTVEWmF6S3pYRGlFUDdqclVVclJ5YjB3YWlRajRDaWFuUmM1VE9ueEJxVzk2Y1IxOWd4T3RTVF95RkRha0h0OVA0UDJaUFJDNDRSRS1Qa2lzU3M2NHBORm9HUg?oc=5
+• Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents - Unite.AI
+https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlMxZkNqXzMzU1A4RHFNTGFBSUtlRGJ3ZUw5TVE2RVA4NWRKMkotZFJsb0llX1hoY1FFcFlwUko5VWRnRlpGUDdOT21uVUNGeUtZb0wxeHpxaUZpVy1qRmVSSWI0RGxyU093OXdtaV9RWkpXVUxybVJkX0xIUGZLNVVpQk1SZXp2MDE1b0JIMUVOejR1?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• Ruby is short, Rust is fast. My language, Emery, is both. I gave 18 AI agents one brief: a voxel sports car. > Emery: 36× Ruby's speed · 204 lines · 5,375 tokens (Winner) > Rust: 19× · 378 lines · 5,723 tokens > Ruby: 1× · 253 lines · 6,514 tokens Benchmark code - X
-https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGVG9zRlBJVlVHMEMwaTZZUmtmSGZGR25SblVJYXMzbmdKWmUxOVg3U1hlSjNtaXpmX3EzcW9iQ2lhR1JEWmVUTGx6WUVGNVA0QzJ2ZTZTY0M2TEJm?oc=5
+• Microsoft researchers built a team of AI agents for disaster mapping that beat both Codex and Claude Code on real emergency questions, using 7.5 times fewer tokens than the runner-up. Working out things like which hospitals sit near an affected area after a - X
+https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KNUhDdkN5UnZDbm8xeUxiZHc0M3JyWllIX2FRZEc0YVJueHBHTjktRnNHM3NBeFJVTVY1M1RIb1J0T0l4VkV4aWFQLXBpcTZWeXA5ZDFrY0Y5VTRCRjRKRzFIS1k?oc=5
 
-• AI agents will need more than intelligence. They need access to models, compute to run them, and a way to pay for services as they act. OptimAI Router brings open models and distributed compute behind one API, with built-in spending controls and x402 pay - X
-https://news.google.com/rss/articles/CBMiZkFVX3lxTE9US1ZQQnowU3k5STJlRTZuNWVQZlBTbDU4aVJ6Yjc2dDdsR0VsTUREcXV2dTdZZkdweWxzOHJkTnMwclR6cHMzclR2TWlLRVhfcDZmR0M1ZXBJM3hYLVpJUkY3OE4zdw?oc=5
+• Open research helps everyone build safer AI agents. NVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them. See the researc - X
+https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kb21JU2FZcFRxOHlkclpRLVFLeEQtdXp3NzlWZHEwZ1B1RDl6WURRdjVfbjlfSGdpN1ZvQUhaSDkwVFpIWEZ2eUZTYXR4a2FiTWlDRFVEbk15V1NsVXc?oc=5
 
-• At some point the legal duties of Boards of Directors & independent auditors will require them to have their own AI agents with wide access to all of their company’s data. Though right now there is a legal advantage to Boards not knowing everything & relying o - X
-https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qWHJBeE4zZ1pMV0d6Nzg5TVNQZkxJZ0tsaDJpOTlPMU5oRFRMc09tblkzRVhueUtYZmVaaHNfVExKbklyNkJqR1J0S0k0bVZzNjFOWlJoRVh0TjZfUVE?oc=5
+• What if AI agents could coordinate ransomware operations at scale? Atos TRC uncovers how a Rhysida affiliate turned OpenCode into an offensive framework, combining AI-driven workflows with human control. ▶ Read the research: https://t.co/9Mhf9NsNF1 - X
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TeXFTaUc5cm9PeVhOdEdFYS1UbnlJS3AxdGxLU0ZwTm1rOEd6THNuc2dKZXZyVWtlQmFhMDNnWnhmVDRiWk52d1U4S21UOHRuVUhVRDdVOVo?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
