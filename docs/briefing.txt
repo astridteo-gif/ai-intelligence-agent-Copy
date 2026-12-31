@@ -1,45 +1,45 @@
-AI INTELLIGENCE BRIEF — December 30, 2026
+AI INTELLIGENCE BRIEF — December 31, 2026
 
 AI Safety | Semiconductors | Tech Investing
 
 === AI SAFETY & AGENTS ===
-• Getting AI agents under control (hopefully): 2027 preview - Breaking Defense
-https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3Rvd3ZkazhHbFBjRVUxSDZLakNDamJDdkd3TTc0UXk4N3FRVXdSay01Zzl0UXpNVlhQYk5QS1B3djd2N1FxZU9wX0VmSkVUSFMtV3MxLUlma25aeE5DTnpNQ2FBQjZ2N1R0dE9fek1iQ1JPV2hncFZ5TTNGcHdCNlJEaG1UQTc3WGduZGVGS2NGTDBLVnc?oc=5
+• Salesforce outlines plans for agentic AI safety, testing - TechTarget
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnVvM19WSFVKcXhXZUp2ZUpwRHk4alNBV0pfbGVobi1fY0VMemdZWVNuYTgyTlk4djhxNFdMVjdUUkhWa2dEdlhMbXFVcFZ2S0NUd1VOdGc3U2NVOVAwZ0JVTmVZWjNxVTB1ZFh5ZVFpZWYwZFBLZU1jTDhZNUNXc21yTFhOVHRZM01HN29KUzlObC04ai1Mbm01Yw?oc=5
 
-• Entrust acquires PlainID to build enterprise trust layer for AI agents - SiliconANGLE
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1hUbnViTEZRQW1wMGkzMi1BcGhmZWt5aTd6UFp0bGVzcXBIRDlVdEh6ZWR2WkNUR1VGZk53N2FBMzlaTTh6QkV4Z2trbkFoWnNiQlZOVGtfdXZ2Z0M3WDNnRnR2V1daQVVvcUhCaWdNRW1NR3dSd3dnRTRwUEE1c0h4cGVqanl2aHlsTjVzZnZ2U1FuMXlYTGxZMmxtaDlMbDk3MkpOTWUtZVE?oc=5
+• What to know before giving personal AI agents access to your data or money - CNBC
+https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnFLVkRTNW0yOE9wUEdTZ3FFUkFxX0NSUUFvckpheEZkLVJZNVgxSDgtSXBYekw0WFhaVWJScTEyRzZ0MHBYU1JRVW1Td0gwWkw1WE93b1pRY3V4R3JrLV9kX0cteFIyU1BZcGU0ZmU0a0xlU2xGYVpydDBqUjR6THpkcVp2d9IBiwFBVV95cUxPY2NxVzhLUlhVb0ZrSzRmaDdKclFWVVZnYXJ0cjVQQlduaUNmYUYyOHlUTk1NNmhtalBoSm1uX1ZhTGxjQTVzOHZiSjA0Zk11bFdQazVqN3J6SVoxUjRuUXV2UGFXNHl0S3V6WkF1OVJ6TUs5QnRuUEZscVlKNmNiemY4T3FTanhqN3Fj?oc=5
 
-• Car Dealers Learn AI Agents Drive Hard Bargains - PYMNTS.com
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRsTXFJRHRrZ1JCcjF5dU1EWWZ2T21WYi1kd2NjbVFJdkpfMmxfWnlsZ0ZMeTJsYWdvaEJBcXNWWUZ0SnZtdVpwdEQtbm9RUjV6SlF3WVFSN0lHeERsYXFRZ3VRaENXT2c2TVV1UXlDVDFybGF0OHJQakZSRlplZDdfZ2pZUzdiSUlvNFBZVXFNM3VuR3RSMVNiYW9YRnJfZDRWUGdzbFg?oc=5
+• Maryland governor discusses call from 5 Democratic governors for AI safety regulation - NPR
+https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHp0NzNkSzJaczdwenpBOVpfeXh2NDBiVHl2RDZSWDFER0NfbTU1ajduLUowaXBlellraldWWnQ3dDJEVjA1NklJTHdzaG5OWVhJUmhZTXBXN3BtWUIwdGR0ZDg5Q3ExdU5fclNITF9na0lPZ2l2Ukl0TkRFYmdjMl9KdHlka3ZXWlFRRFZnOG1MMW05Y0NkQjlHVHdCSzY4em1FM1ZrQjZqNmR5ZEJMbl83TUJjbXhSR3ZlR1ZjU19JLS1ZRzlCN0hR?oc=5
 
 === AI CHIPS & SUPPLY CHAIN ===
-• Smugglers "paid off" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News
-https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZU1GdTVNdExZTjVDbkEycndxTEtJamR2T3l5UnhSNWY2V1VoTFdOZkdSMUhUaE1WbXo2b25SZlo2TWZMUlJxaEpKZDBFQzRNdThHLUFhYlRURldaRDIzTEo4VUhGZk4xR1lOWHFIMTg5NXJmOENVTXVmaW5HUQ?oc=5
+• Nvidia to invest $6.8 billion in Samsung Electro-Mechanics’ AI chip substrate expansion - KED Global
+https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5
 
-• Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Nasdaq
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdiWmRoNWtGS2h0Y3paUUplSlR2MTFpOTc4blljV25wNktZeTBtcXowUEt3WjdpaXpCVkZsaGdpRnJZMXp2WC1XVnY5YVctdXhqRjlXc1J4WDZGRWlZdVNubEU2MHc3MFZDUGdta0s0bVFTM0JORk1qUzluME92ZmwxRkVDYjNncjMyck9RVF84TzByWm15X1pLMUxoOTFoQWpfRFhfVnRmQW9tLVpmQ3I2U3BlN1M2?oc=5
+• Is Nvidia Stock a Buy Below $145? - The Motley Fool
+https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5
 
-• How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5
+• Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - Nasdaq
+https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0pQb0s1UEhZMVNPdXRpRTNsQmVHamFLNXRzOG5DRXJwd2t4MGtBdmd5V1BRM3k1Qmd5SjViQmFjMTZwcHE5RUdCQWlnemlxOHJEbzg1cHlPa3IxQXJZMkFXVFkta01lT1NYNFA3emVVd0tGNFR0aC1QTEtmdnRkeF9mWUxVYXRCLUdkOFhDTEdvR0xs?oc=5
 
 === TECHNOLOGY INVESTING ===
-• How Everpure's Hyperscaler Business Drives Long-Term Revenue Growth - Yahoo! Finance Canada
-https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVNmSkVmLXVXbkRoRGdwTE40WTJVQlJlWW11V1dJVXRiMDRWNW9FbVY4NHBjWXpXLUJDTTd6bXNWVjNMZUdQby1BOF9NQzQwYms5TjAxaFh6UVJ6aWJaTVVhVkIycTZXTV9qVzg0Mk5oNDNmTm9UUUNQVm9URXBPZjBJelRHN2UtNkl3SXEyZG9wZHFNSlE?oc=5
+• Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion - Reuters
+https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5
 
-• NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal - CNBC
-https://news.google.com/rss/articles/CBMiugFBVV95cUxONWREVU5zZjZ4SXdkakExMDR1RjA3S055dldPRUhoODIyOGl6VExVQVVKN2hpbzF0TEw4WFo1enNhcl9HRXhRdHRIOVJ0dUUyU21nMVo5R2NNcmRvNlJpcFdKbjhEdXNSbVg0OHhxcnVXdDhKYmNSekRqMWRLQzFDQ1p3RmhzTWF2V1otallvaDlLNEJPYU5WUTZ0azJuWFJmcW5GSUZQY2c5bkx1RHVZTUxxanNMZW1DUlHSAb8BQVVfeXFMTzlDRmhlOXdTMGZpMVpTLVFsWnZ2eHZ0dmhSajNaMlJfTlNLbHJoOVo4eFF3aFBrc05mb2wzWkNCTGR5NDROc1lxMV9ROERzSTBvMU0ySVQxTnZNdWpOdzVVTy1wTGpobmxEYWFYQ0ViYl9SajlyY1RmWFpwVHRFSUV5SlhsNGowV19hYkFGck9oakVYMGxCa2pHSFhWNUVyX3IwMkF4cWlHZ1hfMWgydUszUk1GSG55enAxRXBMOUU?oc=5
+• Kiewit, GE Vernova to Build $3.2B Texas Power Plant for Undisclosed AI Hyperscaler - Engineering News-Record
+https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlkdlhvSHNzX3pBdV91SkxyZHdBUWhMbVIwNjExQ2xOV3E4R1V3cDVRZmQ2M0ppSTlyTF9qQU93X0pnZlVNZHhVVHpIMVVLOUIzN29ReFNmZVZ1TnhfVWE4ZE9LRjFyS0EtOWZHYkVDU2VnbF91TnkycGhMbkZVVmNSYkdoTTE4MTFSLVhTVTlHd3BUckoyM2tUVC01VEZuN3FlWnFseTEzOEZSZkY5Skt3NUM?oc=5
 
-• NRG Energy's First "Bring Your Own Power" Gas-Fired Plant to Supply AI Hyperscaler in Texas - POWER Magazine
-https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmc0azRBcDUxcU1JdXMwLUpQZkFGTnJNX1FCWXViT0cwZlBXUjdYWDVvZ3pOLUZFM0k1dks2cHRDc050a3EzZTEwaHVmRC04Nk9GMDVuN0dSM05lR3lpcFNaSHZWbzM4NGZGQ2JfWWFINGFxNGlFdm83RmJGbm1YWVFuWE5fMi1yWEpFaVFOZ083alZnR0NNZ2dIWlNURUtDUFgtZHh6SUJXLW1yNWhMQlBObW0?oc=5
+• Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler - Bloomberg
+https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGw1WTdjOTJVRDRSbjdmRlhrSVZoUmVNZ2xMUkMzMFlHV0xjR1daU0h3NEZDcjhfdGVJSWRpd2p5V2Rtd2FPU1R2RFd3bHNnUGZiWUFkTXBCM2haLUE3Z3NmU1ZZQlZidHVtc19CVXZmOVVjT254UWQ5OEZkZGt0RjJxS20zM0hSbTY0aDdoYzFvd1hpdzdUN1pNM0dzUDdCVWFpbkplZ1VaQWVwVzljeU1xWQ?oc=5
 
 === PUBLIC X DISCUSSIONS ===
-• ai agent security 101 how i'd set my ai agents up so it can't wreck my files, my accounts, my emails or my money: - X
-https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWDAwemcyY0hUQUZSeUp3aEdXdXZULXBFMHNDRGQydkNWcWlfajk3T0Q5REtIaGNvQjdLN1IzT3lOTVZodDlWN1d3WFZ4OWtYd0VZTl9yd1FjZjdvNDBla3A4NW5jUHotMlBSNnpn?oc=5
+• New Tsinghua paper shows that AI agents took a small AI chip from specification to final factory files in 3 days with 2 people supervising. Agents running GPT-5.5 and Claude Opus 4.7 wrote the chip's code, its tests, and most of its physical layout. The 2 design - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yZFBDRmNHX2EtZ1dvS3g2U3Q4TnQzRkdFcnRRU01SYWkxTTZtZjdFVE9IYnVpT0dFcS1IU3BDcFJvQzFMQWVhVFJyNFVYYmVqQm1YSFRRREd2dHVRdm9IVWxOZw?oc=5
 
-• JUST IN: Americans are increasingly using AI agents to negotiate car prices with dealerships, relentlessly bargaining & refusing to fall for traditional sales tactics. — WSJ - X
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE82VFc2NE5LbGlnRmVIMVBiS0RnNnAxRXVCUW5Ta001dE9ZTmVhMzl3aGl4a3BDdHZLWnV6WkRSXzhqZUt5bFlMbGplT2ZVU0FhVVNaMXM0blAtQzNFMV85Rg?oc=5
+• Giving AI agents human-level permissions can expose hidden access paths and sensitive data. @OryCorp's Justin Dolly recently shared how narrower, short-lived permissions can reduce the risks of agentic #AI. #cybersecurity #CISO #infosec https://t.co/TuJ3 - X
+https://news.google.com/rss/articles/CBMiYEFVX3lxTE50aVN6c3htWjZ2VlVtX2dha1dDUkJqY3Z4WTBWUVZEeUxENUZrUXp6aXNuQlNaN1g5a2VscXY0Ui0tM0VmNmFaSUNoQTYwQVpIbVV2T0FZWGdCbk5nUkl0aw?oc=5
 
-• Nvidia CEO's Alleged Affair Linked to AI Chip Flow to China - X
-https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tSjd2bUN6X1hENUhCcVpBNEdVODVkbVBMU3VhdlUwdUxKZnJUTkF4akVMU05jOVFzdU9xMTJaS0prUi1QWUoteDhldHh1bHhhY2E4OG93SQ?oc=5
+• While I was fine-tuning my traditional Czech potato salad recipe over Christmas, the AI agents running on my local cluster got a few things done too. 1. Explored a pretty cool idea for making our models smarter with less compute. They're now running the final T - X
+https://news.google.com/rss/articles/CBMiY0FVX3lxTE1US3VoVlY2azhwdlNmTUwyOF9tVFQySll2SXFqdHBHdGh0TGJIZC1BZlYybWozOWctR1FBNU4tbTQwYUdYa2pYN0lMMnNnWjZjbmhLSXl6cV9GT0lKNW5fUUoxcw?oc=5
 
 Note: Headlines are automatically selected. Claims and investment implications have not been independently verified.
